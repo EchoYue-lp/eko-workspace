@@ -29,7 +29,7 @@ outcomes:
       JSONL，保留可靠执行、恢复与目标验收。
     depends_on:
       - storage-contracts
-design_revision: sha256:4ca444fcd8195788553c8940ed66dd5f6aa73ec0458a4df8d8ca8724a210c632
+design_revision: sha256:fd13528c7b7ca541a91b70a33d195a3f83da917fab4d34747a0349d4b36453c2
 ---
 2026-11-22用户A已批准两兼容runtime入口及必要接线验收：旧合法default/初代/import保持，错hydrated窗口写明确拒绝；普通Root原base slot或canonical checkpoint family复用原CAS/index，其它合法Task/Frame generation保留，不加anchor证明链/表。原Outcome/身份/依赖/ready及旧源码失败不变；显式create真实Tombstoned101后继not_reached，r180局部25P/84P/14P不签新增源码。
 
@@ -50,3 +50,5 @@ design_revision: sha256:4ca444fcd8195788553c8940ed66dd5f6aa73ec0458a4df8d8ca8724
 2026-11-16 关系模型：同一原 Outcome 内明确工作安排、真实 Agent 调用、显式编排三层。普通方案/Todo/委派不强制 DAG；强约束复用原 TaskRuntime，SQLite 当前权威及取消/证据/UNKNOWN不变。仅原计划的实际相关 Todo/验收和绑定修订，交付结果和依赖不变，按功能开发、功能验收、性能验收顺序执行；文档不代实现。
 
 2026-11-16 用户确认应用 DAG 退役：echo-business-tables 保留原 ships 仅供已 abandoned 的 plan_08 历史绑定，不是当前待交付结果；新 echo-agent-runtime 由 plan_09 承接无图自主执行、SQLite 当前权威及保留功能。driver-unification、agent-database-tools、storage-contracts、fresh-validation 原 ships 保持，最终验收改依赖新应用结果。文档的 depends_on 只表达开发交付关系，不代表产品运行时仍有 DAG。当前活动路径以 continuation-prompt.md 为准。
+
+2026-11-27 本地安全验收覆盖项目自有代码与依赖接线。第三方漏洞治理及精确风险复签退出本地完成条件，正式发布资格适用对应规则。

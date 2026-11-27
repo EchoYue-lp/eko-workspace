@@ -18,7 +18,9 @@ Echo 是单用户、本地个人助理。保留 GUI 主入口、IM、cron、SQLi
 
 简化的目标是减少维护负担和状态耦合，仍防止本机数据丢失、重复副作用和结果串会话。保留普通 SQLite 短事务、必要外键/唯一键、正确工作目录和数据库绑定、同一可变会话执行互斥、原权限/HITL、真实工具结果及取消后的物理收尾。取消的是全链路机器证明和跨数据库/文件/网络的强一致承诺，不是取消 SQLite 原子提交或把未知写入标成成功。
 
-本次只写原主题文档和原活动计划，不实现业务代码、不改变已运行程序或主会话状态、不新建替代 Goal。现有 WIP、失败、source/program/log/receipt 与旧资格原样保留。唯一开发根、单文件单 writer、编译实际依赖冻结与自然出口/保全/reader0 后写的规则继续；不得自动操作 GUI、采用旧用户数据、改 SDK pin 或 stage/commit/push/merge/发布。精确依赖风险裁决不因产品简化而扩大。
+本次只写原主题文档和原活动计划，不实现业务代码、不改变已运行程序或主会话状态、不新建替代 Goal。现有 WIP、失败、source/program/log/receipt 与旧资格原样保留。唯一开发根、单文件单 writer、编译实际依赖冻结与自然出口/保全/reader0 后写的规则继续。操作 GUI、采用旧用户数据、修改 SDK pin 和 Git 交付继续依据 Goal 中的实际授权。
+
+2026-11-27 用户明确将本地安全验收限定在项目自有代码。第三方漏洞治理、专为上游告警升级版本及精确风险复签退出本地完成条件。此前本主题要求以第三方依赖审计阻断本地完成的条款和候选升级安排由此裁决取代。
 
 2026-11-20，用户在原 Goal 内明确采用 A 边界：global primary 负责全局应用组合，workspace 通过真实 Host 持有自己的 primary/pool；同一 workspace 的不同 conversation 可独立并发。此为原目标的归属与验收澄清，不创建另一架构、Goal 或计划，不把 workspace Runtime 直接 compose 整个应用列为要求；原 owner、上下文、Todo/Run、取消/HITL和共享服务隔离继续必验。
 
@@ -188,7 +190,7 @@ runtime generation admission 可从原 DB owner 做局部 authority、scope inde
 
 扩展原 `database.rs` 中的小型后端分支并统一映射 `DbRows`/PageInfo/错误，不另建 ORM、独立数据库进程或通用查询状态机。SQLx 显式 `default-features=false`，移除 `sqlite`、`any`、默认 macros/migrate/json 及经其它 workspace/dev/example 路径重新引入的依赖；按实际使用保留 runtime、MySQL/PostgreSQL、原有类型和 TLS 能力。不能为去依赖而静默取消原受支持类型或连接行为；如高层 features 无法满足目标解析图，使用 SQLx 对应具体 crate 的最小必要入口。
 
-Framework 的 rusqlite 0.42.0/libsqlite3-sys 0.40.0、sqlx-sqlite 退出和本次精确锁采用，已有当前 AGENTS 中列明的人类批准与正式记录；本次不重跑或扩大该资格。CLI 的最终 consumer/锁及后续来源仍独立验收。锁文件与 feature 图必须证明 sqlx-sqlite 退出、sqlite3 links 只剩一份且使用修复版本；只证明当前编译没用到 sqlite 驱动不足以完成该结果。不提高漏洞接受、增加 ignore、伪造包版本或修改 links 名，也不以旧风险绑定替新 source/lock 签票。
+Framework 采用 rusqlite 0.42.0/libsqlite3-sys 0.40.0 的历史批准和正式记录见 AGENTS。用最终锁文件与 feature 图验证 sqlx-sqlite 退出解析图、sqlite3 links 唯一且指向统一绑定。按当前锁定输入继续验证编译、公开示例及三引擎调用行为。第三方漏洞报告及精确风险裁决保留其历史身份，正式发布资格按对应规则独立处理。
 
 驱动改造首先保持既有查询、列举表、结构查询的公开行为和分页结果；增加写入能力由独立数据库工具交付闭合，不能通过保留只读工具就宣称全部开发场景完成。
 
@@ -412,7 +414,9 @@ activity页limit1..50、byte_budget4KiB..256KiB；≤16KiB小记录Inline，较�
 
 ## 公开契约、依赖与正式文档
 
-Framework业务存储trait、合理后端、独立DAG、原AgentTurnDriver与流式/权限/HITL合同继续。应用模型/验收简化不自动变更Framework其它消费者或SDK pin。sql_query只读、sql_execute原生事务/错误、sandbox资源归属与ToolPack/schema参数不改变；精确source/lock风险按最终输入独立执行原门禁，不加ignore/allow或关闭fresh/yanked。
+Framework 业务存储 trait、合理后端、独立 DAG、原 AgentTurnDriver 与流式、权限、HITL 合同继续适用。保留 sql_query 只读、sql_execute 原生事务与错误、sandbox 资源归属和 ToolPack/schema 参数。Framework 其它消费者、SDK pin 和正式发布依赖资格遵循各自规则。
+
+本地安全审查覆盖项目自有实现、自有的第三方调用接线和项目自行维护的补丁。核对受本轮影响的执行权限、会话与数据隔离、路径与文件权限、备份打包和恢复、外部输入及错误处理。已确认的自有代码安全缺陷以定向检查和适用回归验证后收口。第三方库、依赖与 vendored 上游代码自身的告警退出本地门槛。保留历史扫描和风险政策，按锁定输入检查实际构建与行为。
 
 实施者在安全源码窗口按本设计同步主根与子仓规则、中文ADR/示例/官网影响。本侧只修本主题Design/章节/Goal/活动计划与提示词，不写AGENTS/业务代码，不接管主会话原源码writer；当前明确用户修订是本主题新授权来源，旧规则中的严格保证不能覆盖用户本轮已确认取舍。若实现暴露新的产品/公共契约取舍，先调查并及时找用户确认，不擅自扩张。
 

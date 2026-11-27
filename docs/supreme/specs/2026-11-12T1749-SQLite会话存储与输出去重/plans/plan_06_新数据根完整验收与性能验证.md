@@ -8,23 +8,26 @@ outcome:
     - 执行路径直接保存Run/ToolCall真实结果与状态，无UI/Trace/结果投影订阅时仍可结束；原owner/角色/权限/取消/HITL/内容保真和必要入口去重分别有结果。
     - 重启恢复记录、旧活动标中断、新Run继续和未知效果不盲重发成立；保短事务必要原子性，不以全链路幂等、通用Goal证明或原调用精确续跑作为验收门槛。
     - 一致备份包含SQLite及应用管理文件/简单清单，原路径不可用时独立位置/进程可读包内应用数据，无模型/工具/投递重跑；外部依赖缺失明确提示，坏包/坏库拒绝。
-    - 功能开发完成后固定source/features/profile/program取得完整适用前后端功能/static/features/examples/build与最终Review，再安静取得原规模/预算性能及完整空间和耗时，不续签旧程序结果。
+    - 功能开发完成后，固定源码、features、profile
+      和程序，完成适用的前后端功能、静态检查、公开示例、构建和自有代码安全审查。随后在安静窗口完成原规模和预算的性能验收，保全空间与耗时。
     - 需求变更退出与仍成立断言逐项对账，所有原失败/source/raw/receipt保留；文档/局部测试/Mock与人工GUI/Provider/手机/SDKHost/mainCI/Git资格分列。
     - 真实默认Root/child工具批准与拒绝按同完整身份验证：跨DB同原始ID独立、同session新Run稳定、删除重建隔代、原库与独立copy/恢复copy隔离；原policy/service/HITL、mode/rules、取消和物理EOF均保，不以namespace/helper覆盖代产品消费。
     - 同raw显式create的真实Tombstoned失败保前像；新程序贯通完整删除/重建、更高Live、唯一ordinary
       family两新Run/continuation/restore/import/manual及旧Retired/错窗同revision/跨await交错负控。旧default/独立Frame和当前局部25P/84P/14P各按原切点，不续签新源。
 out_of_scope:
   - 本次为已确认的个人桌面轻量设计修订；文档不等于实现。后继按实际安全写窗复用既有WIP和失败，不自动操作旧用户数据、GUI、SDK pin或Git交付。
-  - Echo不建设应用DAG、通用Goal证明/全效果exactly-once、跨库/文件/网络事务或完整外部执行环境恢复；Framework独立公共合同及精确依赖风险边界不随之降低。
+  - Echo不建设应用DAG、通用Goal证明/全效果exactly-once、跨库/文件/网络事务或完整外部执行环境恢复。Framework
+    独立公共合同继续验证。
   - 默认备份不承诺完整外部项目、用户数据库或远程环境恢复；不重证历史Goal/Review，退出按用户确认的需求变更记录，不能冒作旧测试通过。
   - 不降低原1k/10k/100k、5,292,436B、5000真实HTTP混压及15/10/20秒预算，不用独立5000正确性代计时；不新增skip/ignore掩盖仍成立失败。
   - workspace身份Runtime直接compose全局应用的旧正向要求已由用户A裁决取消；仅该组合方式独立拒绝，不豁免同workspace多会话并发、真实Host业务Review或任何原owner/数据/lifecycle验收。
+  - 第三方库、依赖和 vendored 上游代码的漏洞治理、仅为告警的依赖升级及精确风险复签退出本地验收。
 design_ref: docs/supreme/specs/2026-11-12T1749-SQLite会话存储与输出去重/design.md
 design_sections:
   - ref: design.md § 设计结论与授权边界
-    digest: sha256:e8172cd9d27e7c69edc6ce453ccc309c32e9c4b9664b28e78f76ef8452a6590d
+    digest: sha256:5816550f9061fcb4c8e9784e31632b4a467b544933bf36b692246eef22c93f7e
   - ref: design.md § 公开契约、依赖与正式文档
-    digest: sha256:68c8a9f05867befe15cdd1e04d71a5bda1bbdbd76b5755e4566c5f18ca0fdc3e
+    digest: sha256:8a9a08707905aecb69651610ac041720b73a45d753611f05e4a1cdf8a830a831
   - ref: design.md § 目标行为与范围
     digest: sha256:de454ebb7706abbe8f891bbbc6397827147b55c24c593b16be45202da3e286b9
   - ref: design.md § 统一任务入口与轻量持久化
@@ -173,7 +176,8 @@ todos:
       - echo-agent/AGENTS.md
       - echo-agent-cli/AGENTS.md
     acceptance:
-      - 当前源码适用完整功能/static/features/公开例子/构建和最终Review通过；精确依赖source/lock风险按原裁决单独执行，不借产品简化接受新风险。
+      - 在最终锁定输入上完成适用功能、静态检查、feature、公开示例、构建和安全
+        Review。验证自有权限与身份、文件和备份边界、外部输入及第三方调用接线，修复已确认的自有代码安全缺陷并执行回归。
       - Design/表映射/Goal/中文ADR/示例/官网及主根子仓规则按实际最终行为同步，5活动计划未完成Review和最终验证前ready；历史01/02/03/08与所有旧失败原字节保留。
       - 分别报告实现、当前源统一功能、当前源性能、需求取消/替代及剩余问题；人工GUI/Provider/手机/SDKHost/三语/mainCI/Git未取得资格分列，不自动交付。
 artifact_id: plan:2310ff53-2f06-4110-ae42-e5eb67a1bbb7

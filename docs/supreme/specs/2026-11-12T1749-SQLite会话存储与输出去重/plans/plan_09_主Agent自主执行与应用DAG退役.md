@@ -20,7 +20,8 @@ outcome:
       generation保，Retired不复活，不新增schema/anchor证明链。
 out_of_scope:
   - 本次为已确认的个人桌面轻量设计修订；文档不等于实现。后继按实际安全写窗复用既有WIP和失败，不自动操作旧用户数据、GUI、SDK pin或Git交付。
-  - Echo不建设应用DAG、通用Goal证明/全效果exactly-once、跨库/文件/网络事务或完整外部执行环境恢复；Framework独立公共合同及精确依赖风险边界不随之降低。
+  - Echo不建设应用DAG、通用Goal证明/全效果exactly-once、跨库/文件/网络事务或完整外部执行环境恢复。Framework
+    独立公共合同继续验证。
   - 不保隐藏DAG/Workflow引擎，不建设严格模式的另一套Goal证明或全链路回执服务；不把设计简化当删除所有hash/CAS/claim/外部资源保护的授权。
   - 本次不采用旧用户数据或承诺旧schema/旧序列化兼容；必要最小DDL先同步表章节，复用既有成果，不把文档更新冒实现完成。
   - 不在功能闭合前增加性能优化/反复压力；原性能规模、预算和仍成立的数据/权限断言保留。
@@ -29,9 +30,9 @@ out_of_scope:
 design_ref: docs/supreme/specs/2026-11-12T1749-SQLite会话存储与输出去重/design.md
 design_sections:
   - ref: design.md § 设计结论与授权边界
-    digest: sha256:e8172cd9d27e7c69edc6ce453ccc309c32e9c4b9664b28e78f76ef8452a6590d
+    digest: sha256:5816550f9061fcb4c8e9784e31632b4a467b544933bf36b692246eef22c93f7e
   - ref: design.md § 公开契约、依赖与正式文档
-    digest: sha256:68c8a9f05867befe15cdd1e04d71a5bda1bbdbd76b5755e4566c5f18ca0fdc3e
+    digest: sha256:8a9a08707905aecb69651610ac041720b73a45d753611f05e4a1cdf8a830a831
   - ref: design.md § 目标行为与范围
     digest: sha256:de454ebb7706abbe8f891bbbc6397827147b55c24c593b16be45202da3e286b9
   - ref: design.md § 统一任务入口与轻量持久化

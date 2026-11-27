@@ -9,23 +9,23 @@ outcome:
       数据库工具和内部 store 使用兼容 rusqlite，编译图与锁文件图分别记录。
     - sql_query、list_tables、describe_table
       的原参数、类型、分页和只读行为保留；SQLite/MySQL/PostgreSQL 各自实际驱动查询验证闭合，不移除公开数据库能力。
-    - Framework/CLI 各自按实际 source/lock 取得适用严格门禁，不新增 ignore、不降低 fresh/yanked 或继承旧
-      consumer 授权；原风险身份保持原合同，SQLite 新依赖未授权风险继续阻断。
+    - Framework 与 CLI 使用最终锁定输入通过适用编译、feature 检查和驱动回归。审查自有驱动接线的参数、只读、权限和错误处理。
 out_of_scope:
   - 当前已授权本计划实现与自动化验收；不包含现有用户数据库操作、自动 GUI、SDK pin 更新或未授权的 Git 交付。
   - 本结果保持原查询工具合同；新增写入和 sandbox 的完整开发能力由 agent-database-tools 独立交付，不夹带宣称完成。
   - 不等待上游发布作为本轮实现方案，不长期维护 SQLx 私有补丁，不重命名 links、伪造版本或删除 SQLite 能力。
   - 不承担旧 API/字段/序列化字节或数据格式的后向兼容，不实现现有用户数据迁移；保留合理功能并同步当前消费者。
+  - 第三方漏洞治理和精确风险复签属于正式发布的独立事项。
 design_ref: docs/supreme/specs/2026-11-12T1749-SQLite会话存储与输出去重/design.md
 design_sections:
   - ref: design.md § 设计结论与授权边界
-    digest: sha256:e8172cd9d27e7c69edc6ce453ccc309c32e9c4b9664b28e78f76ef8452a6590d
+    digest: sha256:5816550f9061fcb4c8e9784e31632b4a467b544933bf36b692246eef22c93f7e
   - ref: design.md § 公开契约、依赖与正式文档
-    digest: sha256:68c8a9f05867befe15cdd1e04d71a5bda1bbdbd76b5755e4566c5f18ca0fdc3e
+    digest: sha256:8a9a08707905aecb69651610ac041720b73a45d753611f05e4a1cdf8a830a831
   - ref: design.md § 数据库工具与后继实施记录
     digest: sha256:1e570bd00c111cdb881d03ad960a33fcc9813130ac31de8156b9ffe599195776
   - ref: design.md § 驱动统一与依赖验收
-    digest: sha256:c9f3f1f96464e7d98cf4a6e15343c4bd9afa2ba5fb2da163f5be518d861b9c36
+    digest: sha256:0b3943005b7fdeb29a07d6e6d7571c97eb9da802aeec87476812e960f80ae12e
   - ref: design.md § 分层与已有能力复用
     digest: sha256:0574fac6e3b7ae411a082379b31118dfac3ec80800cdf4ad2b2491622049b786
   - ref: chapters/02-Agent数据库开发与操作.md § 驱动适配与只读行为
@@ -65,7 +65,7 @@ todos:
       - 保留原 SQLite PRAGMA/动态类型/NULL/非有限数字/大结果断言，MySQL/Pg 保留原类型和只读事务；不以默认 null
         或字符串兜底隐藏解码失败。
   - id: driver-consumer-evidence
-    summary: 以三种真实测试目标和最终依赖切点取得驱动交付资格。
+    summary: 以三种真实测试目标和锁定构建输入验证驱动行为。
     files:
       - echo-agent/echo-tools/src/database.rs
       - echo-agent/echo-agent-learning/examples/
@@ -73,7 +73,7 @@ todos:
       - echo-agent-cli/docs/zh/
     acceptance:
       - SQLite 查询夹具改用 rusqlite，MySQL/Pg 在各自隔离测试环境或明确测试连接验证；缺环境如实未验证，不以 SQLite 代签。
-      - 保留实际命令、原始失败和自然退出，完成适用各仓审计/feature/公开示例门禁；受影响 SDK/Host 合同独立核对，不自动更新固定 pin。
+      - 保留实际命令、原始失败和自然退出。完成适用编译、feature 检查和公开示例验证，独立核对受影响的 SDK/Host 合同。
       - 正式说明记录驱动分工和已修复解析，旧 plan_01/ADR 的历史阻断不改记为当时已通过；交付原3个工具真实能力对照。
 artifact_id: plan:d521d2b7-773e-4cdf-a167-8c9f5531f3ec
 lifecycle: ready

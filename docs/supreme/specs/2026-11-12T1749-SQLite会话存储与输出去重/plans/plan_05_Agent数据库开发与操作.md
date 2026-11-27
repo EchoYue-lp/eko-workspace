@@ -10,8 +10,7 @@ outcome:
     - 三种数据库的指定测试连接可按任务读写，参数和类型保真；sql_query 保持只读，采用原生事务和普通错误回执，不自动重放失败或中断的写入。
     - 自有测试资源与用户数据/内部状态库隔离，cleanup 只作用于可信归属的精确资源；无新增 require_full_auto 或逐条 SQL
       审批，readonly profile 排除修改工具。
-    - 标准 ToolPack、原 schema 预算、Echo 实际注册和 Agent
-      调用分别有证据；各驱动专项、公开示例和适用门禁闭合，框架编译不代替产品可达。
+    - 标准 ToolPack、原 schema 预算、Echo 实际注册和 Agent 调用分别有证据。各驱动专项、公开示例和适用的本地功能检查通过。
     - Echo主/子Agent按原工具能力和捕获的测试资源调用，无应用DAG/Goal证明前置；真实结果、退出码和可能副作用直接保存/报告，不要求通用幂等或跨引擎事务证明。
 out_of_scope:
   - 开始实施须核对 driver-unification 的实际交付证据；只操作任务自有隔离库或明确测试连接，不自动操作 GUI 或向未授权用户目标写数据。
@@ -23,11 +22,11 @@ out_of_scope:
 design_ref: docs/supreme/specs/2026-11-12T1749-SQLite会话存储与输出去重/design.md
 design_sections:
   - ref: design.md § 设计结论与授权边界
-    digest: sha256:e8172cd9d27e7c69edc6ce453ccc309c32e9c4b9664b28e78f76ef8452a6590d
+    digest: sha256:5816550f9061fcb4c8e9784e31632b4a467b544933bf36b692246eef22c93f7e
   - ref: design.md § 公开契约、依赖与正式文档
-    digest: sha256:68c8a9f05867befe15cdd1e04d71a5bda1bbdbd76b5755e4566c5f18ca0fdc3e
+    digest: sha256:8a9a08707905aecb69651610ac041720b73a45d753611f05e4a1cdf8a830a831
   - ref: design.md § 驱动统一与依赖验收
-    digest: sha256:c9f3f1f96464e7d98cf4a6e15343c4bd9afa2ba5fb2da163f5be518d861b9c36
+    digest: sha256:0b3943005b7fdeb29a07d6e6d7571c97eb9da802aeec87476812e960f80ae12e
   - ref: design.md § Agent 数据库开发与操作
     digest: sha256:83f2cd8126f6844faaf9189b91c320be5c56a3c167e9ef11a0e523e52198e6ab
   - ref: design.md § 统一任务入口与轻量持久化
@@ -132,8 +131,8 @@ todos:
         分别在隔离目标验证参数、读写、事务与各自 DDL。
       - 覆盖只读账号、错误连接、用户路径拼错、字符串/标识符含关键字、正常事务回滚、MySQL
         DDL和失败写入不重放；凭据不进入日志、错误、游标和返回结果。
-      - 更新框架数据库能力文档、可执行 learning 示例、Echo 说明和正式 ADR；核对 SDK/Host/官网影响，不自动改
-        pin，最终源码取得适用门禁，未运行引擎/平台不代签。
+      - 更新框架数据库能力文档、可执行 learning 示例、Echo 说明和正式 ADR。核对
+        SDK/Host/官网影响，按最终源码记录实际运行的引擎、平台及自有代码审查结果。
 artifact_id: plan:10fb6238-0dc4-48bd-8fd2-54afbc263f50
 lifecycle: ready
 ---

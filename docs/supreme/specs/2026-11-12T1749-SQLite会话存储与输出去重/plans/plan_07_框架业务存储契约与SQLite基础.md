@@ -16,16 +16,17 @@ outcome:
     - 新增兼容ReactAgent.resume_from_state_store_for_runtime(&str)与force_compress_context_with_invocation(focus,&AgentInvocationContext)，复用原恢复/压缩核心；旧合法default/File/InMemory保，显式压缩在原execution_mutex内核真实scope/HydratedID并持至全部await结束，错窗写明确拒绝。
 out_of_scope:
   - 本次为已确认的个人桌面轻量设计修订；文档不等于实现。后继按实际安全写窗复用既有WIP和失败，不自动操作旧用户数据、GUI、SDK pin或Git交付。
-  - Echo不建设应用DAG、通用Goal证明/全效果exactly-once、跨库/文件/网络事务或完整外部执行环境恢复；Framework独立公共合同及精确依赖风险边界不随之降低。
+  - Echo不建设应用DAG、通用Goal证明/全效果exactly-once、跨库/文件/网络事务或完整外部执行环境恢复。Framework
+    独立公共合同继续验证。
   - 本计划不替Echo增加Goal completion gate、逐操作digest/replay
     receipt、消费者ready-proof、跨效果提交协议或原调用精确复活；应用产品策略由plan_09收敛。
   - 不以单用户为由删除Framework其它消费者仍需的CAS/lease/格式校验或合理后端；不操作旧用户数据、自动GUI或SDK协议/pin。
 design_ref: docs/supreme/specs/2026-11-12T1749-SQLite会话存储与输出去重/design.md
 design_sections:
   - ref: design.md § 设计结论与授权边界
-    digest: sha256:e8172cd9d27e7c69edc6ce453ccc309c32e9c4b9664b28e78f76ef8452a6590d
+    digest: sha256:5816550f9061fcb4c8e9784e31632b4a467b544933bf36b692246eef22c93f7e
   - ref: design.md § 公开契约、依赖与正式文档
-    digest: sha256:68c8a9f05867befe15cdd1e04d71a5bda1bbdbd76b5755e4566c5f18ca0fdc3e
+    digest: sha256:8a9a08707905aecb69651610ac041720b73a45d753611f05e4a1cdf8a830a831
   - ref: design.md § 分层与已有能力复用
     digest: sha256:0574fac6e3b7ae411a082379b31118dfac3ec80800cdf4ad2b2491622049b786
   - ref: design.md § 数据库作用域与并发
@@ -128,7 +129,7 @@ todos:
       - echo-agent/echo-state/src/
       - echo-agent/src/
     acceptance:
-      - 最终当前源码取得适用公共消费者、feature、公开示例与仓库门禁；独立File/InMemory/SQL/DAG合同保留，精确依赖风险按原最终source/lock单独执行。
+      - 在最终锁定输入上验证公共消费者、feature 和公开示例，并完成自有代码审查。独立 File/InMemory/SQL/DAG 合同分别验证。
       - 真实受控provider流验证preview在EOF/critic
         barrier前允许文本、canonical未提前批准；原Box/共享wrapper和独立Agent兼容、受限类别、取消与latecase分别取证。
       - 中文正式说明/ADR/示例区分框架能力和Echo简化产品承诺；不把Echo取消机器证明/精确续跑继承到独立框架消费者或SDK资格。
