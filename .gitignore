@@ -7,6 +7,7 @@
 .worktrees/
 .zcode/
 **/.eko/
+**/.echo/
 **/.eclip/
 
 # Independent local projects that are not part of this superproject
