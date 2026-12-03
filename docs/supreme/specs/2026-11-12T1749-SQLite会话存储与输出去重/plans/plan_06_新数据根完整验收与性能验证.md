@@ -43,7 +43,7 @@ design_sections:
   - ref: design.md § 异常与恢复场景
     digest: sha256:904b9919c13e22d68100d7746bc9bcbd6aad0f9fa1631477f0903a5561fe08a6
   - ref: design.md § 验收标准与证据口径
-    digest: sha256:d94290ac403d1511fc34bf0ebad50216f6409226f2fc57e4f046a108529a8dc4
+    digest: sha256:55f14a85d31a20dbb050502db1c4fca7df88f9b83fc9ea9d3415125e5cec5c6f
   - ref: design.md § Echo 产品命名与身份
     digest: sha256:3e3a1f62700de26a8d0bcba6c9a655a64fd75ef7a8365074532e11af39bb12d4
   - ref: chapters/01-数据库表设计.md § 统一任务身份与存储归属

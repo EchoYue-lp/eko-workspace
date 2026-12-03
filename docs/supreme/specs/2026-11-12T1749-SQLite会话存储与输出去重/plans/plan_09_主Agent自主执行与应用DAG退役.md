@@ -18,6 +18,8 @@ outcome:
     - 删除重建后原普通producer base raw slot或canonical[tag,base,oneUUID] checkpoint
       family在新Run/continue/managed恢复导入/manual压缩完整消费；原产品会话/session/Run、初代/import与其它合法Task/Frame
       generation保，Retired不复活，不新增schema/anchor证明链。
+    - 用桌面正常入口重开工具密集会话，先看到连续的用户输入和已确认最终回复。展开执行过程后能追溯原工具、审批和子智能体调用。浏览、展开与继续发送各有独立耗时和失败状态，按原冷打开正文可见不超过
+      1 秒的目标取得人工结果。
 out_of_scope:
   - 本次为已确认的个人桌面轻量设计修订；文档不等于实现。后继按实际安全写窗复用既有WIP和失败，不自动操作旧用户数据、GUI、SDK pin或Git交付。
   - Echo不建设应用DAG、通用Goal证明/全效果exactly-once、跨库/文件/网络事务或完整外部执行环境恢复。Framework
@@ -44,7 +46,7 @@ design_sections:
   - ref: design.md § 业务表权威与状态恢复
     digest: sha256:ec82184a7e63eb1d0560b75e13c83f78f7d3617928c48cb51954e8beed54787b
   - ref: design.md § 历史分页与界面接纳
-    digest: sha256:b15ff51b40484f1352b0c35880db324b004abed90aed7dba27fbdfc1cacc07ce
+    digest: sha256:3499a8bc74b7c24de68a3a1048363ce2e24783d8cffe3b75ed3b260f4a61af4c
   - ref: design.md § Fork、删除与保留
     digest: sha256:f7fe00d9a33c76f84af4a1eff47adaa607eabec2935b4a7ab4bb70473afa44a5
   - ref: chapters/01-数据库表设计.md § 统一任务身份与存储归属
@@ -184,6 +186,74 @@ todos:
       - 显式create沿原identity lock→删除admission→handoff guard，在真实Deleted
         epoch上CAS重建并核更高Live；普通ensure不自动复活，未完整删除/迟到/冲突保原拒绝。原runtime
         Retired/scope/index/CAS权威保持，不新DDL/目的表或重证链；现有Tombstoned101原失败保留，后继阶段not_reached不补签。
+  - id: conversation-navigation-without-message-counts
+    summary: 侧栏、归档和搜索使用会话摘要，工作空间切换复用原切换回执。
+    files:
+      - echo-agent/echo-core/src/memory/conversation.rs
+      - echo-agent/echo-state/src/memory/sqlite_conversation.rs
+      - echo-agent-cli/src/tauri/commands/conversations.rs
+      - echo-agent-cli/src/tauri/commands/workspace.rs
+      - echo-agent-cli/web-frontend/src/components/layout/LeftSidebar.tsx
+      - echo-agent-cli/web-frontend/src/components/sessions/ArchivedConversationsPanel.tsx
+      - echo-agent-cli/web-frontend/src/stores/conversationStore.ts
+      - echo-agent-cli/web-frontend/src/stores/workspaceStore.ts
+      - echo-agent-cli/web-frontend/src/api/endpoints.ts
+      - echo-agent-cli/web-frontend/src/types/api.ts
+    acceptance:
+      - 摘要携带会话身份、标题、更新时间与已有归档和支线信息。SQLite
+        的列表与搜索语句省略逐会话消息计数。原正文搜索的命中范围与结果顺序保持，搜索命中工具正文时按原权限和可见性导航。
+      - 工作空间切换省略仅供 debug_conversation_count 的完整会话列表查询。通过实际 IPC 和 SQL
+        记录核对列表、搜索与切换，无逐会话 COUNT(*) 和调试列表附加查询。
+      - 最近任务、搜索、工作空间和归档界面均省略消息数。独立 Framework
+        计数接口、历史冻结边界和恢复回执按各自语义保留计数。主会话、用户支线与顶部子智能体导航分别验证。
+  - id: visible-dialogue-history-page
+    summary: 冷打开和向上翻页使用同一轻量轮次页，直接返回可见用户输入、已确认最终回复和实际轮次状态。
+    files:
+      - echo-agent-cli/src/tauri/commands/conversations.rs
+      - echo-agent-cli/src/tauri/commands/conversations_history.rs
+      - echo-agent-cli/echo-agent-app-core/src/chat_event_log/chat_event_store.rs
+      - echo-agent-cli/echo-agent-app-core/src/chat_event_log/native_display.rs
+      - echo-agent/echo-state/src/memory/sqlite_conversation_history.rs
+      - echo-agent-cli/web-frontend/src/api/endpoints.ts
+      - echo-agent-cli/web-frontend/src/stores/conversationStore.ts
+      - echo-agent-cli/web-frontend/src/components/chat/ConversationTimeline.tsx
+    acceptance:
+      - 复用当前作用域、冻结快照和排他 keyset 游标。按真实用户输入的顺序选取最近可见轮次，复用 chat_turn
+        的会话定位和已保存的输入关联。通过消息主键或来源索引点查原用户正文与已确认的最终回复。普通输入、排队后接纳与 steer
+        复用各自原关联，回合状态行和重复执行行不能被算成新的用户输入。
+      - 最终回复复用已有发布来源与核验规则，保留已确认正文、来源缺失、等待、失败、取消和中断等真实结果。当前格式已有会话用有界查询取得仍可验证的记录。查不到精确对应项时只对受影响轮次标明缺失，禁止用最新
+        assistant 文本或根轮次相同推定最终回复。
+      - 响应只传一次页级快照和作用域。每轮以稳定身份携带用户输入、最终回复的正文或续读引用、原状态和过程入口。按最终编码字节预算装页，整页不超过原
+        512 KiB。超长可见正文用原字节数及 SHA 引用续读。继续页从实际返回的最早轮次续读，便于验证追加尾部后无漏、无重及滚动定位稳定。
+      - 首开及普通翻页均不调用执行详情、工具摘要、用量统计或模型窗口恢复。采集原 IPC 调用与 SQL
+        足迹验证首显没有逐消息补读或过程表扫描。等价受控夹具覆盖 149 条消息、密集工具输出及三次子调用，最近问题和最终回答先可见。
+  - id: expand-history-execution-on-demand
+    summary: 执行过程按原轮次和执行身份分页，点击具体条目再读取原件。
+    files:
+      - echo-agent-cli/echo-agent-app-core/src/chat_event_log/native_display_activity.rs
+      - echo-agent-cli/src/tauri/commands/conversations_history_display.rs
+      - echo-agent-cli/src/tauri/commands/tool_executions.rs
+      - echo-agent-cli/web-frontend/src/lib/nativeHistoryRead.ts
+      - echo-agent-cli/web-frontend/src/lib/nativePresentation.ts
+      - echo-agent-cli/web-frontend/src/stores/conversationStore.ts
+      - echo-agent-cli/web-frontend/src/components/chat/ConversationTimeline.tsx
+    acceptance:
+      - 点击执行过程才按确定的原轮次、执行和快照批量取活动摘要与工具状态。复用原工具输出、参数、推理和资源引用，点单项时再读原字节。翻页以实际活动位置推进。同一快照下的重复展开可复用已读数据或合并同一在途读。
+      - 同一根轮次内的多个执行分别读取活动。后端按与前端一致的具体执行归属分类，只有根归属的活动由会话级入口去重展示。保留来源拒绝和真实未知状态，坏记录不覆盖已确认正文或无关活动。
+      - 展开后再折叠、切换 A→B→A 或删除重建时，原加载结果只在所属会话和快照仍有效时发布。迟到或跨作用域数据进入隔离路径。顶部子智能体查询及活跃
+        HITL 沿原独立入口验证。
+  - id: restore-history-context-on-first-send
+    summary: 普通浏览直接进入历史，首次发送以原检查点和发送准入恢复上下文。
+    files:
+      - echo-agent-cli/src/tauri/commands/conversations.rs
+      - echo-agent-cli/echo-agent-app-core/src/managed_conversation.rs
+      - echo-agent-cli/web-frontend/src/stores/conversationStore.ts
+      - echo-agent-cli/web-frontend/src/components/chat/ChatPanel.tsx
+      - echo-agent-cli/web-frontend/src/hooks/useTauriChat.ts
+    acceptance:
+      - 用户可在历史打开后输入草稿。首次提交复用原 scope、快照及模型窗口恢复，取得可发送回执后交给原发送路径。并发提交只共享同一恢复工作，发送按原
+        input 身份和防重逻辑执行。
+      - 记录正常首次发送、恢复失败后重试、等待时切会话或取消、以及已有活跃轮次四类真实路径。失败保留草稿，旧恢复回执不能授权新会话发送。Fork、Side、历史重发和需要恢复的入口沿各自原接纳顺序验证。
   - id: product-consumers-and-assertion-mapping
     summary: 同步真实前后端消费、文档和退役用例映射后进入统一验收。
     files:
@@ -205,6 +275,16 @@ artifact_id: plan:df5f54c5-9850-4ee8-8632-6e025923eda9
 lifecycle: ready
 ---
 ## Notes
+
+冷历史切片以受控工具密集会话为基线。上一轮读取 50 条原生消息时，单计展示元数据已有 639,897 B；17 项分页回归覆盖了超限缩页和连续翻页。本轮需复现真实首屏、受控用量和过程展开，保留这些原切点的字节与结果。
+
+读路径按用户动作分开。侧栏只发摘要列表请求。点会话发一次轮次页请求，翻页使用其冻结快照和游标。点过程发原轮次活动页请求，点条目再发原字段读取请求。点发送触发模型窗口恢复。首版轮次页建议最多 20 轮，沿 512 KiB 上限装页，以受控样本实际响应大小和首显耗时验证该参数。
+
+先在同一受控快照上取得优化前的阶段耗时和查询数，用相同构建配置测优化后结果。分别记录 SQLite 选页、组装及序列化、IPC 字节数、首个正文可见、过程展开首屏和恢复就绪。另记打开及普通翻页触发的过程详情数、重复读页数，以及首次发送请求数。现有 Plan 06 继续承担功能闭合后的原规模性能验收。
+
+当前实现按消息序号和冻结快照选取对话页，并按原发布事实核验最终回复。后续按完整轮次分页需要把输入接纳的原 turn ID 关联到用户正文的持久消息主键。当前 ConversationInputReceipt 保留输入 ID 和 turn ID，正文行保留消息主键和序号，TranscriptProjectionSettlement 对外提供批次和代次。普通输入、排队输入及 steer 的逐条关联仍需从各自的保存路径接通。受控 149 条消息的 SQL 和 IPC 足迹，以及真实桌面首屏 ≤1 秒，仍待验收。
+
+格式 9 退役 `echo_agent_history_entry`、`echo_agent_retention_ref` 和重复的 `idx_chat_publication_conversation`。新库的发布记录点查和有序列表使用现有复合主键。当前表目录记录实际 DDL，统一恢复与性能验收仍由 Plan 06 承接。
 
 2026-11-22用户A已批准两兼容runtime入口及必要接线验收：旧合法default/初代/import保持，错hydrated窗口写明确拒绝；普通Root原base slot或canonical checkpoint family复用原CAS/index，其它合法Task/Frame generation保留，不加anchor证明链/表。原Outcome/身份/依赖/ready及旧源码失败不变；显式create真实Tombstoned101后继not_reached，r180局部25P/84P/14P不签新增源码。
 

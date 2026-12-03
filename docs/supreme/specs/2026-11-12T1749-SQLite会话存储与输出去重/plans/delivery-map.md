@@ -29,7 +29,7 @@ outcomes:
       JSONL，保留可靠执行、恢复与目标验收。
     depends_on:
       - storage-contracts
-design_revision: sha256:fd13528c7b7ca541a91b70a33d195a3f83da917fab4d34747a0349d4b36453c2
+design_revision: sha256:696ddc4106501d9968b6545e0e5d822d3f7f508637441f1a047abf314c8192c5
 ---
 2026-11-22用户A已批准两兼容runtime入口及必要接线验收：旧合法default/初代/import保持，错hydrated窗口写明确拒绝；普通Root原base slot或canonical checkpoint family复用原CAS/index，其它合法Task/Frame generation保留，不加anchor证明链/表。原Outcome/身份/依赖/ready及旧源码失败不变；显式create真实Tombstoned101后继not_reached，r180局部25P/84P/14P不签新增源码。
 
