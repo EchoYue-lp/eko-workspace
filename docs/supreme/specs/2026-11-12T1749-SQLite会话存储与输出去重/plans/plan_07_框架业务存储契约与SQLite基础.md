@@ -115,6 +115,8 @@ todos:
       - echo-agent/src/state/
       - echo-agent/src/agent/snapshot.rs
     acceptance:
+      - 格式 11 复用 SQLite owner、公开存储 trait 和事务参与者。新库在同一事务创建身份及必需 schema，写入前拒绝旧格式和部分初始化库。Framework 独立 SQLite 保留原格式、合同和回归。
+      - Echo 的新建、重开、只读检查与快照检查共同核对已注册 DDL。故障样本分别缺业务表、会话索引、窗口索引和 IM 退役触发器，拒绝后的数据库字节须与原件一致。
       - 复用既有内容池、typed消息/窗口、基础FK/唯一键和短事务；仍有实际并发风险或公共合同需求的CAS/格式校验保留，不在Echo普通状态更新上强制多层head/audit/op/receipt。
       - raw/approved不双份正文，None/空/变换、native/opaque/签名/工具参数/大整数逐值保真；完整hydrate与有界页面分开，preview不进入持久化/恢复/备份权威。
       - Echo仅初始化需要的业务组件，不以通用journal或其可选目录作为业务接入前提；读写错owner明确失败，不换目录/回读旧文件兜底。
@@ -225,3 +227,7 @@ quiet性能父矩阵随后已实际自然0、24m40.743，覆盖100k；原5repeat
 ### 2026-11-16 Framework 独立能力边界
 
 存储契约 Outcome/身份保持。Echo 产品不再依赖通用 DAG，但 Framework 作为独立库继续保留合理公开图能力。原 Notes 中“显式图/CurrentAgent 为 Echo 必需”的要求已被最新设计取代；其它源码/失败和各受测切点不变。新应用收敛由 plan_09 承接。
+
+### 2026-12-07 应用格式与联合事务
+
+应用格式已接入共享 SQLite owner 的创建、只读验形、备份校验和退役删除。联合窗口与 transcript 提交以同一物理 owner 核对后调用存储参与者。Framework 独立后端继续使用原 schema。Framework `echo_state` 全库 573 项、联合提交运行态 12 项定向用例已通过，均保当前源码切点。

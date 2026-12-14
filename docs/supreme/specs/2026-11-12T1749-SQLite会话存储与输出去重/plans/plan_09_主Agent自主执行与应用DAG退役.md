@@ -267,6 +267,8 @@ todos:
       - echo-agent/AGENTS.md
       - echo-agent-cli/AGENTS.md
     acceptance:
+      - GUI、IM、cron 和子 Agent 使用同一格式 11 装配提交消息、Run、工具尝试及 HITL。以不同传输粒度重放同一逻辑输出，对照持久业务记录与公开边界。按格式 10 表及控制类型逐项核对替代接口后退役旧发布链。
+      - 重连、投递、Fork／Side、导入导出、删除重建、引用回收与新根恢复消费同一套记录。新根禁用旧格式采用，旧 epoch 的迟到写必须拒绝。
       - 当前Rust
         JSON进入原transport/store/hook/组件；工作判断/运行/送达不混态，preview的未批准/受限类别/reset/迟到/发送就绪继续原合同，日志详情可读且不假完整。
       - 旧用例/源码/失败逐条记仍成立、用户取消/替代、Framework独立合同；证明链退出不等修绿，owner/数据/权限/真实HTTP/HITL/必要去重和性能预算不减，不批量skip/ignore。
@@ -295,3 +297,15 @@ lifecycle: ready
 ### 历史Notes（仅原切点，非本次新增保证）
 
 用户于2026-11-16明确确认Echo应用退出通用DAG。本计划为已改变的应用Outcome创建新身份，承接原SQLite Goal既有可复用成果；plan_08保留原结果并abandoned，不能据编号从头重做或丢WIP/真实失败。先当前功能开发与定向正确性，固定源统一功能和备份后才由plan_06执行性能。Framework独立可选DAG、精确依赖/用户数据/SDK/GUI/Git边界不扩张。
+
+### 2026-12-07 格式 11 的应用接线
+
+AppCore 部分接纳和装配入口已通过 SQLite 事务参与者复用原数据库。格式 11 的紧凑 transcript 目前由隔离测试入口构造。计划剩余工作是完善应用物理表、把原执行保存和窗口恢复接到该格式，并完成历史、渠道、删除、导入导出及备份的整套切换。
+
+### 2026-12-10 格式 11 切换进度
+
+现有生产新根装配已开启格式 11，并共用 transcript、模型窗口和应用 SQLite owner。完整历史、Fork 与晚到补认仍引用原发布见证。会话列表已增加有界续页，Side 状态读取按当前页父会话收敛，导出的原生字段和前端唯一调用来源合并已有当前 wire 回归。退役前仍需把逐片聊天日志和后台运行写入移入活跃 owner 的有界缓冲，补齐消息与 checkpoint 内容引用回收，并用当前源码重新生成 Rust wire。状态保持 `ready`。[验收切点](../reports/schema-and-history-loading-review-20261204.md#2026-12-10-新根生产与历史载体回执)
+
+### 2026-12-11 流式恢复进度
+
+GUI 重连已从原活跃 owner 接回有界预览。共用格式 11 owner 的主执行不再重复写入未封口片段的 TaskRuntime Notes。IM 将同批次同正文的 pending 更新合为一次。聊天流仍保存逐片发布见证供完整历史、Fork 和晚到正文补认使用，IM 未封口正文仍随批次入库。须完成这些读写切换及两种传输粒度的逐表增量验收后才能退役。状态保持 `ready`。[实施记录](../reports/schema-and-history-loading-review-20261204.md#2026-12-11-默认启动与流式恢复)
