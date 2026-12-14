@@ -29,8 +29,10 @@ outcomes:
       JSONL，保留可靠执行、恢复与目标验收。
     depends_on:
       - storage-contracts
-design_revision: sha256:696ddc4106501d9968b6545e0e5d822d3f7f508637441f1a047abf314c8192c5
+design_revision: sha256:9aab0d88b4c6206394054d0dc27e92737b418a5145a5e8cadca71ed1a7abca66
 ---
+2026-12-14 轻量化会话存储沿用原交付关系。plan_07 保持模型协议和窗口语义，plan_09 按完整消息与工具尝试切换读写，plan_06 验证不同切分下的写入量、中断和恢复。原执行结果仅覆盖原版本。
+
 2026-11-22用户A已批准两兼容runtime入口及必要接线验收：旧合法default/初代/import保持，错hydrated窗口写明确拒绝；普通Root原base slot或canonical checkpoint family复用原CAS/index，其它合法Task/Frame generation保留，不加anchor证明链/表。原Outcome/身份/依赖/ready及旧源码失败不变；显式create真实Tombstoned101后继not_reached，r180局部25P/84P/14P不签新增源码。
 
 2026-11-21会话权限身份修订：用户已明确批准DB内唯一/跨DB同原始ID独立、跨新Run稳定/删除重建新epoch、批准与denial同完整身份、原producer实际pin及最小ToolExecutionScope默认回调、物理copy/独立恢复copy隔离和默认child真实policy/service/HITL验收。原Outcome/ID/交付引用/依赖/ready保持；本次文档及官方绑定校验不签业务实现或运行通过。

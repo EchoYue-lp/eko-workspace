@@ -31,7 +31,7 @@ design_sections:
   - ref: design.md § 目标行为与范围
     digest: sha256:de454ebb7706abbe8f891bbbc6397827147b55c24c593b16be45202da3e286b9
   - ref: design.md § 统一任务入口与轻量持久化
-    digest: sha256:44510c4a5be9ba21c2c6716957c4d52a0d4a2318626cae9fd3238756a7774bce
+    digest: sha256:682b92830a979f20094a83dc4740508b8db52ca686ce2063c03cb4d392bce6fc
   - ref: design.md § 工作安排、Agent执行与目标验收
     digest: sha256:d0fb3f7f2e65346aee2c75119aa5d6cdc2755eb21c749dbabc7ec80e66f4cb49
   - ref: design.md § 数据库作用域与并发
@@ -39,15 +39,15 @@ design_sections:
   - ref: design.md § 业务表权威与状态恢复
     digest: sha256:ec82184a7e63eb1d0560b75e13c83f78f7d3617928c48cb51954e8beed54787b
   - ref: design.md § 新数据根、备份与恢复
-    digest: sha256:206ce5642db8ab9553dacaca79a110035a752028f25ca26143383cdfcfa058e1
+    digest: sha256:77b54e0864186df27180a2c73ea2e1866661e8b5dd507a43149db76255f32134
   - ref: design.md § 异常与恢复场景
     digest: sha256:904b9919c13e22d68100d7746bc9bcbd6aad0f9fa1631477f0903a5561fe08a6
   - ref: design.md § 验收标准与证据口径
-    digest: sha256:55f14a85d31a20dbb050502db1c4fca7df88f9b83fc9ea9d3415125e5cec5c6f
+    digest: sha256:0bad3954afb8a004948fefb2e6d4fb818b36ad1f8d422ce9ab87e9dfeb3e7725
   - ref: design.md § Echo 产品命名与身份
     digest: sha256:3e3a1f62700de26a8d0bcba6c9a655a64fd75ef7a8365074532e11af39bb12d4
   - ref: chapters/01-数据库表设计.md § 统一任务身份与存储归属
-    digest: sha256:e25731488ecdcd260d5c183515c4050d90ca59d5bed046f72636be33c760eae8
+    digest: sha256:b0fc0f91931a5178b951d2fdaedf2a7d8a1bccc7c6af9ab3be23a27fececf2c6
   - ref: chapters/01-数据库表设计.md § 业务当前状态、历史与保留
     digest: sha256:35ca5be8cb9580586e523708bf66778e310552e419ecffea08601c61d50ab4dc
   - ref: chapters/01-数据库表设计.md § 必要事务与入口去重
@@ -72,6 +72,10 @@ design_sections:
     digest: sha256:c920afa0743aa4cb8f36b80bf8a3695081e9221f40952e4d43b811482ecf0d86
   - ref: chapters/03-主Agent执行与应用DAG退役.md § 普通 Root 重建、恢复与压缩的同 generation 消费
     digest: sha256:3b3a65e9dd54942e880a91824dbafec185abf1365f5c5a05944a42a0c93f26c3
+  - ref: design.md § 按模型调用保存会话
+    digest: sha256:96f2e32354dcfd3022ce96933044662d19b929229e017286a2a85dcaaf54b405
+  - ref: chapters/01-数据库表设计.md § 按调用保存的读写范围
+    digest: sha256:4c3fdf4be554aec055d7f011da9bb0ab129cdeeba118ea48d63847ae36debf92
 delivery_ref: docs/supreme/specs/2026-11-12T1749-SQLite会话存储与输出去重/plans/delivery-map.md#fresh-validation
 todos:
   - id: fresh-root-functional-rehearsal
@@ -138,6 +142,7 @@ todos:
       - 必要新增runtime admission读仅原owner的authority/index/typed
         checkpoint，记录实际代次数和物理结算/耗时；permission
         callback/pin零新增IO。原r180Tombstoned101及后继not_reached、current25P/84P/14P均保原源，不由文档/NoRun或后继局部通过续签完整功能。
+      - 同一组完整内容分别按整块和细碎增量输入。示例覆盖一问、两次模型调用、两个并发工具及其结果，记录一条输入、两条助手消息和两组工具调用及结果。验证思考块顺序、原始与批准视图、隐私边界和同一身份去重。
   - id: new-format-recovery-and-backup
     summary: 验证中断后新执行接续、本地短事务和应用数据一致备份包。
     files:
@@ -156,18 +161,24 @@ todos:
         ID仍属各自原DB，权限仍按物理原owner/epoch隔离，原schema/SHA/FK/包文件断言不变。
       - 用真实创建入口验证完整内部编号被拒且无新增行。删除后由独立 Framework checkpoint 先打开
         scope，再验证普通聊天继续、旧退休记录和独立 checkpoint 保真。缺失或不匹配的退休记录拒绝。
+      - 分别在未完成回复、工具效果未知、工具结果已提交和最终回复已确认时中断。重开只恢复已保存结果，阶段接续不重复执行或投递，取消和失败不显示成功。
   - id: controlled-performance-and-space
     summary: 固定源码测量业务表路线的空间、历史与恢复性能。
     files:
       - echo-agent-cli/echo-agent-app-core/tests/
       - echo-agent-cli/docs/zh/architecture/
     acceptance:
-      - 绑定格式 10 源码、features、profile、程序和合成输入。以同一逻辑夹具记录两个格式的逐回合逐表增量及最终表数，区分常驻表、可选表、FTS 虚表和影子表。
-      - 记录打开、滚动、列表和续聊就绪的冷暖分布，以及 SQL／IPC 次数和传输字节。报告与 1k 场景 300／100／100 ms p95 及 15 张常驻业务表评审目标的差距。
+      - 绑定格式 10
+        源码、features、profile、程序和合成输入。以同一逻辑夹具记录两个格式的逐回合逐表增量及最终表数，区分常驻表、可选表、FTS
+        虚表和影子表。
+      - 记录打开、滚动、列表和续聊就绪的冷暖分布，以及 SQL／IPC 次数和传输字节。报告与 1k 场景 300／100／100 ms p95 及
+        15 张常驻业务表评审目标的差距。
       - 仅用统一功能通过的同源稳定程序在安静窗口执行原1k/10k/100k、5,292,436B及5000真实HTTP混合压力，保15/10/20秒与原分页/字节/重复次数预算；独立5000正确性不替计时命令。
       - 含退出严格协议的旧载体保原件与出口，当前替代载体按同负载和仍成立数据/权限/HITL/必要去重断言执行，不宣称旧原命令0；不足或失败如实报告。
       - 记录准备、查询/翻页/完整恢复/保存/冷开/终态/发送和总成本，DB/索引/WAL/SHM/管理文件/外部空间及样本局限齐全；不把开销挪出总体计时或以降低阈值换通过。
       - 性能改源前测量定位，最小优化后先复验受影响功能再重测；旧source/profile候选和人工GUI目标不续签。
+      - 固定输入、模型调用和完整块，改变流式切分。对比流中、结束及重开后的逐表行数、实际写入次数、索引和载体字节。禁止把逐片数据藏进
+        JSON、Trace 或备份，禁止先逐片写再删除。原负载、预算和保真断言不变。
   - id: final-sources-and-delivery
     summary: 按最终来源闭合正式文档、门禁与交付。
     files:

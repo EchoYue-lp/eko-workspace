@@ -30,7 +30,7 @@ design_sections:
   - ref: design.md § Agent 数据库开发与操作
     digest: sha256:83f2cd8126f6844faaf9189b91c320be5c56a3c167e9ef11a0e523e52198e6ab
   - ref: design.md § 统一任务入口与轻量持久化
-    digest: sha256:44510c4a5be9ba21c2c6716957c4d52a0d4a2318626cae9fd3238756a7774bce
+    digest: sha256:682b92830a979f20094a83dc4740508b8db52ca686ce2063c03cb4d392bce6fc
   - ref: chapters/02-Agent数据库开发与操作.md § 使用目标与作用域
     digest: sha256:26c9500fdfd380775122dbe4c7c02976b5ce65d9e848824ff00ed0977bae6401
   - ref: chapters/02-Agent数据库开发与操作.md § 最小工具接口

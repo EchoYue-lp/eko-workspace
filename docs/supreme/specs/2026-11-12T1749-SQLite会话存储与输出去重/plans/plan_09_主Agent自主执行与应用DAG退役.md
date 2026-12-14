@@ -38,7 +38,7 @@ design_sections:
   - ref: design.md § 目标行为与范围
     digest: sha256:de454ebb7706abbe8f891bbbc6397827147b55c24c593b16be45202da3e286b9
   - ref: design.md § 统一任务入口与轻量持久化
-    digest: sha256:44510c4a5be9ba21c2c6716957c4d52a0d4a2318626cae9fd3238756a7774bce
+    digest: sha256:682b92830a979f20094a83dc4740508b8db52ca686ce2063c03cb4d392bce6fc
   - ref: design.md § 工作安排、Agent执行与目标验收
     digest: sha256:d0fb3f7f2e65346aee2c75119aa5d6cdc2755eb21c749dbabc7ec80e66f4cb49
   - ref: design.md § 数据库作用域与并发
@@ -50,7 +50,7 @@ design_sections:
   - ref: design.md § Fork、删除与保留
     digest: sha256:f7fe00d9a33c76f84af4a1eff47adaa607eabec2935b4a7ab4bb70473afa44a5
   - ref: chapters/01-数据库表设计.md § 统一任务身份与存储归属
-    digest: sha256:e25731488ecdcd260d5c183515c4050d90ca59d5bed046f72636be33c760eae8
+    digest: sha256:b0fc0f91931a5178b951d2fdaedf2a7d8a1bccc7c6af9ab3be23a27fececf2c6
   - ref: chapters/01-数据库表设计.md § 业务当前状态、历史与保留
     digest: sha256:35ca5be8cb9580586e523708bf66778e310552e419ecffea08601c61d50ab4dc
   - ref: chapters/03-主Agent执行与应用DAG退役.md § 决策、范围与明确代价
@@ -79,6 +79,10 @@ design_sections:
     digest: sha256:c920afa0743aa4cb8f36b80bf8a3695081e9221f40952e4d43b811482ecf0d86
   - ref: chapters/03-主Agent执行与应用DAG退役.md § 普通 Root 重建、恢复与压缩的同 generation 消费
     digest: sha256:3b3a65e9dd54942e880a91824dbafec185abf1365f5c5a05944a42a0c93f26c3
+  - ref: design.md § 按模型调用保存会话
+    digest: sha256:96f2e32354dcfd3022ce96933044662d19b929229e017286a2a85dcaaf54b405
+  - ref: chapters/01-数据库表设计.md § 按调用保存的读写范围
+    digest: sha256:4c3fdf4be554aec055d7f011da9bb0ab129cdeeba118ea48d63847ae36debf92
 delivery_ref: docs/supreme/specs/2026-11-12T1749-SQLite会话存储与输出去重/plans/delivery-map.md#echo-agent-runtime
 todos:
   - id: retire-app-graph-consumers
@@ -177,6 +181,11 @@ todos:
       - echo-agent/echo-state/src/sqlite/
       - echo-agent-cli/echo-agent-app-core/src/tasks/task_runtime/business_tables/mod.rs
       - echo-agent-cli/echo-agent-app-core/src/conversation_deletion.rs
+      - echo-agent-cli/echo-agent-app-core/src/chat_driver.rs
+      - echo-agent-cli/echo-agent-app-core/src/channel_runtime.rs
+      - echo-agent-cli/echo-agent-app-core/src/channel_runtime/
+      - echo-agent-cli/echo-agent-app-core/src/tool_execution/
+      - echo-agent-cli/echo-agent-app-core/src/chat_preview.rs
     acceptance:
       - 按表章节当前轻量映射复用conversation/Run/ToolCall/Todo/HITL等载体，逐项处置图和Goal证明记录；旧DDL只是库存，必要最小字段/格式变化先同步，不自动迁旧数据。
       - 保内容去重、有界页面、真实类型/原始批准/opaque数据、必要FK/唯一键及消息/结果状态的本地短事务；仅实际并发保护或独立公开合同所需CAS/lease/hash继续，不通用化强证明。
@@ -186,6 +195,10 @@ todos:
       - 显式create沿原identity lock→删除admission→handoff guard，在真实Deleted
         epoch上CAS重建并核更高Live；普通ensure不自动复活，未完整删除/迟到/冲突保原拒绝。原runtime
         Retired/scope/index/CAS权威保持，不新DDL/目的表或重证链；现有Tombstoned101原失败保留，后继阶段not_reached不补签。
+      - 同一输入只接纳一次，模型文本按一次调用合并，思考按完整块保存。每次实际工具尝试有独立身份，结果只保存一次。并发返回、重复通知和真实重试分别核对。
+      - 运行期增量由原执行在内存中合并和预览。先切换历史、Fork、Side、晚到确认和
+        IM，再停普通分片的聊天日志、发布索引、展示见证、正文引用、IM pending 和后台备注。Trace、快照与备份不持久化普通增量。
+      - 必要阶段按原 owner 提交稳定消息、状态和窗口引用。重启标记无主活跃记录中断，在新 Run 接续，未知写入不自动重试。
   - id: conversation-navigation-without-message-counts
     summary: 侧栏、归档和搜索使用会话摘要，工作空间切换复用原切换回执。
     files:
@@ -227,6 +240,7 @@ todos:
         512 KiB。超长可见正文用原字节数及 SHA 引用续读。继续页从实际返回的最早轮次续读，便于验证追加尾部后无漏、无重及滚动定位稳定。
       - 首开及普通翻页均不调用执行详情、工具摘要、用量统计或模型窗口恢复。采集原 IPC 调用与 SQL
         足迹验证首显没有逐消息补读或过程表扫描。等价受控夹具覆盖 149 条消息、密集工具输出及三次子调用，最近问题和最终回答先可见。
+      - 使用三轮 IM、一轮定时任务和一轮页面输入验证每条原问题和唯一对应回复。按消息读取已确认正文，折叠执行过程不影响结果，打开历史无需重放分片。
   - id: expand-history-execution-on-demand
     summary: 执行过程按原轮次和执行身份分页，点击具体条目再读取原件。
     files:
@@ -267,7 +281,8 @@ todos:
       - echo-agent/AGENTS.md
       - echo-agent-cli/AGENTS.md
     acceptance:
-      - GUI、IM、cron 和子 Agent 使用同一格式 11 装配提交消息、Run、工具尝试及 HITL。以不同传输粒度重放同一逻辑输出，对照持久业务记录与公开边界。按格式 10 表及控制类型逐项核对替代接口后退役旧发布链。
+      - GUI、IM、cron 和子 Agent 使用同一格式 11 装配提交消息、Run、工具尝试及
+        HITL。以不同传输粒度重放同一逻辑输出，对照持久业务记录与公开边界。按格式 10 表及控制类型逐项核对替代接口后退役旧发布链。
       - 重连、投递、Fork／Side、导入导出、删除重建、引用回收与新根恢复消费同一套记录。新根禁用旧格式采用，旧 epoch 的迟到写必须拒绝。
       - 当前Rust
         JSON进入原transport/store/hook/组件；工作判断/运行/送达不混态，preview的未批准/受限类别/reset/迟到/发送就绪继续原合同，日志详情可读且不假完整。

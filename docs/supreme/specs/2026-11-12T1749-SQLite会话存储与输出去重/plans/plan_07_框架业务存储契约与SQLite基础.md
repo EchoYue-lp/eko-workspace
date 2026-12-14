@@ -32,17 +32,17 @@ design_sections:
   - ref: design.md § 数据库作用域与并发
     digest: sha256:fe51ac938d43684654f1514f98bb82d0853ef04109e17abc253b08f9ae0b9f33
   - ref: design.md § 输出去重与协议保真
-    digest: sha256:bc6cb2e0cb7730e27e0f4cfebae2bd72c343c0b5fbe67e12f9ad62643399c3b3
+    digest: sha256:ed505c9568230a36e9d5dec1cba6a9fae10e5113c360ce66a54900a83ae6aaed
   - ref: design.md § checkpoint 保存与恢复
-    digest: sha256:c816ddfe449755fa16c333f1bf3b039aea69b32b79d8e80288aa9d7689dd81a1
+    digest: sha256:5211ea29a79a66383001fc52db13240e828aa7c733aadadcf668f2dde0551fb6
   - ref: design.md § 业务表权威与状态恢复
     digest: sha256:ec82184a7e63eb1d0560b75e13c83f78f7d3617928c48cb51954e8beed54787b
   - ref: design.md § 统一任务入口与轻量持久化
-    digest: sha256:44510c4a5be9ba21c2c6716957c4d52a0d4a2318626cae9fd3238756a7774bce
+    digest: sha256:682b92830a979f20094a83dc4740508b8db52ca686ce2063c03cb4d392bce6fc
   - ref: chapters/01-数据库表设计.md § 编码、身份与建库约定
     digest: sha256:f5d1dedba8bd718c96cc132137b07b09bd73ec13f61aaebda736bcb7b10d5df5
   - ref: chapters/01-数据库表设计.md § 统一任务身份与存储归属
-    digest: sha256:e25731488ecdcd260d5c183515c4050d90ca59d5bed046f72636be33c760eae8
+    digest: sha256:b0fc0f91931a5178b951d2fdaedf2a7d8a1bccc7c6af9ab3be23a27fececf2c6
   - ref: chapters/03-主Agent执行与应用DAG退役.md § 上下文、消息与人工介入
     digest: sha256:68f33dbafd71252eb5e982e530c35e89ab86da7190fba8a0c9b42a34a08b5a05
   - ref: design.md § 会话批准与拒绝的完整身份
@@ -57,6 +57,10 @@ design_sections:
     digest: sha256:c920afa0743aa4cb8f36b80bf8a3695081e9221f40952e4d43b811482ecf0d86
   - ref: chapters/03-主Agent执行与应用DAG退役.md § 普通 Root 重建、恢复与压缩的同 generation 消费
     digest: sha256:3b3a65e9dd54942e880a91824dbafec185abf1365f5c5a05944a42a0c93f26c3
+  - ref: design.md § 按模型调用保存会话
+    digest: sha256:96f2e32354dcfd3022ce96933044662d19b929229e017286a2a85dcaaf54b405
+  - ref: chapters/01-数据库表设计.md § 按调用保存的读写范围
+    digest: sha256:4c3fdf4be554aec055d7f011da9bb0ab129cdeeba118ea48d63847ae36debf92
 delivery_ref: docs/supreme/specs/2026-11-12T1749-SQLite会话存储与输出去重/plans/delivery-map.md#storage-contracts
 todos:
   - id: business-contracts-and-injection
@@ -115,13 +119,18 @@ todos:
       - echo-agent/src/state/
       - echo-agent/src/agent/snapshot.rs
     acceptance:
-      - 格式 11 复用 SQLite owner、公开存储 trait 和事务参与者。新库在同一事务创建身份及必需 schema，写入前拒绝旧格式和部分初始化库。Framework 独立 SQLite 保留原格式、合同和回归。
-      - Echo 的新建、重开、只读检查与快照检查共同核对已注册 DDL。故障样本分别缺业务表、会话索引、窗口索引和 IM 退役触发器，拒绝后的数据库字节须与原件一致。
+      - 格式 11 复用 SQLite owner、公开存储 trait 和事务参与者。新库在同一事务创建身份及必需
+        schema，写入前拒绝旧格式和部分初始化库。Framework 独立 SQLite 保留原格式、合同和回归。
+      - Echo 的新建、重开、只读检查与快照检查共同核对已注册 DDL。故障样本分别缺业务表、会话索引、窗口索引和 IM
+        退役触发器，拒绝后的数据库字节须与原件一致。
       - 复用既有内容池、typed消息/窗口、基础FK/唯一键和短事务；仍有实际并发风险或公共合同需求的CAS/格式校验保留，不在Echo普通状态更新上强制多层head/audit/op/receipt。
       - raw/approved不双份正文，None/空/变换、native/opaque/签名/工具参数/大整数逐值保真；完整hydrate与有界页面分开，preview不进入持久化/恢复/备份权威。
       - Echo仅初始化需要的业务组件，不以通用journal或其可选目录作为业务接入前提；读写错owner明确失败，不换目录/回读旧文件兜底。
       - 正常会话/子会话重开可恢复已保存上下文；崩溃后由应用标旧活动中断并发起新Run，框架不因此承诺恢复已丢失future或未知外部效果。
       - 复用原存储的完整退休记录，提供按原 scope 和删除 epoch 的读取。保存独立 checkpoint 后仍可读取，缺失、过期与损坏分别保真。
+      - Echo
+        的消息和窗口保留每次模型调用的有序完整块。以不同流式切分验证恢复后原文、批准范围、签名、加密内容、参数及下一次模型请求的协议语义一致。独立
+        Framework 的原增量接口和后端行为保持。
   - id: framework-consumers-and-docs
     summary: 取得公共消费者、示例与正式说明的最终资格。
     files:
