@@ -1,0 +1,595 @@
+{
+  "samples_ms": {
+    "message_first_page": {
+      "1000": [
+        1.1325,
+        1.31775,
+        1.328,
+        1.3122909999999999,
+        1.3877920000000001,
+        1.054,
+        1.505375,
+        1.27575,
+        1.750583,
+        1.444125
+      ],
+      "10000": [
+        1.2043329999999999,
+        1.361542,
+        1.359542,
+        1.2544170000000001,
+        1.416209,
+        1.07725,
+        1.4292090000000002,
+        1.322667,
+        1.319625,
+        1.51575
+      ],
+      "100000": [
+        1.132917,
+        1.5142499999999999,
+        1.272084,
+        1.3671659999999999,
+        1.292416,
+        1.086875,
+        1.282958,
+        1.30525,
+        1.29125,
+        1.3045
+      ]
+    },
+    "message_deep_page": {
+      "1000": [
+        1.155583,
+        1.2327919999999999,
+        1.2612079999999999,
+        1.1314170000000001,
+        1.0891250000000001,
+        1.072125,
+        1.091292,
+        1.0822500000000002,
+        1.115958,
+        1.1738339999999998
+      ],
+      "10000": [
+        1.181833,
+        1.2209160000000001,
+        1.105667,
+        1.100708,
+        1.1588749999999999,
+        1.088541,
+        1.111125,
+        1.1025,
+        1.0920839999999998,
+        1.1388340000000001
+      ],
+      "100000": [
+        1.115084,
+        1.2015,
+        1.135834,
+        1.2017499999999999,
+        1.091916,
+        1.063833,
+        1.106625,
+        1.1264999999999998,
+        1.145166,
+        1.1176249999999999
+      ]
+    },
+    "task_current_list_page": {
+      "1000": [
+        0.812125,
+        0.825208,
+        0.796292,
+        0.827292,
+        0.876667,
+        0.775875,
+        0.811042,
+        0.770416,
+        0.797334,
+        2.970417
+      ],
+      "10000": [
+        0.860875,
+        0.874042,
+        0.8092499999999999,
+        0.911459,
+        0.895333,
+        0.845542,
+        0.840125,
+        0.826417,
+        0.821875,
+        0.9035420000000001
+      ],
+      "100000": [
+        0.8546250000000001,
+        0.8647499999999999,
+        0.9021250000000001,
+        0.9241250000000001,
+        0.8261670000000001,
+        1.022292,
+        1.244584,
+        0.882375,
+        0.851375,
+        0.8436659999999999
+      ]
+    },
+    "task_current_continuation_page": {
+      "1000": [
+        0.791625,
+        0.778208,
+        0.869625,
+        0.76625,
+        0.735792,
+        0.7699999999999999,
+        0.702666,
+        0.71,
+        0.767042,
+        0.783042
+      ],
+      "10000": [
+        1.07775,
+        0.777709,
+        0.720042,
+        0.931334,
+        0.772084,
+        0.7569159999999999,
+        0.730208,
+        0.804292,
+        0.745791,
+        0.7349169999999999
+      ],
+      "100000": [
+        0.7813749999999999,
+        1.1344580000000002,
+        0.7822089999999999,
+        0.859292,
+        0.754792,
+        0.772833,
+        0.758583,
+        0.771625,
+        0.833416,
+        0.7683749999999999
+      ]
+    },
+    "fresh_process_database_open_and_business_recovery": {
+      "1000": [
+        110.34466699999999,
+        106.10808300000001,
+        108.829667,
+        108.858541,
+        117.6585,
+        112.191458,
+        111.466584,
+        108.725375,
+        106.732375,
+        116.03804199999999
+      ],
+      "10000": [
+        111.655417,
+        104.307,
+        112.519875,
+        117.317792,
+        115.921666,
+        124.05675,
+        103.517625,
+        112.14025,
+        109.994041,
+        107.479459
+      ],
+      "100000": [
+        123.689708,
+        106.837416,
+        109.440834,
+        112.514625,
+        114.959292,
+        154.394833,
+        152.675917,
+        113.10225,
+        119.4525,
+        151.47245800000002
+      ]
+    },
+    "window_read_and_typed_hydrate": {
+      "1000": [
+        38.200832999999996,
+        38.513625000000005,
+        37.528459,
+        37.535917000000005,
+        38.546709,
+        38.790875,
+        37.479375000000005,
+        37.502583,
+        37.456541,
+        39.209709000000004
+      ],
+      "10000": [
+        38.215459,
+        38.608208,
+        37.589040999999995,
+        39.763583,
+        37.968334,
+        38.18925,
+        37.570291,
+        37.632833999999995,
+        37.519542,
+        37.707542
+      ],
+      "100000": [
+        38.368834,
+        38.303875,
+        38.353417,
+        37.683959,
+        38.845375000000004,
+        39.576583,
+        39.645917000000004,
+        39.897124999999996,
+        38.797041,
+        38.094209
+      ]
+    },
+    "window_save": {
+      "1000": [
+        80.31329099999999,
+        79.956292,
+        80.547625,
+        80.98679200000001,
+        79.986666,
+        80.388375,
+        80.040709,
+        79.725083,
+        79.895208,
+        82.175708
+      ],
+      "10000": [
+        81.31020799999999,
+        80.082,
+        80.87925,
+        80.854375,
+        79.812166,
+        79.805625,
+        79.878958,
+        79.65162500000001,
+        79.60520799999999,
+        79.53833300000001
+      ],
+      "100000": [
+        81.62970899999999,
+        80.590125,
+        80.449417,
+        80.940417,
+        80.49195900000001,
+        80.34704099999999,
+        82.520833,
+        79.46229100000001,
+        79.41116600000001,
+        79.49708299999999
+      ]
+    },
+    "cron_claim_with_only_unrelated_history": {
+      "1000": [
+        0.292,
+        0.350333,
+        0.289958,
+        0.318708,
+        0.302209,
+        0.27183399999999996,
+        0.288667,
+        0.27754199999999996,
+        0.540042,
+        0.27345800000000003
+      ],
+      "10000": [
+        0.36225,
+        0.27108299999999996,
+        0.300584,
+        0.287,
+        0.644625,
+        0.477916,
+        0.32579100000000005,
+        0.28608300000000003,
+        0.244375,
+        0.228542
+      ],
+      "100000": [
+        0.31675,
+        0.294542,
+        0.30725,
+        0.24533299999999997,
+        0.330542,
+        0.24875,
+        0.291792,
+        0.30374999999999996,
+        0.278875,
+        0.269208
+      ]
+    },
+    "cron_in_flight_current_query": {
+      "1000": [
+        0.373083,
+        0.139583,
+        0.130916,
+        0.180208,
+        0.214875,
+        0.137709,
+        0.201292,
+        0.135041,
+        0.15812500000000002,
+        0.14216700000000002
+      ],
+      "10000": [
+        0.15645799999999999,
+        0.18837500000000001,
+        0.16025,
+        0.164959,
+        0.438708,
+        0.143791,
+        0.1385,
+        0.152084,
+        0.13425,
+        0.142791
+      ],
+      "100000": [
+        0.15345899999999998,
+        0.13708399999999998,
+        0.12704200000000002,
+        0.148209,
+        0.14616600000000002,
+        0.151625,
+        0.147625,
+        0.377958,
+        0.164167,
+        0.138208
+      ]
+    },
+    "delivery_fixed_pending_query": {
+      "1000": [
+        0.168541,
+        0.162042,
+        0.170416,
+        0.2085,
+        0.160166,
+        0.154083,
+        0.132667,
+        0.125834,
+        0.128333,
+        0.12925
+      ],
+      "10000": [
+        0.1525,
+        0.14633300000000002,
+        0.37041599999999997,
+        0.136292,
+        0.142208,
+        0.14550000000000002,
+        0.126083,
+        0.127584,
+        0.12629100000000001,
+        0.126166
+      ],
+      "100000": [
+        0.12175000000000001,
+        0.106334,
+        0.10137499999999999,
+        0.09962499999999999,
+        0.099708,
+        0.140209,
+        0.132375,
+        0.126709,
+        0.120209,
+        0.125958
+      ]
+    },
+    "concurrent_writer_wait": {
+      "1000": [
+        77.05775,
+        86.171834
+      ],
+      "10000": [
+        86.164875,
+        86.684292
+      ],
+      "100000": [
+        86.128208,
+        86.095834
+      ]
+    }
+  },
+  "plans": [
+    [
+      {
+        "delivery_pending": [
+          "SEARCH echo_agent_delivery USING COVERING INDEX idx_delivery_pending (scope_id=? AND status=?)"
+        ],
+        "message_deep_page": [
+          "SEARCH echo_agent_message USING COVERING INDEX sqlite_autoindex_echo_agent_message_2 (conversation_id=?)",
+          "USE TEMP B-TREE FOR ORDER BY"
+        ],
+        "occurrence_pending": [
+          "SEARCH echo_agent_schedule_occurrence USING COVERING INDEX idx_occurrence_pending (scope_id=? AND status=?)"
+        ],
+        "task_page": [
+          "SEARCH echo_agent_task_run USING COVERING INDEX idx_task_run_status (visible_in_task_ui=? AND status=?)"
+        ]
+      },
+      {
+        "delivery_pending": [
+          "SEARCH echo_agent_delivery USING COVERING INDEX idx_delivery_pending (scope_id=? AND status=?)"
+        ],
+        "message_deep_page": [
+          "SEARCH echo_agent_message USING COVERING INDEX sqlite_autoindex_echo_agent_message_2 (conversation_id=?)",
+          "USE TEMP B-TREE FOR ORDER BY"
+        ],
+        "occurrence_pending": [
+          "SEARCH echo_agent_schedule_occurrence USING COVERING INDEX idx_occurrence_pending (scope_id=? AND status=?)"
+        ],
+        "task_page": [
+          "SEARCH echo_agent_task_run USING COVERING INDEX idx_task_run_status (visible_in_task_ui=? AND status=?)"
+        ]
+      },
+      {
+        "delivery_pending": [
+          "SEARCH echo_agent_delivery USING COVERING INDEX idx_delivery_pending (scope_id=? AND status=?)"
+        ],
+        "message_deep_page": [
+          "SEARCH echo_agent_message USING COVERING INDEX sqlite_autoindex_echo_agent_message_2 (conversation_id=?)",
+          "USE TEMP B-TREE FOR ORDER BY"
+        ],
+        "occurrence_pending": [
+          "SEARCH echo_agent_schedule_occurrence USING COVERING INDEX idx_occurrence_pending (scope_id=? AND status=?)"
+        ],
+        "task_page": [
+          "SEARCH echo_agent_task_run USING COVERING INDEX idx_task_run_status (visible_in_task_ui=? AND status=?)"
+        ]
+      }
+    ],
+    [
+      {
+        "delivery_pending": [
+          "SEARCH echo_agent_delivery USING COVERING INDEX idx_delivery_pending (scope_id=? AND status=?)"
+        ],
+        "message_deep_page": [
+          "SEARCH echo_agent_message USING COVERING INDEX sqlite_autoindex_echo_agent_message_2 (conversation_id=?)",
+          "USE TEMP B-TREE FOR ORDER BY"
+        ],
+        "occurrence_pending": [
+          "SEARCH echo_agent_schedule_occurrence USING COVERING INDEX idx_occurrence_pending (scope_id=? AND status=?)"
+        ],
+        "task_page": [
+          "SEARCH echo_agent_task_run USING COVERING INDEX idx_task_run_status (visible_in_task_ui=? AND status=?)"
+        ]
+      },
+      {
+        "delivery_pending": [
+          "SEARCH echo_agent_delivery USING COVERING INDEX idx_delivery_pending (scope_id=? AND status=?)"
+        ],
+        "message_deep_page": [
+          "SEARCH echo_agent_message USING COVERING INDEX sqlite_autoindex_echo_agent_message_2 (conversation_id=?)",
+          "USE TEMP B-TREE FOR ORDER BY"
+        ],
+        "occurrence_pending": [
+          "SEARCH echo_agent_schedule_occurrence USING COVERING INDEX idx_occurrence_pending (scope_id=? AND status=?)"
+        ],
+        "task_page": [
+          "SEARCH echo_agent_task_run USING COVERING INDEX idx_task_run_status (visible_in_task_ui=? AND status=?)"
+        ]
+      },
+      {
+        "delivery_pending": [
+          "SEARCH echo_agent_delivery USING COVERING INDEX idx_delivery_pending (scope_id=? AND status=?)"
+        ],
+        "message_deep_page": [
+          "SEARCH echo_agent_message USING COVERING INDEX sqlite_autoindex_echo_agent_message_2 (conversation_id=?)",
+          "USE TEMP B-TREE FOR ORDER BY"
+        ],
+        "occurrence_pending": [
+          "SEARCH echo_agent_schedule_occurrence USING COVERING INDEX idx_occurrence_pending (scope_id=? AND status=?)"
+        ],
+        "task_page": [
+          "SEARCH echo_agent_task_run USING COVERING INDEX idx_task_run_status (visible_in_task_ui=? AND status=?)"
+        ]
+      }
+    ]
+  ],
+  "long_run": [
+    {
+      "apply_ns": 9769667,
+      "blob_byte_delta": 16717,
+      "blob_delta": 40,
+      "event_inserts": 10,
+      "full_run_updates": 0,
+      "receipt_inserts": 10,
+      "record_updates": 20,
+      "reopen_ns": 2739291,
+      "run_updates": 10,
+      "single_commits": 10
+    },
+    {
+      "apply_ns": 99933583,
+      "blob_byte_delta": 217156,
+      "blob_delta": 400,
+      "event_inserts": 100,
+      "full_run_updates": 0,
+      "receipt_inserts": 100,
+      "record_updates": 200,
+      "reopen_ns": 2699334,
+      "run_updates": 100,
+      "single_commits": 100
+    },
+    {
+      "apply_ns": 1151127917,
+      "blob_byte_delta": 7538860,
+      "blob_delta": 4000,
+      "event_inserts": 1000,
+      "full_run_updates": 0,
+      "receipt_inserts": 1000,
+      "record_updates": 2000,
+      "reopen_ns": 3027458,
+      "run_updates": 1000,
+      "single_commits": 1000
+    }
+  ],
+  "http": [
+    {
+      "name": "http-pressure",
+      "seconds": [
+        0.839107,
+        0.479851,
+        1.6685
+      ],
+      "counts": {
+        "next-settled": {
+          "input_polls": 89,
+          "model_calls": 7,
+          "producer_reasoning": 5000
+        },
+        "reader-return": {
+          "read_batches": 2,
+          "reasoning": 1,
+          "through": "67",
+          "tool_results": 1
+        },
+        "http-complete": {
+          "accepted": 3,
+          "business_replies": 1,
+          "send_requests": 3
+        }
+      },
+      "exit": 0,
+      "parent_test_seconds": 1.81
+    },
+    {
+      "name": "http-rss",
+      "seconds": [
+        0.584061,
+        0.437674,
+        1.14008
+      ],
+      "counts": {
+        "next-settled": {
+          "input_polls": 73,
+          "model_calls": 7,
+          "producer_reasoning": 5000
+        },
+        "reader-return": {
+          "read_batches": 2,
+          "reasoning": 1,
+          "through": "67",
+          "tool_results": 1
+        },
+        "http-complete": {
+          "accepted": 3,
+          "business_replies": 1,
+          "send_requests": 3
+        }
+      },
+      "exit": 0,
+      "parent_test_seconds": 1.17
+    }
+  ],
+  "rss_bytes": {
+    "scale-rss": 347029504,
+    "long-run": 32260096,
+    "http-rss": 112721920
+  }
+}

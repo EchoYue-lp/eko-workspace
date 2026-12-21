@@ -1,0 +1,536 @@
+{
+ "schema": "echo.r01.09a-acceptance/v1",
+ "written_at": "2026-12-19T21:06:07+08:00",
+ "status": "not_passed_interim_external_drift",
+ "owner": "Q@q-09a",
+ "note": "R01-X2-1 首轮 49 checks（20:01–20:17）→ 20:18 文档漂移失效；R01-X2-2 draft 173 文件 20:42 冻结、20:43 chat_event_log 165/37/2 失败；20:43–20:59 外部继续改，21:03 未稳，R01-X2-3 未建。09a 未签，interim。",
+ "evidence_root": ".echo-semantic/local/architecture-work/coordination/w10-check-01",
+ "freeze_history": [
+  {
+   "id": "R01-X2-1",
+   "count": 149,
+   "sha256": "2cdc8335f2632b04fdd7336bc36b4b2a0292965886aa1e7e385f332c146919c7",
+   "state": "首轮 20:01–20:17 通过；20:18–20:38 漂移后失效（history）"
+  },
+  {
+   "id": "R01-X2-2",
+   "count": 173,
+   "sha256": "a90ac852cae93aba745b00889afff19aeb012c52c7d852eb03addaa83c31c391",
+   "state": "draft/interim（20:42:17）；chat_event_log:: 165p/37f/2i exit101 → 不通过；20:43 后外部继续改，未最终"
+  },
+  {
+   "id": "R01-X2-3",
+   "count": null,
+   "sha256": null,
+   "state": "not created — 21:03 cutoff 仍不稳（14 文件再变、19 新路径、cargo check 在跑）"
+  }
+ ],
+ "checks_r01_x2_1": {
+  "input-sha256": {
+   "exit": 0,
+   "seconds": 0,
+   "result": "149 OK; mismatches=0",
+   "log": ".echo-semantic/local/architecture-work/coordination/w10-check-01/input-sha256.log"
+  },
+  "inputs-verify": {
+   "exit": 0,
+   "seconds": null,
+   "result": "RESULT: PASS",
+   "log": ".echo-semantic/local/architecture-work/coordination/w10-check-01/inputs-verify.log"
+  },
+  "verify": {
+   "exit": 0,
+   "seconds": null,
+   "result": "Markdown 内部链接 1262 | Echo 格式 11 普通表 39，字段 303 外键组 52 直达内容池 33 | 43 卡，36～56 人日，9 组， 214 个唯一路径，批次 14 最大并行 6 依赖下界 [13.5, 20.5]",
+   "log": ".echo-semantic/local/architecture-work/coordination/w10-check-01/verify.log"
+  },
+  "verify-root": {
+   "exit": 1,
+   "seconds": null,
+   "result": "检查未通过 来源文件已变化 ['echo-agent-cli/echo-agent-app-core/src/agent_pool/pool.rs', 'echo-agent-cli/echo-agent-app-core/src/agen | Markdown 内部链接 1262 | Echo 格式 11 普通表 39，字段 303 外键组 52 直达内容池 33",
+   "log": ".echo-semantic/local/architecture-work/coordination/w10-check-01/verify-root.log"
+  },
+  "verify-board": {
+   "exit": 1,
+   "seconds": null,
+   "result": "检查未通过 路径越界或读写冲突 docs/supreme/specs/2026-12-18-Echo专项架构治理/validation/x2-inputs.md | Markdown 内部链接 1262 | Echo 格式 11 普通表 39，字段 303 外键组 52 直达内容池 33",
+   "log": ".echo-semantic/local/architecture-work/coordination/w10-check-01/verify-board.log"
+  },
+  "fw-orch-all-list": {
+   "exit": 0,
+   "seconds": 53,
+   "result": "127 tests listed",
+   "log": ".echo-semantic/local/architecture-work/coordination/w10-check-01/fw-orch-all-list.log"
+  },
+  "fw-orch-all-scheduler": {
+   "exit": 0,
+   "seconds": 3,
+   "result": "test result: ok. 127 passed; 0 failed; 0 ignored; 0 measured; 482 filtered out",
+   "log": ".echo-semantic/local/architecture-work/coordination/w10-check-01/fw-orch-all-scheduler.log"
+  },
+  "fw-orch-default-scheduler": {
+   "exit": 0,
+   "seconds": 2,
+   "result": "test result: ok. 95 passed; 0 failed; 0 ignored; 0 measured; 482 filtered out",
+   "log": ".echo-semantic/local/architecture-work/coordination/w10-check-01/fw-orch-default-scheduler.log"
+  },
+  "fw-orch-sqlite-scheduler": {
+   "exit": 0,
+   "seconds": 28,
+   "result": "test result: ok. 127 passed; 0 failed; 0 ignored; 0 measured; 482 filtered out",
+   "log": ".echo-semantic/local/architecture-work/coordination/w10-check-01/fw-orch-sqlite-scheduler.log"
+  },
+  "app-contracts-groups": {
+   "exit": 0,
+   "seconds": 9,
+   "result": "test result: ok. 101 passed; 0 failed; 1 ignored; 0 measured; 2543 filtered out",
+   "log": ".echo-semantic/local/architecture-work/coordination/w10-check-01/app-contracts-groups.log"
+  },
+  "app-r4-modularization": {
+   "exit": 0,
+   "seconds": 307,
+   "result": "test result: ok. 3 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out",
+   "log": ".echo-semantic/local/architecture-work/coordination/w10-check-01/app-r4-modularization.log"
+  },
+  "tauri-gui-check": {
+   "exit": 0,
+   "seconds": 1,
+   "result": "Finished `dev` profile [optimized] target(s) in 0.88s",
+   "log": ".echo-semantic/local/architecture-work/coordination/w10-check-01/tauri-gui-check.log"
+  },
+  "docs-parity": {
+   "exit": 0,
+   "seconds": 0,
+   "result": "Docs index passed: 99 zh pages, 70 reviewed en pages, 1 engineering documents.",
+   "log": ".echo-semantic/local/architecture-work/coordination/w10-check-01/docs-parity.log"
+  },
+  "sqlite-acceptance-fresh-root": {
+   "exit": 0,
+   "seconds": 11,
+   "result": "test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 1 filtered out",
+   "log": ".echo-semantic/local/architecture-work/coordination/w10-check-01/sqlite-acceptance-fresh-root.log"
+  },
+  "native-events-5000": {
+   "exit": 0,
+   "seconds": 3,
+   "result": "test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 2644 filtered out",
+   "log": ".echo-semantic/local/architecture-work/coordination/w10-check-01/native-events-5000.log"
+  },
+  "fw-consumer-scheduler-sqlite-facade": {
+   "exit": 0,
+   "seconds": 47,
+   "result": "test result: ok. 3 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out",
+   "log": ".echo-semantic/local/architecture-work/coordination/w10-check-01/fw-consumer-scheduler-sqlite-facade.log"
+  },
+  "fw-scheduler-contract": {
+   "exit": 0,
+   "seconds": 30,
+   "result": "test result: ok. 3 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out",
+   "log": ".echo-semantic/local/architecture-work/coordination/w10-check-01/fw-scheduler-contract.log"
+  },
+  "fw-channel-receipt-contract": {
+   "exit": 0,
+   "seconds": 25,
+   "result": "test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out",
+   "log": ".echo-semantic/local/architecture-work/coordination/w10-check-01/fw-channel-receipt-contract.log"
+  },
+  "state-delivery-store-contract": {
+   "exit": 0,
+   "seconds": 18,
+   "result": "test result: ok. 5 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out",
+   "log": ".echo-semantic/local/architecture-work/coordination/w10-check-01/state-delivery-store-contract.log"
+  },
+  "fw-integration-channels-lib": {
+   "exit": 0,
+   "seconds": 86,
+   "result": "test result: ok. 525 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out",
+   "log": ".echo-semantic/local/architecture-work/coordination/w10-check-01/fw-integration-channels-lib.log"
+  },
+  "reg-chat-event-log": {
+   "exit": 0,
+   "seconds": 22,
+   "result": "test result: ok. 202 passed; 0 failed; 2 ignored; 0 measured; 2441 filtered out",
+   "log": ".echo-semantic/local/architecture-work/coordination/w10-check-01/reg-chat-event-log.log"
+  },
+  "reg-state-transcript": {
+   "exit": 0,
+   "seconds": 2,
+   "result": "test result: ok. 9 passed; 0 failed; 0 ignored; 0 measured; 2636 filtered out",
+   "log": ".echo-semantic/local/architecture-work/coordination/w10-check-01/reg-state-transcript.log"
+  },
+  "reg-tool-execution": {
+   "exit": 0,
+   "seconds": 9,
+   "result": "test result: ok. 43 passed; 0 failed; 0 ignored; 0 measured; 2602 filtered out",
+   "log": ".echo-semantic/local/architecture-work/coordination/w10-check-01/reg-tool-execution.log"
+  },
+  "reg-application-backup": {
+   "exit": 0,
+   "seconds": 6,
+   "result": "test result: ok. 27 passed; 0 failed; 1 ignored; 0 measured; 2617 filtered out",
+   "log": ".echo-semantic/local/architecture-work/coordination/w10-check-01/reg-application-backup.log"
+  },
+  "reg-state-sqlite": {
+   "exit": 0,
+   "seconds": 1,
+   "result": "test result: ok. 7 passed; 0 failed; 0 ignored; 0 measured; 2638 filtered out",
+   "log": ".echo-semantic/local/architecture-work/coordination/w10-check-01/reg-state-sqlite.log"
+  },
+  "reg-restore-validation": {
+   "exit": 0,
+   "seconds": 1,
+   "result": "test result: ok. 4 passed; 0 failed; 0 ignored; 0 measured; 2641 filtered out",
+   "log": ".echo-semantic/local/architecture-work/coordination/w10-check-01/reg-restore-validation.log"
+  },
+  "reg-executor": {
+   "exit": 0,
+   "seconds": 6,
+   "result": "test result: ok. 25 passed; 0 failed; 0 ignored; 0 measured; 2620 filtered out",
+   "log": ".echo-semantic/local/architecture-work/coordination/w10-check-01/reg-executor.log"
+  },
+  "reg-chat-resources": {
+   "exit": 0,
+   "seconds": 1,
+   "result": "test result: ok. 20 passed; 0 failed; 0 ignored; 0 measured; 2625 filtered out",
+   "log": ".echo-semantic/local/architecture-work/coordination/w10-check-01/reg-chat-resources.log"
+  },
+  "reg-chat-driver": {
+   "exit": 0,
+   "seconds": 7,
+   "result": "test result: ok. 57 passed; 0 failed; 0 ignored; 0 measured; 2588 filtered out",
+   "log": ".echo-semantic/local/architecture-work/coordination/w10-check-01/reg-chat-driver.log"
+  },
+  "reg-tasks-service": {
+   "exit": 0,
+   "seconds": 1,
+   "result": "test result: ok. 4 passed; 0 failed; 0 ignored; 0 measured; 2641 filtered out",
+   "log": ".echo-semantic/local/architecture-work/coordination/w10-check-01/reg-tasks-service.log"
+  },
+  "reg-run-driver": {
+   "exit": 0,
+   "seconds": 1,
+   "result": "test result: ok. 6 passed; 0 failed; 0 ignored; 0 measured; 2639 filtered out",
+   "log": ".echo-semantic/local/architecture-work/coordination/w10-check-01/reg-run-driver.log"
+  },
+  "reg-execution-scope": {
+   "exit": 0,
+   "seconds": 35,
+   "result": "test result: ok. 12 passed; 0 failed; 0 ignored; 0 measured; 2633 filtered out",
+   "log": ".echo-semantic/local/architecture-work/coordination/w10-check-01/reg-execution-scope.log"
+  },
+  "reg-business-tables": {
+   "exit": 0,
+   "seconds": 4,
+   "result": "test result: ok. 42 passed; 0 failed; 0 ignored; 0 measured; 2603 filtered out",
+   "log": ".echo-semantic/local/architecture-work/coordination/w10-check-01/reg-business-tables.log"
+  },
+  "reg-agent-invocation-store": {
+   "exit": 0,
+   "seconds": 1,
+   "result": "test result: ok. 21 passed; 0 failed; 0 ignored; 0 measured; 2624 filtered out",
+   "log": ".echo-semantic/local/architecture-work/coordination/w10-check-01/reg-agent-invocation-store.log"
+  },
+  "reg-evolution": {
+   "exit": 0,
+   "seconds": 3,
+   "result": "test result: ok. 103 passed; 0 failed; 0 ignored; 0 measured; 2542 filtered out",
+   "log": ".echo-semantic/local/architecture-work/coordination/w10-check-01/reg-evolution.log"
+  },
+  "reg-extension-control": {
+   "exit": 0,
+   "seconds": 13,
+   "result": "test result: ok. 34 passed; 0 failed; 0 ignored; 0 measured; 2611 filtered out",
+   "log": ".echo-semantic/local/architecture-work/coordination/w10-check-01/reg-extension-control.log"
+  },
+  "reg-content-inventory": {
+   "exit": 0,
+   "seconds": 0,
+   "result": "test result: ok. 16 passed; 0 failed; 0 ignored; 0 measured; 2629 filtered out",
+   "log": ".echo-semantic/local/architecture-work/coordination/w10-check-01/reg-content-inventory.log"
+  },
+  "echo-state-sqlite-lib": {
+   "exit": 0,
+   "seconds": 31,
+   "result": "test result: ok. 592 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out",
+   "log": ".echo-semantic/local/architecture-work/coordination/w10-check-01/echo-state-sqlite-lib.log"
+  },
+  "feat-appcore-nodefault": {
+   "exit": 0,
+   "seconds": 115,
+   "result": "cargo check exit 0; Finished `dev` profile [optimized] target(s) in 1m 55s",
+   "log": ".echo-semantic/local/architecture-work/coordination/w10-check-01/feat-appcore-nodefault.log"
+  },
+  "feat-appcore-channels": {
+   "exit": 0,
+   "seconds": 179,
+   "result": "cargo check exit 0; Finished `dev` profile [optimized] target(s) in 2m 59s",
+   "log": ".echo-semantic/local/architecture-work/coordination/w10-check-01/feat-appcore-channels.log"
+  },
+  "feat-agent-default": {
+   "exit": 0,
+   "seconds": 26,
+   "result": "cargo check exit 0; Finished `dev` profile [unoptimized] target(s) in 25.43s",
+   "log": ".echo-semantic/local/architecture-work/coordination/w10-check-01/feat-agent-default.log"
+  },
+  "feat-agent-sqlite": {
+   "exit": 0,
+   "seconds": 18,
+   "result": "cargo check exit 0; Finished `dev` profile [unoptimized] target(s) in 17.58s",
+   "log": ".echo-semantic/local/architecture-work/coordination/w10-check-01/feat-agent-sqlite.log"
+  },
+  "feat-agent-channels": {
+   "exit": 0,
+   "seconds": 23,
+   "result": "cargo check exit 0; Finished `dev` profile [unoptimized] target(s) in 23.17s",
+   "log": ".echo-semantic/local/architecture-work/coordination/w10-check-01/feat-agent-channels.log"
+  },
+  "feat-orch-default": {
+   "exit": 0,
+   "seconds": 11,
+   "result": "cargo check exit 0; Finished `dev` profile [unoptimized] target(s) in 11.18s",
+   "log": ".echo-semantic/local/architecture-work/coordination/w10-check-01/feat-orch-default.log"
+  },
+  "feat-orch-sqlite": {
+   "exit": 0,
+   "seconds": 14,
+   "result": "cargo check exit 0; Finished `dev` profile [unoptimized] target(s) in 13.54s",
+   "log": ".echo-semantic/local/architecture-work/coordination/w10-check-01/feat-orch-sqlite.log"
+  },
+  "feat-integration-default": {
+   "exit": 0,
+   "seconds": 7,
+   "result": "cargo check exit 0; Finished `dev` profile [unoptimized] target(s) in 7.78s",
+   "log": ".echo-semantic/local/architecture-work/coordination/w10-check-01/feat-integration-default.log"
+  },
+  "feat-integration-channels": {
+   "exit": 0,
+   "seconds": 11,
+   "result": "cargo check exit 0; Finished `dev` profile [unoptimized] target(s) in 10.26s",
+   "log": ".echo-semantic/local/architecture-work/coordination/w10-check-01/feat-integration-channels.log"
+  },
+  "feat-state-default": {
+   "exit": 0,
+   "seconds": 8,
+   "result": "cargo check exit 0; Finished `dev` profile [unoptimized] target(s) in 8.66s",
+   "log": ".echo-semantic/local/architecture-work/coordination/w10-check-01/feat-state-default.log"
+  },
+  "feat-state-sqlite": {
+   "exit": 0,
+   "seconds": 9,
+   "result": "cargo check exit 0; Finished `dev` profile [unoptimized] target(s) in 8.54s",
+   "log": ".echo-semantic/local/architecture-work/coordination/w10-check-01/feat-state-sqlite.log"
+  }
+ },
+ "checks_r01_x2_2_interim": {
+  "input_sha256": {
+   "exit": 0,
+   "ok": 173
+  },
+  "verify_refreeze": {
+   "exit": 0
+  },
+  "compile_no_run": {
+   "exit": 0,
+   "seconds": 553
+  },
+  "chat_event_log": {
+   "exit": 101,
+   "passed": 165,
+   "failed": 37,
+   "ignored": 2,
+   "log": "w10-check-01/x2-2-chat-event-log.log",
+   "failures": "w10-check-01/x2-2-chat-event-log.failures.txt"
+  },
+  "tool_assembly": {
+   "passed": 11,
+   "delegated_log": "09a/remediation-01/tool_assembly__tests__.log"
+  },
+  "frontend_chat": {
+   "passed": 138,
+   "delegated_log": "09a/remediation-01/frontend-chat-tests.log"
+  },
+  "frontend_tsc": {
+   "exit": 0,
+   "delegated_log": "09a/remediation-01/frontend-tsc.log"
+  }
+ },
+ "v_matrix": [
+  {
+   "v": "V01",
+   "name": "源码和唯一写入",
+   "status": "partial",
+   "evidence": "R01-X2-1 前缀 {shasum 149 OK, inputs-verify PASS, verify 0}; 20:18–20:38 漂移 A+B; R01-X2-2 draft 173 校验 PASS",
+   "gaps": "未做交叠拒绝注入；R01-X2-2 之后仍有外部写入（interim）；all-features 全仓未跑；无远端 CI"
+  },
+  {
+   "v": "V02",
+   "name": "格式与身份约束",
+   "status": "partial",
+   "evidence": "R01-X2-1: application_backup 27p/1i, state::sqlite 7, restore_validation 4, echo_state 592, fresh-root 1 passed",
+   "gaps": "未跑版本×错库×错代次统一交叉矩阵；04a V02 子集未同源重跑"
+  },
+  {
+   "v": "V03",
+   "name": "装配和作用域",
+   "status": "partial",
+   "evidence": "R01-X2-1: r4 3 passed, app-contracts 101p/1i, fresh-root, gui check; W09 245/161 等; 预算 14914B/3728tok 等(W05)",
+   "gaps": "三域同名动态/模式刷新/真实 ChatRequest/user MCP/只读子角色未统一；G06/G11；R01-X2-2 tool_assembly 改动只跑了 11 项"
+  },
+  {
+   "v": "V04",
+   "name": "资源与上限",
+   "status": "partial",
+   "evidence": "R01-X2-1: execution_scope 12, chat_driver 57, fresh-root",
+   "gaps": "完整上限/排队拒绝/取消/外部指标未跑 G17"
+  },
+  {
+   "v": "V05",
+   "name": "Run 查询和调用",
+   "status": "partial",
+   "evidence": "R01-X2-1: business_tables 42, run_driver 6, tasks::service 4, agent_invocation_store 21, executor 25, fresh-root; W05 121, 04d 4",
+   "gaps": "1k/10k/100k、0/1/2、删除、跨 session/父 Run、长 Run 100/1000 未统一 G16"
+  },
+  {
+   "v": "V06",
+   "name": "调度语义",
+   "status": "partial",
+   "evidence": "R01-X2-1: orch all-features 127, default 95, sqlite 127; app-contracts scheduler 59; facade 3; contract 3",
+   "gaps": "DST gap/overlap 无直接断言；GUI/工具一致等未统一 G20"
+  },
+  {
+   "v": "V07",
+   "name": "绑定与崩溃",
+   "status": "partial",
+   "evidence": "R01-X2-1: weixin_delivery 21, weixin_cron 6, binding 4, runner 20, service 7, notifications 1; fresh-root; executor 25; W07 15 新",
+   "gaps": "完整崩溃注入矩阵未跑；G02 仍 YAML 事务外"
+  },
+  {
+   "v": "V08",
+   "name": "平台与回执",
+   "status": "partial",
+   "evidence": "R01-X2-1: integration channels 525, channel_receipt_contract 2, delivery_store_contract 5, weixin_delivery 21, weixin_cron 6",
+   "gaps": "五渠道双端/凭据变化/撤销/伪造/群可见/跨渠道阻塞/重连未做；G04；真实平台未验"
+  },
+  {
+   "v": "V09",
+   "name": "双入口和界面",
+   "status": "partial",
+   "evidence": "R01-X2-1: tauri-gui-check 0, r4 3, docs-parity 0; W07/W08 vitest 95, 54+310+36, tauri scheduler 7, panels 30",
+   "gaps": "本轮未重跑 wire capture/前端/Tauri tests；真实 IPC/GUI 未做 G15；R01-X2-2 前端 5 文件改动未测"
+  },
+  {
+   "v": "V10",
+   "name": "物理收尾",
+   "status": "partial",
+   "evidence": "R01-X2-1: chat_driver 57, stream_storage 7, executor 25, chat_event_log 202p/2i, tool_execution 43, restore_validation 4, fresh-root; W07 04d 13",
+   "gaps": "HITL 超时/撤销/父观察者丢失/尾包/EOF/迟到结果统一未跑 G16"
+  },
+  {
+   "v": "V11",
+   "name": "审核与模式",
+   "status": "partial",
+   "evidence": "R01-X2-1: evolution 103, extension_control 34, echo_state 592; W08 07d 前端定向",
+   "gaps": "G01/G07/G12；A/B 同名/过期页/手改/换代/投影失败未统一；无真实 IPC/GUI"
+  },
+  {
+   "v": "V12",
+   "name": "消息与输出",
+   "status": "partial",
+   "evidence": "R01-X2-1: native-events-5000 1, chat_event_log 202p/2i, tool_execution 43, transcript 9, chat_resources 20, executor 25, fresh-root",
+   "gaps": "R01-X2-2 chat_event_log 165p/37f/2i exit101（interim）；16384B/Fork/Side/压缩/回滚/opaque 未统一 G16"
+  },
+  {
+   "v": "V13",
+   "name": "检索和可达性",
+   "status": "partial",
+   "evidence": "R01-X2-1: echo_state 592, content_inventory 16, native-events-5000 1, fresh-root",
+   "gaps": "FTS 1k/10k/50k 未跑（09b）；G05 清理链未做；R01-X2-2 chat_event_log 失败影响"
+  },
+  {
+   "v": "V14",
+   "name": "备份与恢复",
+   "status": "partial",
+   "evidence": "R01-X2-1: fresh-root 1 passed, application_backup 27p/1i, echo_state 592",
+   "gaps": "限 global 单作用域；未多工作区快照；G19 显式 external_dep 断言未加；R01-X2-2 application_backup 改动未重测"
+  },
+  {
+   "v": "V15",
+   "name": "固定规模性能",
+   "status": "unverified",
+   "evidence": "未跑（属 09b）",
+   "gaps": "全部性能项未验"
+  },
+  {
+   "v": "V16",
+   "name": "交付边界",
+   "status": "partial",
+   "evidence": "R01-X2-1: docs-parity 99zh 0 (漂移前), tauri-gui-check 0, feat 11x0, verify 0",
+   "gaps": "G13 文档/官网收口未完成（discovery:check 失败）；全量测试/clippy/fmt/demo/依赖审计/CI/真实环境未验"
+  }
+ ],
+ "unverified": [
+  "V15 全部（09b）",
+  "真实模型/Provider",
+  "真实 Tauri IPC / 原生 GUI / wire capture",
+  "手机与五渠道真实账号/双端",
+  "远端 CI",
+  "SDK Host",
+  "依赖审计/部署发布",
+  "全量 vitest",
+  "examples/demo",
+  "clippy/rustfmt",
+  "全 workspace --all-features",
+  "多工作区同名动态与真实压力矩阵",
+  "R01-X2-2 外部改动后的完整回归"
+ ],
+ "outcome": {
+  "signed": false,
+  "verdict": "09a 未通过/未签（interim，21:03 收尾）",
+  "reason": "外部并发漂移（20:18 文档、20:27–20:59 源码）使 R01-X2-1 失效；R01-X2-2 draft 下 chat_event_log:: exit 101（165 passed / 37 failed / 2 ignored）；21:03 仍未稳定，未冻结 R01-X2-3。",
+  "next_round": "等外部 remediation 停止 → 重建/冻结 R01-X2-3 → 校验 shasum/inputs/verify.py/board → 同一 target 编译并重跑 chat_event_log:: 与受影响组 → 再判。"
+ },
+ "cutoff_2103": {
+  "changed_vs_x2_2": 14,
+  "new_since_x2_2": 19,
+  "git_status_paths": 192,
+  "latest_mtime": "20:59:16",
+  "cargo_check_active": true,
+  "log": "w10-check-01/cutoff-2103.log"
+ },
+ "final_checks": {
+  "verify_final": {
+   "exit": 0,
+   "links": 1274
+  },
+  "verify_board_final": {
+   "exit": 0
+  },
+  "verify_root_final": {
+   "exit": 1,
+   "expected": true
+  },
+  "docs_parity_r2": {
+   "exit": 0,
+   "result": "Docs index passed: 100 zh pages, 70 reviewed en pages, 1 engineering documents."
+  },
+  "website_verify_r2": {
+   "exit": 1,
+   "passed_stages": [
+    "format:check",
+    "lint",
+    "shell:check",
+    "site:check(discovery:check 380 routes)",
+    "docs:check",
+    "test(vitest 65 passed)",
+    "build"
+   ],
+   "failed_stage": "test:e2e",
+   "failed_reason": "Playwright browser executable missing in isolated HOME (environment limitation), 16 e2e failed"
+  },
+  "observed_2105": {
+   "latest_mtime": "20:59:16",
+   "cargo_procs": 0,
+   "remediation_03_check_exit": 0
+  }
+ }
+}

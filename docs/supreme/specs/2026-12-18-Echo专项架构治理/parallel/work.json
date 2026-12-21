@@ -1,0 +1,2999 @@
+{
+  "version": "R01",
+  "date": "2026-12-18",
+  "status": "planned",
+  "days": [
+    36.0,
+    56.0
+  ],
+  "roles": {
+    "I": "集成与装配",
+    "Q": "基线、验收与计量",
+    "D": "任务数据与查询",
+    "F": "框架机制",
+    "S": "应用调度",
+    "M": "IM 与投递",
+    "R": "执行与工具",
+    "E": "记忆、自进化与内容",
+    "U": "Tauri 与前端"
+  },
+  "contracts": {
+    "C01": {
+      "name": "作用域与输入身份",
+      "owner": "I",
+      "consumers": [
+        "D",
+        "R",
+        "S",
+        "E",
+        "M",
+        "U"
+      ],
+      "inputs": [
+        "01a",
+        "01d",
+        "01e"
+      ],
+      "prove": "06d"
+    },
+    "C02": {
+      "name": "工具装配与可见性",
+      "owner": "R",
+      "consumers": [
+        "I",
+        "S",
+        "U"
+      ],
+      "inputs": [
+        "01d"
+      ],
+      "prove": "06a"
+    },
+    "C03": {
+      "name": "Run 查询和保存",
+      "owner": "D",
+      "consumers": [
+        "S",
+        "R",
+        "U"
+      ],
+      "inputs": [
+        "01a",
+        "02a"
+      ],
+      "prove": "04a"
+    },
+    "C04": {
+      "name": "会话和调用",
+      "owner": "D",
+      "consumers": [
+        "R",
+        "I"
+      ],
+      "inputs": [
+        "01a",
+        "01d"
+      ],
+      "prove": "04d"
+    },
+    "C05": {
+      "name": "调度时间和命令",
+      "owner": "S",
+      "consumers": [
+        "F",
+        "U",
+        "I"
+      ],
+      "inputs": [
+        "01b",
+        "02b"
+      ],
+      "prove": "05d"
+    },
+    "C06": {
+      "name": "接收人和定义原子更新",
+      "owner": "S",
+      "consumers": [
+        "M",
+        "F",
+        "I",
+        "U",
+        "D"
+      ],
+      "inputs": [
+        "01b",
+        "01c",
+        "02b"
+      ],
+      "prove": "05b"
+    },
+    "C07": {
+      "name": "通知义务、发送和回执",
+      "owner": "M",
+      "consumers": [
+        "F",
+        "S",
+        "D",
+        "U"
+      ],
+      "inputs": [
+        "01c",
+        "02b"
+      ],
+      "prove": "05e"
+    },
+    "C08": {
+      "name": "消息、窗口和工具历史",
+      "owner": "R",
+      "consumers": [
+        "D",
+        "U",
+        "E"
+      ],
+      "inputs": [
+        "01d",
+        "01e"
+      ],
+      "prove": "07b"
+    },
+    "C09": {
+      "name": "建议与受审变更",
+      "owner": "E",
+      "consumers": [
+        "U",
+        "I"
+      ],
+      "inputs": [
+        "01e",
+        "02c"
+      ],
+      "prove": "07d"
+    },
+    "C10": {
+      "name": "内容可达性及恢复",
+      "owner": "E",
+      "consumers": [
+        "F",
+        "D",
+        "I",
+        "U"
+      ],
+      "inputs": [
+        "02c"
+      ],
+      "prove": "08d"
+    },
+    "C11": {
+      "name": "模式版本和表注册",
+      "owner": "I",
+      "consumers": [
+        "F",
+        "S",
+        "D",
+        "E",
+        "Q"
+      ],
+      "inputs": [
+        "02a",
+        "02b",
+        "02c",
+        "02d"
+      ],
+      "prove": "06d"
+    },
+    "C12": {
+      "name": "执行资源、取消和收尾",
+      "owner": "R",
+      "consumers": [
+        "I",
+        "M",
+        "D",
+        "F"
+      ],
+      "inputs": [
+        "01d",
+        "02b"
+      ],
+      "prove": "06d"
+    }
+  },
+  "tests": {
+    "V01": "源码和唯一写入",
+    "V02": "格式与身份约束",
+    "V03": "装配和作用域",
+    "V04": "资源与上限",
+    "V05": "Run 查询和调用",
+    "V06": "调度语义",
+    "V07": "绑定与崩溃",
+    "V08": "平台与回执",
+    "V09": "双入口和界面",
+    "V10": "物理收尾",
+    "V11": "审核与模式",
+    "V12": "消息与输出",
+    "V13": "检索和可达性",
+    "V14": "备份与恢复",
+    "V15": "固定规模性能",
+    "V16": "交付边界"
+  },
+  "groups": {
+    "I0": {
+      "owner": "I",
+      "description": "协调记录与应用工程接线",
+      "files": [
+        {
+          "path": "docs/supreme/specs/2026-12-18-Echo专项架构治理/progress.md",
+          "new": true
+        },
+        {
+          "path": "docs/supreme/specs/2026-12-18-Echo专项架构治理/parallel/active.json",
+          "new": true
+        },
+        {
+          "path": "echo-agent-cli/echo-agent-app-core/src/lib.rs",
+          "new": false
+        },
+        {
+          "path": "echo-agent-cli/echo-agent-app-core/src/api/mod.rs",
+          "new": false
+        },
+        {
+          "path": "echo-agent-cli/Cargo.toml",
+          "new": false
+        },
+        {
+          "path": "echo-agent-cli/echo-agent-app-core/Cargo.toml",
+          "new": false
+        },
+        {
+          "path": "echo-agent-cli/Cargo.lock",
+          "new": false
+        },
+        {
+          "path": "echo-agent-cli/.cargo/cli-dependency-exposure.json",
+          "new": false
+        }
+      ]
+    },
+    "I1": {
+      "owner": "I",
+      "description": "进程启动、运行装配和全局入口",
+      "files": [
+        {
+          "path": "echo-agent-cli/echo-agent-app-core/src/runtime.rs",
+          "new": false
+        },
+        {
+          "path": "echo-agent-cli/echo-agent-app-core/src/state/app_state.rs",
+          "new": false
+        },
+        {
+          "path": "echo-agent-cli/echo-agent-app-core/src/state/config.rs",
+          "new": false
+        },
+        {
+          "path": "echo-agent-cli/echo-agent-app-core/src/config.rs",
+          "new": false
+        },
+        {
+          "path": "echo-agent-cli/echo-agent-app-core/src/workspace/runtime.rs",
+          "new": false
+        },
+        {
+          "path": "echo-agent-cli/echo-agent-app-core/src/state/workspace.rs",
+          "new": false
+        },
+        {
+          "path": "echo-agent-cli/echo-agent-app-core/src/state/mod.rs",
+          "new": false
+        },
+        {
+          "path": "echo-agent-cli/echo-agent-app-core/src/state/composition.rs",
+          "new": true
+        },
+        {
+          "path": "echo-agent-cli/echo-agent-app-core/src/state/shutdown.rs",
+          "new": true
+        },
+        {
+          "path": "echo-agent-cli/echo-agent-app-core/src/state/workspace_service.rs",
+          "new": true
+        },
+        {
+          "path": "echo-agent-cli/echo-agent-app-core/src/state/agent_control.rs",
+          "new": true
+        }
+      ]
+    },
+    "I2": {
+      "owner": "I",
+      "description": "应用格式、全表注册、备份与恢复",
+      "files": [
+        {
+          "path": "echo-agent-cli/echo-agent-app-core/src/state/business_schema.rs",
+          "new": false
+        },
+        {
+          "path": "echo-agent-cli/echo-agent-app-core/src/state/sqlite.rs",
+          "new": false
+        },
+        {
+          "path": "echo-agent-cli/echo-agent-app-core/src/state/transcript/mod.rs",
+          "new": false
+        },
+        {
+          "path": "echo-agent-cli/echo-agent-app-core/src/application_backup.rs",
+          "new": false
+        },
+        {
+          "path": "echo-agent-cli/echo-agent-app-core/src/state/business_authority.rs",
+          "new": false
+        },
+        {
+          "path": "echo-agent-cli/echo-agent-app-core/src/state/format_contract.rs",
+          "new": true
+        }
+      ]
+    },
+    "I3": {
+      "owner": "I",
+      "description": "应用文档、站点投影与共享清单",
+      "files": [
+        {
+          "path": "echo-agent-cli/docs/zh/architecture/sqlite-tables.md",
+          "new": false
+        },
+        {
+          "path": "echo-agent-cli/docs/zh/architecture/overview.md",
+          "new": false
+        },
+        {
+          "path": "echo-agent-cli/docs/zh/architecture/runtime.md",
+          "new": false
+        },
+        {
+          "path": "echo-agent-cli/docs/zh/guides/scheduled-agent-tasks.md",
+          "new": false
+        },
+        {
+          "path": "echo-agent-cli/docs/zh/configuration.md",
+          "new": false
+        },
+        {
+          "path": "echo-agent-cli/docs/zh/features.md",
+          "new": false
+        },
+        {
+          "path": "echo-agent-cli/docs/zh/README.md",
+          "new": false
+        },
+        {
+          "path": "echo-agent-cli/docs/doc-parity-manifest.json",
+          "new": false
+        },
+        {
+          "path": "echo-agent-cli/docs/zh/adr/0082-architecture-boundaries.md",
+          "new": true
+        },
+        {
+          "path": "echo-website/docs-sync-manifest.json",
+          "new": false
+        },
+        {
+          "path": "echo-website/src/docs/content/eko/zh/capabilities.md",
+          "new": false
+        },
+        {
+          "path": "echo-website/src/docs/content/eko/en/capabilities.md",
+          "new": false
+        },
+        {
+          "path": "echo-website/src/docs/content/eko/zh/getting-started.md",
+          "new": false
+        }
+      ]
+    },
+    "Q0": {
+      "owner": "Q",
+      "description": "新增跨模块行为与计量夹具",
+      "files": [
+        {
+          "path": "echo-agent-cli/echo-agent-app-core/tests/architecture_contracts.rs",
+          "new": true
+        },
+        {
+          "path": "echo-agent-cli/echo-agent-app-core/tests/architecture_queries.rs",
+          "new": true
+        },
+        {
+          "path": "echo-agent-cli/echo-agent-app-core/tests/support/architecture_fixtures.rs",
+          "new": true
+        },
+        {
+          "path": "docs/supreme/specs/2026-12-18-Echo专项架构治理/validation/results.md",
+          "new": true
+        }
+      ]
+    },
+    "Q1": {
+      "owner": "Q",
+      "description": "既有验收载体和端到端证据",
+      "files": [
+        {
+          "path": "echo-agent-cli/echo-agent-app-core/tests/r4_app_core_modularization.rs",
+          "new": false
+        },
+        {
+          "path": "echo-agent-cli/echo-agent-app-core/tests/sqlite_business_acceptance.rs",
+          "new": false
+        },
+        {
+          "path": "echo-agent-cli/echo-agent-app-core/tests/sqlite_business_performance.rs",
+          "new": false
+        },
+        {
+          "path": "echo-agent-cli/echo-agent-app-core/tests/support/tool_catalog_baseline.rs",
+          "new": false
+        },
+        {
+          "path": "echo-agent-cli/examples/lh6_product_soak.rs",
+          "new": false
+        },
+        {
+          "path": "echo-agent-cli/echo-agent-app-core/examples/lh6_concurrency_soak.rs",
+          "new": false
+        },
+        {
+          "path": "echo-agent-cli/echo-agent-app-core/src/stream_storage_tests.rs",
+          "new": false
+        }
+      ]
+    },
+    "D0": {
+      "owner": "D",
+      "description": "运行索引、头部、历史与恢复",
+      "files": [
+        {
+          "path": "echo-agent-cli/echo-agent-app-core/src/tasks/task_runtime/file_store.rs",
+          "new": false
+        },
+        {
+          "path": "echo-agent-cli/echo-agent-app-core/src/tasks/task_runtime/store/runtime.rs",
+          "new": false
+        },
+        {
+          "path": "echo-agent-cli/echo-agent-app-core/src/tasks/task_runtime/store/mod.rs",
+          "new": false
+        },
+        {
+          "path": "echo-agent-cli/echo-agent-app-core/src/tasks/task_runtime/store/workspace.rs",
+          "new": false
+        },
+        {
+          "path": "echo-agent-cli/echo-agent-app-core/src/tasks/task_runtime/business_tables/store.rs",
+          "new": false
+        },
+        {
+          "path": "echo-agent-cli/echo-agent-app-core/src/tasks/task_runtime/business_tables/shadow.rs",
+          "new": false
+        },
+        {
+          "path": "echo-agent-cli/echo-agent-app-core/src/tasks/task_runtime/business_tables/authority.rs",
+          "new": false
+        },
+        {
+          "path": "echo-agent-cli/echo-agent-app-core/src/tasks/task_runtime/business_tables/tests.rs",
+          "new": false
+        },
+        {
+          "path": "echo-agent-cli/echo-agent-app-core/src/tasks/task_runtime/business_tables/mod.rs",
+          "new": false
+        },
+        {
+          "path": "echo-agent-cli/echo-agent-app-core/src/tasks/task_runtime/business_tables/state.rs",
+          "new": false
+        },
+        {
+          "path": "echo-agent-cli/echo-agent-app-core/src/tasks/task_runtime/store/run_query.rs",
+          "new": true
+        },
+        {
+          "path": "echo-agent-cli/echo-agent-app-core/src/tasks/task_runtime/store/driver_supervision.rs",
+          "new": true
+        }
+      ]
+    },
+    "D1": {
+      "owner": "D",
+      "description": "类型、会话与调用持久化、通知待处理",
+      "files": [
+        {
+          "path": "echo-agent-cli/echo-agent-app-core/src/tasks/task_runtime/types.rs",
+          "new": false
+        },
+        {
+          "path": "echo-agent-cli/echo-agent-app-core/src/tasks/task_runtime/agent_invocation_store.rs",
+          "new": false
+        },
+        {
+          "path": "echo-agent-cli/echo-agent-app-core/src/tasks/task_runtime/work_arrangement.rs",
+          "new": false
+        },
+        {
+          "path": "echo-agent-cli/echo-agent-app-core/src/tasks/task_runtime/current_records.rs",
+          "new": false
+        },
+        {
+          "path": "echo-agent-cli/echo-agent-app-core/src/tasks/task_runtime/event_rebuild.rs",
+          "new": false
+        },
+        {
+          "path": "echo-agent-cli/echo-agent-app-core/src/tasks/task_runtime/restore_validation.rs",
+          "new": false
+        },
+        {
+          "path": "echo-agent-cli/echo-agent-app-core/src/tasks/task_runtime/mod.rs",
+          "new": false
+        },
+        {
+          "path": "echo-agent-cli/echo-agent-app-core/src/tasks/task_runtime/occurrence.rs",
+          "new": false
+        },
+        {
+          "path": "echo-agent-cli/echo-agent-app-core/src/tasks/task_runtime/business_tables/invocation.rs",
+          "new": true
+        },
+        {
+          "path": "echo-agent-cli/echo-agent-app-core/src/tasks/task_runtime/business_tables/result_notice.rs",
+          "new": true
+        }
+      ]
+    },
+    "D2": {
+      "owner": "D",
+      "description": "聊天存储和模型窗口",
+      "files": [
+        {
+          "path": "echo-agent-cli/echo-agent-app-core/src/chat_event_log/journal.rs",
+          "new": false
+        },
+        {
+          "path": "echo-agent-cli/echo-agent-app-core/src/chat_event_log/chat_event_store.rs",
+          "new": false
+        },
+        {
+          "path": "echo-agent-cli/echo-agent-app-core/src/chat_event_log/mod.rs",
+          "new": false
+        },
+        {
+          "path": "echo-agent-cli/echo-agent-app-core/src/chat_event_log/projection.rs",
+          "new": false
+        },
+        {
+          "path": "echo-agent-cli/echo-agent-app-core/src/chat_event_log/channel_delivery.rs",
+          "new": false
+        },
+        {
+          "path": "echo-agent-cli/echo-agent-app-core/src/state/transcript/history.rs",
+          "new": false
+        },
+        {
+          "path": "echo-agent-cli/echo-agent-app-core/src/state/transcript/conversation.rs",
+          "new": false
+        },
+        {
+          "path": "echo-agent-cli/echo-agent-app-core/src/state/runtime/mod.rs",
+          "new": false
+        },
+        {
+          "path": "echo-agent-cli/echo-agent-app-core/src/state/runtime/managed.rs",
+          "new": false
+        },
+        {
+          "path": "echo-agent-cli/echo-agent-app-core/src/chat_event_log/retention.rs",
+          "new": true
+        },
+        {
+          "path": "echo-agent-cli/echo-agent-app-core/src/conversation_deletion.rs",
+          "new": false
+        }
+      ]
+    },
+    "F0": {
+      "owner": "F",
+      "description": "框架时区、定义及合同出口",
+      "files": [
+        {
+          "path": "echo-agent/echo-orchestration/src/scheduler/cron_task.rs",
+          "new": false
+        },
+        {
+          "path": "echo-agent/echo-orchestration/src/scheduler/runner.rs",
+          "new": false
+        },
+        {
+          "path": "echo-agent/echo-orchestration/src/scheduler/mod.rs",
+          "new": false
+        },
+        {
+          "path": "echo-agent/echo-orchestration/src/scheduler/schedule_sqlite.rs",
+          "new": false
+        },
+        {
+          "path": "echo-agent/echo-orchestration/src/scheduler/schedule_store.rs",
+          "new": false
+        },
+        {
+          "path": "echo-agent/echo-orchestration/src/scheduler/timezone.rs",
+          "new": true
+        },
+        {
+          "path": "echo-agent/echo-orchestration/src/scheduler/definition_sqlite.rs",
+          "new": true
+        },
+        {
+          "path": "echo-agent/tests/scheduler_sqlite_facade.rs",
+          "new": false
+        },
+        {
+          "path": "echo-agent/echo-agent-learning/examples/demo70_scheduler.rs",
+          "new": false
+        },
+        {
+          "path": "echo-agent/docs/zh/29-long-running-tasks.md",
+          "new": false
+        },
+        {
+          "path": "echo-agent/docs/adr/0123-scheduler-contract.md",
+          "new": true
+        }
+      ]
+    },
+    "F1": {
+      "owner": "F",
+      "description": "内容、检索及版本合同",
+      "files": [
+        {
+          "path": "echo-agent/echo-state/src/sqlite/schema.rs",
+          "new": false
+        },
+        {
+          "path": "echo-agent/echo-state/src/sqlite/content.rs",
+          "new": false
+        },
+        {
+          "path": "echo-agent/echo-state/src/sqlite/backup.rs",
+          "new": false
+        },
+        {
+          "path": "echo-agent/echo-state/src/sqlite/mod.rs",
+          "new": false
+        },
+        {
+          "path": "echo-agent/echo-state/src/memory/sqlite_store.rs",
+          "new": false
+        },
+        {
+          "path": "echo-agent/echo-state/src/sqlite/content_inventory.rs",
+          "new": true
+        }
+      ]
+    },
+    "F2": {
+      "owner": "F",
+      "description": "通用渠道回执与准入原语",
+      "files": [
+        {
+          "path": "echo-agent/echo-integration/src/channels/types.rs",
+          "new": false
+        },
+        {
+          "path": "echo-agent/echo-integration/src/channels/manager.rs",
+          "new": false
+        },
+        {
+          "path": "echo-agent/echo-integration/src/channels/channels/mod.rs",
+          "new": false
+        },
+        {
+          "path": "echo-agent/echo-integration/src/channels/channels/dingtalk/notification.rs",
+          "new": false
+        },
+        {
+          "path": "echo-agent/echo-integration/src/channels/channels/qq/channel.rs",
+          "new": false
+        },
+        {
+          "path": "echo-agent/echo-integration/src/channels/channels/feishu/channel.rs",
+          "new": false
+        },
+        {
+          "path": "echo-agent/echo-integration/src/channels/channels/wecom/mod.rs",
+          "new": false
+        },
+        {
+          "path": "echo-agent/echo-integration/src/channels/channels/weixin/channel.rs",
+          "new": false
+        },
+        {
+          "path": "echo-agent/echo-core/src/agent/admission.rs",
+          "new": false
+        },
+        {
+          "path": "echo-agent/echo-state/src/delivery.rs",
+          "new": false
+        },
+        {
+          "path": "echo-agent/echo-agent-learning/examples/demo38_im_channels.rs",
+          "new": false
+        },
+        {
+          "path": "echo-agent/docs/zh/15-im-channels.md",
+          "new": false
+        },
+        {
+          "path": "echo-agent/docs/adr/0124-notification-outcomes.md",
+          "new": true
+        }
+      ]
+    },
+    "S0": {
+      "owner": "S",
+      "description": "调度管理、触发和任务工具",
+      "files": [
+        {
+          "path": "echo-agent-cli/echo-agent-app-core/src/scheduler/mod.rs",
+          "new": false
+        },
+        {
+          "path": "echo-agent-cli/echo-agent-app-core/src/scheduler/definition_sqlite.rs",
+          "new": false
+        },
+        {
+          "path": "echo-agent-cli/echo-agent-app-core/src/scheduler/schedule_sqlite.rs",
+          "new": false
+        },
+        {
+          "path": "echo-agent-cli/echo-agent-app-core/src/scheduler/tools.rs",
+          "new": false
+        },
+        {
+          "path": "echo-agent-cli/echo-agent-app-core/src/scheduler/tools/selection.rs",
+          "new": false
+        },
+        {
+          "path": "echo-agent-cli/echo-agent-app-core/src/scheduler/runner.rs",
+          "new": false
+        },
+        {
+          "path": "echo-agent-cli/echo-agent-app-core/src/scheduler/management.rs",
+          "new": false
+        },
+        {
+          "path": "echo-agent-cli/echo-agent-app-core/src/scheduler/runtime_binding.rs",
+          "new": false
+        },
+        {
+          "path": "echo-agent-cli/echo-agent-app-core/src/scheduler/notifications.rs",
+          "new": false
+        },
+        {
+          "path": "echo-agent-cli/echo-agent-app-core/src/scheduler/service.rs",
+          "new": true
+        },
+        {
+          "path": "echo-agent-cli/echo-agent-app-core/src/scheduler/binding.rs",
+          "new": true
+        },
+        {
+          "path": "echo-agent-cli/echo-agent-app-core/src/scheduler/tools/schema.rs",
+          "new": true
+        },
+        {
+          "path": "echo-agent-cli/echo-agent-app-core/src/scheduler/service_tests.rs",
+          "new": true
+        }
+      ]
+    },
+    "M0": {
+      "owner": "M",
+      "description": "渠道接纳、连接管理与收件选择",
+      "files": [
+        {
+          "path": "echo-agent-cli/echo-agent-app-core/src/channel_runtime.rs",
+          "new": false
+        },
+        {
+          "path": "echo-agent-cli/echo-agent-app-core/src/channel_runtime/management.rs",
+          "new": false
+        },
+        {
+          "path": "echo-agent-cli/echo-agent-app-core/src/channel_runtime/management/destinations.rs",
+          "new": false
+        },
+        {
+          "path": "echo-agent-cli/echo-agent-app-core/src/channel_runtime/management/wecom.rs",
+          "new": false
+        },
+        {
+          "path": "echo-agent-cli/echo-agent-app-core/src/channel_runtime/management/wecom_selection.rs",
+          "new": false
+        },
+        {
+          "path": "echo-agent-cli/echo-agent-app-core/src/channel_runtime/management/weixin_auth.rs",
+          "new": false
+        },
+        {
+          "path": "echo-agent-cli/echo-agent-app-core/src/channel_runtime/input_pump.rs",
+          "new": false
+        },
+        {
+          "path": "echo-agent-cli/echo-agent-app-core/src/channel_runtime/outbound.rs",
+          "new": false
+        },
+        {
+          "path": "echo-agent-cli/echo-agent-app-core/src/channel_runtime/lifecycle.rs",
+          "new": true
+        },
+        {
+          "path": "echo-agent-cli/echo-agent-app-core/src/channel_runtime/session.rs",
+          "new": true
+        },
+        {
+          "path": "echo-agent-cli/echo-agent-app-core/src/channel_runtime/ingress.rs",
+          "new": true
+        },
+        {
+          "path": "echo-agent-cli/echo-agent-app-core/src/channel_runtime/commands.rs",
+          "new": true
+        },
+        {
+          "path": "echo-agent-cli/echo-agent-app-core/src/channel_runtime/execution.rs",
+          "new": true
+        },
+        {
+          "path": "echo-agent-cli/echo-agent-app-core/src/channel_runtime/recovery.rs",
+          "new": true
+        }
+      ]
+    },
+    "M1": {
+      "owner": "M",
+      "description": "通知合同转换、账本与恢复",
+      "files": [
+        {
+          "path": "echo-agent-cli/echo-agent-app-core/src/weixin_cron.rs",
+          "new": false
+        },
+        {
+          "path": "echo-agent-cli/echo-agent-app-core/src/tasks/task_runtime/weixin_delivery.rs",
+          "new": false
+        },
+        {
+          "path": "echo-agent-cli/echo-agent-app-core/src/notifications/mod.rs",
+          "new": true
+        },
+        {
+          "path": "echo-agent-cli/echo-agent-app-core/src/notifications/service.rs",
+          "new": true
+        },
+        {
+          "path": "echo-agent-cli/echo-agent-app-core/src/notifications/destination.rs",
+          "new": true
+        },
+        {
+          "path": "echo-agent-cli/echo-agent-app-core/src/notifications/recovery.rs",
+          "new": true
+        },
+        {
+          "path": "echo-agent-cli/echo-agent-app-core/src/notifications/delivery.rs",
+          "new": true
+        }
+      ]
+    },
+    "R0": {
+      "owner": "R",
+      "description": "工具装配与调用执行",
+      "files": [
+        {
+          "path": "echo-agent-cli/echo-agent-app-core/src/agent_pool/pool.rs",
+          "new": false
+        },
+        {
+          "path": "echo-agent-cli/echo-agent-app-core/src/agent_pool/admission.rs",
+          "new": false
+        },
+        {
+          "path": "echo-agent-cli/echo-agent-app-core/src/agent_pool/tests.rs",
+          "new": false
+        },
+        {
+          "path": "echo-agent-cli/echo-agent-app-core/src/infra/factory.rs",
+          "new": false
+        },
+        {
+          "path": "echo-agent-cli/echo-agent-app-core/src/infra/tests.rs",
+          "new": false
+        },
+        {
+          "path": "echo-agent-cli/echo-agent-app-core/src/tool_control.rs",
+          "new": false
+        },
+        {
+          "path": "echo-agent-cli/echo-agent-app-core/src/tool_exposure.rs",
+          "new": false
+        },
+        {
+          "path": "echo-agent-cli/echo-agent-app-core/src/tasks/task_runtime/register.rs",
+          "new": false
+        },
+        {
+          "path": "echo-agent-cli/echo-agent-app-core/src/tasks/task_runtime/executor/limits.rs",
+          "new": false
+        },
+        {
+          "path": "echo-agent-cli/echo-agent-app-core/src/tasks/task_runtime/executor/run_contract_tests.rs",
+          "new": false
+        },
+        {
+          "path": "echo-agent-cli/echo-agent-app-core/src/tasks/task_runtime/command_cells.rs",
+          "new": false
+        },
+        {
+          "path": "echo-agent-cli/echo-agent-app-core/src/tool_execution.rs",
+          "new": false
+        },
+        {
+          "path": "echo-agent-cli/echo-agent-app-core/src/plugin_components.rs",
+          "new": false
+        },
+        {
+          "path": "echo-agent-cli/echo-agent-app-core/src/tool_assembly.rs",
+          "new": true
+        }
+      ]
+    },
+    "R1": {
+      "owner": "R",
+      "description": "输入、Turn、取消与结果",
+      "files": [
+        {
+          "path": "echo-agent-cli/echo-agent-app-core/src/chat_driver.rs",
+          "new": false
+        },
+        {
+          "path": "echo-agent-cli/echo-agent-app-core/src/chat_resources.rs",
+          "new": false
+        },
+        {
+          "path": "echo-agent-cli/echo-agent-app-core/src/conversation_input.rs",
+          "new": false
+        },
+        {
+          "path": "echo-agent-cli/echo-agent-app-core/src/domain_plugin.rs",
+          "new": false
+        },
+        {
+          "path": "echo-agent-cli/echo-agent-app-core/src/turn_context.rs",
+          "new": false
+        },
+        {
+          "path": "echo-agent-cli/echo-agent-app-core/src/foreground_turn.rs",
+          "new": false
+        },
+        {
+          "path": "echo-agent-cli/echo-agent-app-core/src/run_driver.rs",
+          "new": false
+        },
+        {
+          "path": "echo-agent-cli/echo-agent-app-core/src/tasks/service.rs",
+          "new": false
+        },
+        {
+          "path": "echo-agent-cli/echo-agent-app-core/src/tasks/task_runtime/turn_lifecycle.rs",
+          "new": false
+        },
+        {
+          "path": "echo-agent-cli/echo-agent-app-core/src/tasks/task_runtime/executor/dispatch.rs",
+          "new": false
+        },
+        {
+          "path": "echo-agent-cli/echo-agent-app-core/src/tasks/task_runtime/executor/events.rs",
+          "new": false
+        },
+        {
+          "path": "echo-agent-cli/echo-agent-app-core/src/tasks/task_runtime/executor/resume.rs",
+          "new": false
+        },
+        {
+          "path": "echo-agent-cli/echo-agent-app-core/src/chat_driver/preparation.rs",
+          "new": true
+        },
+        {
+          "path": "echo-agent-cli/echo-agent-app-core/src/chat_driver/settlement.rs",
+          "new": true
+        }
+      ]
+    },
+    "E0": {
+      "owner": "E",
+      "description": "记忆、审查和规则",
+      "files": [
+        {
+          "path": "echo-agent-cli/echo-agent-app-core/src/evolution/mod.rs",
+          "new": false
+        },
+        {
+          "path": "echo-agent-cli/echo-agent-app-core/src/evolution/review_integration.rs",
+          "new": false
+        },
+        {
+          "path": "echo-agent-cli/echo-agent-app-core/src/evolution/rule_promoter.rs",
+          "new": false
+        },
+        {
+          "path": "echo-agent-cli/echo-agent-app-core/src/evolution/managed_memory.rs",
+          "new": false
+        },
+        {
+          "path": "echo-agent-cli/echo-agent-app-core/src/evolution/evidence.rs",
+          "new": false
+        },
+        {
+          "path": "echo-agent-cli/echo-agent-app-core/src/evolution/sqlite_ops.rs",
+          "new": false
+        },
+        {
+          "path": "echo-agent-cli/echo-agent-app-core/src/evolution/background_review_owner.rs",
+          "new": false
+        },
+        {
+          "path": "echo-agent-cli/echo-agent-app-core/src/evolution/skill_lifecycle.rs",
+          "new": true
+        },
+        {
+          "path": "echo-agent-cli/echo-agent-app-core/src/evolution/projection.rs",
+          "new": true
+        },
+        {
+          "path": "echo-agent-cli/echo-agent-app-core/src/evolution/recovery.rs",
+          "new": true
+        }
+      ]
+    },
+    "E1": {
+      "owner": "E",
+      "description": "应用内容遍历和空间报告",
+      "files": [
+        {
+          "path": "echo-agent-cli/echo-agent-app-core/src/state/content_inventory.rs",
+          "new": true
+        },
+        {
+          "path": "echo-agent-cli/echo-agent-app-core/src/state/content_inventory_tests.rs",
+          "new": true
+        }
+      ]
+    },
+    "U0": {
+      "owner": "U",
+      "description": "Tauri 与前端唯一公共出口",
+      "files": [
+        {
+          "path": "echo-agent-cli/src/tauri/mod.rs",
+          "new": false
+        },
+        {
+          "path": "echo-agent-cli/src/tauri/commands/scheduler.rs",
+          "new": false
+        },
+        {
+          "path": "echo-agent-cli/src/tauri/commands/channels.rs",
+          "new": false
+        },
+        {
+          "path": "echo-agent-cli/src/tauri/commands/task_runtime.rs",
+          "new": false
+        },
+        {
+          "path": "echo-agent-cli/src/tauri/commands/chat.rs",
+          "new": false
+        },
+        {
+          "path": "echo-agent-cli/src/tauri/commands/panels.rs",
+          "new": false
+        },
+        {
+          "path": "echo-agent-cli/src/tauri/commands/application_backup.rs",
+          "new": false
+        },
+        {
+          "path": "echo-agent-cli/web-frontend/src/api/endpoints.ts",
+          "new": false
+        },
+        {
+          "path": "echo-agent-cli/web-frontend/src/api/scheduler-invoke-contract.test.ts",
+          "new": false
+        },
+        {
+          "path": "echo-agent-cli/web-frontend/src/api/weixin-invoke-contract.test.ts",
+          "new": false
+        },
+        {
+          "path": "echo-agent-cli/web-frontend/src/types/api.ts",
+          "new": false
+        }
+      ]
+    },
+    "U1": {
+      "owner": "U",
+      "description": "定时与通知页面",
+      "files": [
+        {
+          "path": "echo-agent-cli/web-frontend/src/components/scheduler/SchedulerPanel.tsx",
+          "new": false
+        },
+        {
+          "path": "echo-agent-cli/web-frontend/src/components/scheduler/SchedulerPanel.test.tsx",
+          "new": false
+        },
+        {
+          "path": "echo-agent-cli/web-frontend/src/components/scheduler/NotificationPicker.tsx",
+          "new": false
+        },
+        {
+          "path": "echo-agent-cli/web-frontend/src/components/scheduler/NotificationReceipt.tsx",
+          "new": false
+        },
+        {
+          "path": "echo-agent-cli/web-frontend/src/components/scheduler/SchedulerHistory.tsx",
+          "new": false
+        },
+        {
+          "path": "echo-agent-cli/web-frontend/src/components/scheduler/SchedulerHistory.test.tsx",
+          "new": false
+        },
+        {
+          "path": "echo-agent-cli/web-frontend/src/components/scheduler/WeixinNotification.tsx",
+          "new": false
+        },
+        {
+          "path": "echo-agent-cli/web-frontend/src/components/scheduler/WeixinNotification.test.tsx",
+          "new": false
+        }
+      ]
+    },
+    "U2": {
+      "owner": "U",
+      "description": "会话、任务模式、记忆与自进化界面",
+      "files": [
+        {
+          "path": "echo-agent-cli/web-frontend/src/components/evolution/EvolutionPanel.tsx",
+          "new": false
+        },
+        {
+          "path": "echo-agent-cli/web-frontend/src/components/evolution/EvolutionPanel.test.tsx",
+          "new": false
+        },
+        {
+          "path": "echo-agent-cli/web-frontend/src/components/evolution/RuleSuggestions.tsx",
+          "new": false
+        },
+        {
+          "path": "echo-agent-cli/web-frontend/src/components/evolution/SkillSuggestions.tsx",
+          "new": false
+        },
+        {
+          "path": "echo-agent-cli/web-frontend/src/components/evolution/ManagedMemorySection.tsx",
+          "new": false
+        },
+        {
+          "path": "echo-agent-cli/web-frontend/src/components/chat/ChatInput.tsx",
+          "new": false
+        },
+        {
+          "path": "echo-agent-cli/web-frontend/src/lib/taskModes.ts",
+          "new": false
+        },
+        {
+          "path": "echo-agent-cli/web-frontend/src/components/modes/TaskModeEditor.tsx",
+          "new": false
+        },
+        {
+          "path": "echo-agent-cli/web-frontend/src/components/task/TaskRuntimePanel.tsx",
+          "new": false
+        }
+      ]
+    }
+  },
+  "tasks": [
+    {
+      "id": "00a",
+      "phase": "00",
+      "wave": 0,
+      "owner": "Q",
+      "files": [
+        "Q0",
+        "Q1"
+      ],
+      "needs": [],
+      "contracts": [
+        "C01",
+        "C11"
+      ],
+      "tests": [
+        "V01",
+        "V15"
+      ],
+      "days": [
+        0.5,
+        1
+      ],
+      "title": "冻结对照输入与计量口径",
+      "steps": [
+        "核对顶层指针、各仓 HEAD、工作树、锁和实际特性。固定全局及 A/B 两个同名会话的合成库",
+        "从真实装配录制模型请求、历史、定时、投递与关闭，记录每条操作的 SQL 数、行数、字节、RSS 和原始出口"
+      ],
+      "accept": "公布可复用的夹具清单及失败基线。区分历史报告、内存实验和本次真实运行",
+      "rollback": "保留原样本，后继重跑另设目录。",
+      "status": "planned",
+      "next": [
+        "01a",
+        "01b",
+        "01c",
+        "01d",
+        "01e"
+      ],
+      "mode": "规划与对照"
+    },
+    {
+      "id": "00b",
+      "phase": "00",
+      "wave": 0,
+      "owner": "I",
+      "files": [
+        "I0"
+      ],
+      "needs": [],
+      "contracts": [
+        "C01",
+        "C11"
+      ],
+      "tests": [
+        "V01"
+      ],
+      "days": [
+        0.5,
+        1
+      ],
+      "title": "确认唯一写入边界",
+      "steps": [
+        "复核 AGENTS、任务分支和其他会话占用，登记已发布文件和待新增文件",
+        "标出全局与项目工具注册、配置写入、任务状态、恢复和投影调用点，登记不可并写文件"
+      ],
+      "accept": "发布第一批分工、基线 SHA 和接口变更窗口。各组签收路径，未确认路径先只读",
+      "rollback": "释放未启动的分配，不改变他人状态。",
+      "status": "planned",
+      "next": [
+        "01a",
+        "01b",
+        "01c",
+        "01d",
+        "01e"
+      ],
+      "mode": "规划与对照"
+    },
+    {
+      "id": "01a",
+      "phase": "01",
+      "wave": 1,
+      "owner": "D",
+      "files": [
+        "D0",
+        "D1"
+      ],
+      "needs": [
+        "00a",
+        "00b"
+      ],
+      "contracts": [
+        "C01",
+        "C03",
+        "C04"
+      ],
+      "tests": [
+        "V02",
+        "V05"
+      ],
+      "days": [
+        1,
+        1.5
+      ],
+      "title": "Run 与调用数据字典",
+      "steps": [
+        "枚举 task_record 的生产读写和删除条件，核对额外字符串种类",
+        "绘制稳定 session、一次 invocation、父 Run、子结果及原入口重复检查，标记能由 SQL 保证的键"
+      ],
+      "accept": "每个种类都有创建者、读者、竞争键、恢复和删除规则，含删除后晚到结果",
+      "rollback": "无法证明可删除的字段保留并标记待量测。",
+      "status": "planned",
+      "next": [
+        "02a",
+        "02c",
+        "02d"
+      ],
+      "mode": "规划与对照"
+    },
+    {
+      "id": "01b",
+      "phase": "01",
+      "wave": 1,
+      "owner": "S",
+      "files": [
+        "S0"
+      ],
+      "needs": [
+        "00a",
+        "00b"
+      ],
+      "contracts": [
+        "C01",
+        "C05",
+        "C06"
+      ],
+      "tests": [
+        "V06",
+        "V07"
+      ],
+      "days": [
+        0.5,
+        0.5
+      ],
+      "title": "定时命令与真值表",
+      "steps": [
+        "比较 Agent 和 Tauri 对创建、改绑、启停、手动执行的判断",
+        "区分未指定、保留、稍后、明确清除、无效选择，定义与插件监控的分界"
+      ],
+      "accept": "交付两入口共用请求/回执样例和状态表，含任务与收件目标同时变更",
+      "rollback": "暂不切换入口，仅提交差异列表。",
+      "status": "planned",
+      "next": [
+        "02b",
+        "02d"
+      ],
+      "mode": "规划与对照"
+    },
+    {
+      "id": "01c",
+      "phase": "01",
+      "wave": 1,
+      "owner": "M",
+      "files": [
+        "M0",
+        "M1"
+      ],
+      "needs": [
+        "00a",
+        "00b"
+      ],
+      "contracts": [
+        "C06",
+        "C07"
+      ],
+      "tests": [
+        "V07",
+        "V08"
+      ],
+      "days": [
+        0.5,
+        0.5
+      ],
+      "title": "五渠道协议差异",
+      "steps": [
+        "从各原始入站消息追到可主动发送地址，核验原账号与会话类型",
+        "列出发送前拒绝、平台拒绝、接受与失联四类，确定哪个适配器能证明未发送"
+      ],
+      "accept": "给 S、F、U 各一组无真实账号的正负样例，缺失平台事实按未知保留",
+      "rollback": "保留现有平台独有回执，禁止用 bool 补全未知。",
+      "status": "planned",
+      "next": [
+        "02b",
+        "02d",
+        "03e"
+      ],
+      "mode": "规划与对照"
+    },
+    {
+      "id": "01d",
+      "phase": "01",
+      "wave": 1,
+      "owner": "R",
+      "files": [
+        "R0",
+        "R1"
+      ],
+      "needs": [
+        "00a",
+        "00b"
+      ],
+      "contracts": [
+        "C01",
+        "C02",
+        "C12"
+      ],
+      "tests": [
+        "V03",
+        "V04",
+        "V10"
+      ],
+      "days": [
+        0.5,
+        1
+      ],
+      "title": "装配与实际执行点",
+      "steps": [
+        "追踪全局、独立项目、池复用、冷开及子角色注册。查清现有准入和上限",
+        "分别记录请求、真实写入、取消信号、最后一次读取和物理释放的函数与所有者"
+      ],
+      "accept": "交付每类能力与许可的获取、复用、释放、失败表及预期观察值",
+      "rollback": "缺少执行证据的统计先标未证实。",
+      "status": "planned",
+      "next": [
+        "02b",
+        "02d"
+      ],
+      "mode": "规划与对照"
+    },
+    {
+      "id": "01e",
+      "phase": "01",
+      "wave": 1,
+      "owner": "U",
+      "files": [
+        "U0",
+        "U1",
+        "U2"
+      ],
+      "needs": [
+        "00a",
+        "00b"
+      ],
+      "contracts": [
+        "C01",
+        "C05",
+        "C07",
+        "C08",
+        "C09"
+      ],
+      "tests": [
+        "V09",
+        "V11"
+      ],
+      "days": [
+        0.5,
+        0.5
+      ],
+      "title": "界面与 IPC 消费合同",
+      "steps": [
+        "列出实际命令名、序列化大小写、旧字段和状态提示",
+        "准备跨工作区、超出 JS 安全整数、迟到回复与 stale 夹具"
+      ],
+      "accept": "交付不依赖后端开发分支的 JSON 例对，约定错误可见性和兼容期",
+      "rollback": "保留旧字段读取和旧捕获，不向生产写假数据。",
+      "status": "planned",
+      "next": [
+        "02c",
+        "02d"
+      ],
+      "mode": "规划与对照"
+    },
+    {
+      "id": "02a",
+      "phase": "02",
+      "wave": 2,
+      "owner": "D",
+      "files": [
+        "D0",
+        "D1"
+      ],
+      "needs": [
+        "01a"
+      ],
+      "contracts": [
+        "C03",
+        "C04",
+        "C11"
+      ],
+      "tests": [
+        "V02",
+        "V05"
+      ],
+      "days": [
+        1,
+        1.5
+      ],
+      "title": "运行表和查询方案",
+      "steps": [
+        "在隔离库上重放 Run 列表、回调和恢复，分开计量数据库取行与 JSON 解码",
+        "比较沿用记录表加约束与独立实体表，验证重复身份、同 ID 不同 scope 和迟到命令"
+      ],
+      "accept": "提交查询计划、写放大曲线、候选键表和两种方案取舍，明确是否需要改格式",
+      "rollback": "先保留 11 原写入，候选库整目录隔离。",
+      "status": "planned",
+      "next": [
+        "03a",
+        "03d"
+      ],
+      "mode": "规划与对照"
+    },
+    {
+      "id": "02b",
+      "phase": "02",
+      "wave": 2,
+      "owner": "F",
+      "files": [
+        "F0",
+        "F1",
+        "F2"
+      ],
+      "needs": [
+        "01b",
+        "01c",
+        "01d"
+      ],
+      "contracts": [
+        "C05",
+        "C07",
+        "C10",
+        "C11",
+        "C12"
+      ],
+      "tests": [
+        "V02",
+        "V06",
+        "V08",
+        "V13"
+      ],
+      "days": [
+        1,
+        1.5
+      ],
+      "title": "框架公开接缝",
+      "steps": [
+        "核对已有 ScheduleStore、SqliteDatabase、OutboundSendObserver、ExecutionAdmission 与公开消费者",
+        "设计按行的定义操作和同事务宿主扩展点，比较直接复用和兼容补充。确认 FTS 修复和内容枚举接口"
+      ],
+      "accept": "交付上游签名、特性开关、调用顺序、兼容测试和误用反例。不得引入应用表依赖",
+      "rollback": "无法兼容时先使用应用内薄适配并保留公开旧 API。",
+      "status": "planned",
+      "next": [
+        "03b",
+        "03c",
+        "03d",
+        "03e"
+      ],
+      "mode": "规划与对照"
+    },
+    {
+      "id": "02c",
+      "phase": "02",
+      "wave": 2,
+      "owner": "E",
+      "files": [
+        "E0",
+        "E1"
+      ],
+      "needs": [
+        "01a",
+        "01e"
+      ],
+      "contracts": [
+        "C09",
+        "C10"
+      ],
+      "tests": [
+        "V11",
+        "V12",
+        "V13"
+      ],
+      "days": [
+        0.5,
+        1
+      ],
+      "title": "内容引用与审核账本清单",
+      "steps": [
+        "遍历 SQL 外键与嵌套内容指针，逐一确认引用方向、编码和保留条件",
+        "核对规则、技能、候选、后台审核的操作 ID、部分成功与回滚边界"
+      ],
+      "accept": "输出根集合及未知格式拒绝样例，确认恢复时需要的原文件和外部依赖",
+      "rollback": "未知记录列入保留，禁止用年龄猜可删。",
+      "status": "planned",
+      "next": [
+        "03f",
+        "08b",
+        "08c"
+      ],
+      "mode": "规划与对照"
+    },
+    {
+      "id": "02d",
+      "phase": "02",
+      "wave": 2,
+      "owner": "I",
+      "files": [
+        "I1",
+        "I2"
+      ],
+      "needs": [
+        "01a",
+        "01b",
+        "01c",
+        "01d",
+        "01e"
+      ],
+      "contracts": [
+        "C01",
+        "C06",
+        "C11"
+      ],
+      "tests": [
+        "V01",
+        "V02",
+        "V14"
+      ],
+      "days": [
+        0.5,
+        1
+      ],
+      "title": "版本与跨库决策预案",
+      "steps": [
+        "盘点 open/create/inspect/backup/restore 的 schema 守卫，检查全局和工作区的持久代次",
+        "产出 11 兼容和新根试验两张切换清单，给 X1 核对"
+      ],
+      "accept": "预案含新旧程序和库的四格矩阵、凭据缺失、原路径不可用和回退路径",
+      "rollback": "未选格式前只做无 DDL 修复。",
+      "status": "planned",
+      "next": [
+        "X1"
+      ],
+      "mode": "规划与对照"
+    },
+    {
+      "id": "03a",
+      "phase": "03",
+      "wave": 3,
+      "owner": "D",
+      "files": [
+        "D0"
+      ],
+      "needs": [
+        "02a"
+      ],
+      "contracts": [
+        "C03"
+      ],
+      "tests": [
+        "V02",
+        "V05"
+      ],
+      "days": [
+        0.5,
+        0.75
+      ],
+      "title": "去掉按会话读取全库",
+      "steps": [
+        "复现 list_runs_for_conversation 扫全库，复用 RunHeaderQuery.conversation_id 将筛选下推",
+        "为通知定位提供查两条的歧义检测，普通列表保留完整语义。批量读取头和内容，保留已删、SHA 与损坏检查"
+      ],
+      "accept": "10k 无关 Run 下只取目标会话，0/1/多条、删除与不可用分别表达，原删除接口仍找到全部所属 Run",
+      "rollback": "回退到原读方法，保持表、游标和写入不变。",
+      "status": "planned",
+      "next": [
+        "X1"
+      ],
+      "mode": "实现与定向验证"
+    },
+    {
+      "id": "03b",
+      "phase": "03",
+      "wave": 3,
+      "owner": "F",
+      "files": [
+        "F1"
+      ],
+      "needs": [
+        "02b"
+      ],
+      "contracts": [
+        "C10",
+        "C11"
+      ],
+      "tests": [
+        "V13"
+      ],
+      "days": [
+        0.5,
+        0.75
+      ],
+      "title": "按主键定位 FTS 旧行",
+      "steps": [
+        "复现按未索引列删除的扫描。更新用现存 rowid，删除在主行消失前取原 rowid",
+        "按 rowid 加 scope/key 核对，缺失、错误行号或重复项沿用缓存校验和重建"
+      ],
+      "accept": "1k/10k/50k 记录中同键跨作用域更新不误删，正确索引单行变动成本不随总行数线性增长",
+      "rollback": "只回退查询路径。索引异常沿原修复流程，禁止重建业务主表。",
+      "status": "planned",
+      "next": [
+        "X1"
+      ],
+      "mode": "实现与定向验证"
+    },
+    {
+      "id": "03c",
+      "phase": "03",
+      "wave": 3,
+      "owner": "R",
+      "files": [
+        "R0"
+      ],
+      "needs": [
+        "02b"
+      ],
+      "contracts": [
+        "C02",
+        "C12"
+      ],
+      "tests": [
+        "V03",
+        "V04"
+      ],
+      "days": [
+        0.5,
+        1
+      ],
+      "title": "确认写入和模型调用许可",
+      "steps": [
+        "受控阻塞第 1 至第 5 个真实写入和模型请求，检查获取位置和活跃计数",
+        "将已生效的上限接到真实计数。无有效上限的旧指标明确标记未观测，落实原产品要求的限制"
+      ],
+      "accept": "必须见到正数、饱和、排队或拒绝及归零。不能以始终为零通过压力断言",
+      "rollback": "保留原有效 Shell 与 Subagent 上限，撤销新增重复计数。",
+      "status": "planned",
+      "next": [
+        "X1"
+      ],
+      "mode": "实现与定向验证"
+    },
+    {
+      "id": "03d",
+      "phase": "03",
+      "wave": 3,
+      "owner": "S",
+      "files": [
+        "S0"
+      ],
+      "needs": [
+        "02a",
+        "02b"
+      ],
+      "contracts": [
+        "C05",
+        "C06"
+      ],
+      "tests": [
+        "V06",
+        "V07"
+      ],
+      "days": [
+        0.5,
+        1
+      ],
+      "title": "阻止新正文投到旧目标",
+      "steps": [
+        "构造计划已更新但目标写入失败的测试，增加统一变更校验、明确暂停和并发冲突处理",
+        "在旧格式无法安全合并写入时拒绝复合操作，按明确分步操作执行。封闭从工具修改插件监控的路径"
+      ],
+      "accept": "触发与改绑交错不混用两个版本，已有运行保留旧快照，取消不落新定义。Tauri 接入由 U 负责",
+      "rollback": "保留暂停与拒绝机制，禁用不安全的复合编辑。",
+      "status": "planned",
+      "next": [
+        "X1"
+      ],
+      "mode": "实现与定向验证"
+    },
+    {
+      "id": "03e",
+      "phase": "03",
+      "wave": 3,
+      "owner": "M",
+      "files": [
+        "M0",
+        "M1"
+      ],
+      "needs": [
+        "01c",
+        "02b"
+      ],
+      "contracts": [
+        "C06",
+        "C07"
+      ],
+      "tests": [
+        "V08",
+        "V09"
+      ],
+      "days": [
+        0.5,
+        0.75
+      ],
+      "title": "隔离管理锁和发送",
+      "steps": [
+        "让钉钉本地服务延迟返回，同时触发飞书通知并重连另一渠道",
+        "分离原实例的短期准入和网络等待，按实例代际保护发送，控制面繁忙不转成平台终态"
+      ],
+      "accept": "并发渠道互不误伤，同账号切换时旧请求不改投。不可证明未发送时只记未知",
+      "rollback": "恢复原实例保护，暂停受影响的发送入口，保留已接纳义务。",
+      "status": "planned",
+      "next": [
+        "X1"
+      ],
+      "mode": "实现与定向验证"
+    },
+    {
+      "id": "03f",
+      "phase": "03",
+      "wave": 3,
+      "owner": "E",
+      "files": [
+        "E0"
+      ],
+      "needs": [
+        "02c"
+      ],
+      "contracts": [
+        "C09"
+      ],
+      "tests": [
+        "V11"
+      ],
+      "days": [
+        0.5,
+        0.75
+      ],
+      "title": "保留候选读取失败与版本",
+      "steps": [
+        "令规则读取返回真实错误，建立同键不同作用域、候选更新后旧点击测试",
+        "将核对版本、内容摘要和代际放进原审核写入边界，给 U 提供匹配的失败样例"
+      ],
+      "accept": "失败非空列表，过期操作零副作用，原审核收据可查；旧兼容入口不会无条件写入",
+      "rollback": "旧端无法表达身份时仅允许读取或显式刷新。",
+      "status": "planned",
+      "next": [
+        "X1"
+      ],
+      "mode": "实现与定向验证"
+    },
+    {
+      "id": "X1",
+      "phase": "X",
+      "wave": 4,
+      "owner": "I",
+      "files": [
+        "I0",
+        "I1",
+        "I2"
+      ],
+      "needs": [
+        "02d",
+        "03a",
+        "03b",
+        "03c",
+        "03d",
+        "03e",
+        "03f"
+      ],
+      "contracts": [
+        "C01",
+        "C02",
+        "C03",
+        "C04",
+        "C05",
+        "C06",
+        "C07",
+        "C08",
+        "C09",
+        "C10",
+        "C11",
+        "C12"
+      ],
+      "tests": [
+        "V01",
+        "V02",
+        "V03",
+        "V06",
+        "V07",
+        "V11"
+      ],
+      "days": [
+        0.5,
+        0.5
+      ],
+      "title": "接口冻结与第一批集成",
+      "steps": [
+        "收齐各组最小用例和类型差异，确定目录、版本、签名、错误码及原字段兼容范围",
+        "用真实上游和下游各接一条调用，编译必要共享导出并登记 11 路径及候选分支"
+      ],
+      "accept": "发布 C01～C12 冻结版本、场景分配与有限切换决定。任一未决接口只冻结直接依赖它的任务",
+      "rollback": "保留前一可编译切点，冲突退给唯一写入人，不能替换他人的修改。",
+      "status": "planned",
+      "next": [
+        "04a",
+        "05a",
+        "05c",
+        "06a",
+        "06b",
+        "08a"
+      ],
+      "mode": "联调"
+    },
+    {
+      "id": "04a",
+      "phase": "04",
+      "wave": 5,
+      "owner": "D",
+      "files": [
+        "D0",
+        "D1"
+      ],
+      "needs": [
+        "X1"
+      ],
+      "contracts": [
+        "C03",
+        "C11"
+      ],
+      "tests": [
+        "V02",
+        "V05",
+        "V12"
+      ],
+      "days": [
+        2,
+        3
+      ],
+      "title": "收敛 Run 头、详情与残余状态",
+      "steps": [
+        "引入查询摘要与按需详情，核对旧完整对象、goal 引用和新元数据的无损转换",
+        "将持续增长的去重事实与活跃状态分开，复用已有事实身份。优先移除冗余读与可证实的无效重写",
+        "对同一长 Run 逐次采样更新字节、内容池新增字节、内存与写入行数"
+      ],
+      "accept": "相同状态推进只改实际变化，1000 次调用保持精确去重，恢复无全量事件重放。若需格式变更只对新根验证",
+      "rollback": "只读旧格式保持不动，先退读端再退新根写端。",
+      "status": "planned",
+      "next": [
+        "04b",
+        "04c"
+      ],
+      "mode": "实现与定向验证"
+    },
+    {
+      "id": "05a",
+      "phase": "05",
+      "wave": 5,
+      "owner": "F",
+      "files": [
+        "F0",
+        "F2"
+      ],
+      "needs": [
+        "X1"
+      ],
+      "contracts": [
+        "C05",
+        "C06",
+        "C07",
+        "C11"
+      ],
+      "tests": [
+        "V06",
+        "V07",
+        "V08"
+      ],
+      "days": [
+        1,
+        1.5
+      ],
+      "title": "提供框架中立调度和发送接缝",
+      "steps": [
+        "复用时区解析并提供有类型的单次、间隔和下一次时间合同",
+        "引入可选按行定义更新与同事务扩展点，保留旧 Store 适配。补足主动发送的可确认结果，沿用已有枚举",
+        "独立消费者覆盖 SQLite 开关与默认配置，更新示例和 ADR"
+      ],
+      "accept": "无 Echo 表名、工作区策略和界面依赖，单项更新不必反序列化所有定义。框架版本满足消费前置",
+      "rollback": "保留上游兼容接口。下游未切换时不删除旧函数。",
+      "status": "planned",
+      "next": [
+        "05b",
+        "08c"
+      ],
+      "mode": "实现与定向验证"
+    },
+    {
+      "id": "05c",
+      "phase": "05",
+      "wave": 5,
+      "owner": "M",
+      "files": [
+        "M0",
+        "M1"
+      ],
+      "needs": [
+        "X1"
+      ],
+      "contracts": [
+        "C06",
+        "C07"
+      ],
+      "tests": [
+        "V07",
+        "V08",
+        "V09"
+      ],
+      "days": [
+        1,
+        1.5
+      ],
+      "title": "统一渠道目标和投递回执",
+      "steps": [
+        "用互斥类型表示目标和账号代次，给现存微信序列化建立金样",
+        "将原五渠道转换到已存在的通用结果，冻结目标并分离配置检查、账户验证、原始发送与事后观察"
+      ],
+      "accept": "旧消息 ID、账号代次与群类型不变，网络前未发、平台明确拒绝、接受和未知有独立证据。与 05a 通过既有类型或假适配对接",
+      "rollback": "保留兼容解码，旧记录找不到原 owner 时禁止发出。",
+      "status": "planned",
+      "next": [
+        "05b",
+        "06c",
+        "05e"
+      ],
+      "mode": "实现与定向验证"
+    },
+    {
+      "id": "06a",
+      "phase": "06",
+      "wave": 5,
+      "owner": "R",
+      "files": [
+        "R0"
+      ],
+      "needs": [
+        "X1"
+      ],
+      "contracts": [
+        "C01",
+        "C02",
+        "C12"
+      ],
+      "tests": [
+        "V03",
+        "V04"
+      ],
+      "days": [
+        1,
+        1.5
+      ],
+      "title": "统一真实工具目录装配",
+      "steps": [
+        "列出全局启动、工作区独立 primary、池化继承、插件刷新、子角色路径",
+        "抽取可重复装配函数，按真实目录身份只安装一次；给 I 提供注册参数及调用点",
+        "在最终模型请求测预算，按需延迟暴露，保持 tool_search 可发现性"
+      ],
+      "accept": "六个定时工具在允许的主角色真实可用，禁用和子角色上界有效。实际完整装配满足 16000 B 与 4000 估算 token",
+      "rollback": "退回原目录装配，缺失能力明确报错，不从全局借用目录。",
+      "status": "planned",
+      "next": [
+        "04c"
+      ],
+      "mode": "实现与定向验证"
+    },
+    {
+      "id": "06b",
+      "phase": "06",
+      "wave": 5,
+      "owner": "I",
+      "files": [
+        "I1",
+        "I0"
+      ],
+      "needs": [
+        "X1"
+      ],
+      "contracts": [
+        "C01",
+        "C02",
+        "C12"
+      ],
+      "tests": [
+        "V03",
+        "V10"
+      ],
+      "days": [
+        1,
+        1.5
+      ],
+      "title": "拆出应用装配及作用域访问",
+      "steps": [
+        "按启动顺序提取工作区访问、全局连接与服务持有，保留作用域租约",
+        "定义共享文件补丁顺序，保留原弱引用发布、回滚及停机行为，阶段内用旧实现接线"
+      ],
+      "accept": "原工作区与全局数据库不串，旧 AppState 调用者可继续通过门面运行，骨架独立可编译",
+      "rollback": "恢复原装配顺序，按单个服务退出新适配。",
+      "status": "planned",
+      "next": [
+        "06c",
+        "07a",
+        "06d"
+      ],
+      "mode": "实现与定向验证"
+    },
+    {
+      "id": "08a",
+      "phase": "08",
+      "wave": 5,
+      "owner": "E",
+      "files": [
+        "E0"
+      ],
+      "needs": [
+        "X1"
+      ],
+      "contracts": [
+        "C01",
+        "C09"
+      ],
+      "tests": [
+        "V11"
+      ],
+      "days": [
+        1,
+        1.5
+      ],
+      "title": "拆分审核和技能生命周期",
+      "steps": [
+        "把后台回顾、规则晋升、技能激活与提示词投影按所有者分开，沿用框架审计与 SkillMutationAuthority",
+        "提取幂等重试、部分文件冲突和旧操作恢复的测试"
+      ],
+      "accept": "审批、规则文件、记忆值和界面刷新分别可观察，原文件被手改时不覆盖",
+      "rollback": "回退各调用点，保持待处理操作和既有审核权限。",
+      "status": "planned",
+      "next": [
+        "08b"
+      ],
+      "mode": "实现与定向验证"
+    },
+    {
+      "id": "04b",
+      "phase": "04",
+      "wave": 6,
+      "owner": "D",
+      "files": [
+        "D0",
+        "D1"
+      ],
+      "needs": [
+        "04a"
+      ],
+      "contracts": [
+        "C04",
+        "C11"
+      ],
+      "tests": [
+        "V05",
+        "V10",
+        "V14"
+      ],
+      "days": [
+        1,
+        2
+      ],
+      "title": "落实 Agent 会话与调用身份",
+      "steps": [
+        "按 02a 的结论选择兼容查询或新根候选约束。保持跨父 Run 的稳定会话原 owner",
+        "验证同 ID 冲突、同子会话继续、并发占用、结果晚到和父删除后的恢复，保留命令及原结果出处"
+      ],
+      "accept": "同一次 execution 不能有两个 owner，结果唯一，原始输入、代次和终态无损。验证实际 SQL 与服务双层检查",
+      "rollback": "未通过时保留原记录合同，拒绝第二套生产写入。",
+      "status": "planned",
+      "next": [
+        "04d",
+        "05e"
+      ],
+      "mode": "实现与定向验证"
+    },
+    {
+      "id": "04c",
+      "phase": "04",
+      "wave": 6,
+      "owner": "R",
+      "files": [
+        "R0",
+        "R1"
+      ],
+      "needs": [
+        "04a",
+        "06a"
+      ],
+      "contracts": [
+        "C02",
+        "C04",
+        "C12"
+      ],
+      "tests": [
+        "V03",
+        "V04",
+        "V10"
+      ],
+      "days": [
+        1,
+        1.5
+      ],
+      "title": "对接实际调用与资源结算",
+      "steps": [
+        "以冻结的调用合同注入原执行路径，绑定 session、execution、TaskMode 和授权，取消及 EOF 独立",
+        "在同步、后台、子会话继续和跨工作区并发中核对真实调用结果与许可"
+      ],
+      "accept": "同一 execution 落库一次，未知效果保留，等待者退出不使实际执行提前释放。与 04b 并行使用约定样例，04d 才签联调",
+      "rollback": "退回原调用适配，保留监督和真实结果。",
+      "status": "planned",
+      "next": [
+        "04d",
+        "07a"
+      ],
+      "mode": "实现与定向验证"
+    },
+    {
+      "id": "05b",
+      "phase": "05",
+      "wave": 6,
+      "owner": "S",
+      "files": [
+        "S0"
+      ],
+      "needs": [
+        "05a",
+        "05c"
+      ],
+      "contracts": [
+        "C05",
+        "C06",
+        "C07"
+      ],
+      "tests": [
+        "V06",
+        "V07",
+        "V09"
+      ],
+      "days": [
+        1.5,
+        2.5
+      ],
+      "title": "统一任务管理和通知绑定",
+      "steps": [
+        "将工具改成输入转换和 HITL，管理规则进入 ScheduleService，批量取绑定摘要",
+        "用 05a 的已有事务提交定义、接收人版本和启停判定，触发携带原版本，接入删除及退休",
+        "补客户端取消与提交结果不明的精确查询，禁止无依据重建"
+      ],
+      "accept": "两种时区写法与间隔结果一致，改绑、清除、同名、重复动作、插件监控和错过触发规则通过；保留原执行器唯一性",
+      "rollback": "回到相容读端，复合编辑继续受 03d 限制。",
+      "status": "planned",
+      "next": [
+        "05d",
+        "05e"
+      ],
+      "mode": "实现与定向验证"
+    },
+    {
+      "id": "06c",
+      "phase": "06",
+      "wave": 6,
+      "owner": "M",
+      "files": [
+        "M0",
+        "M1"
+      ],
+      "needs": [
+        "05c",
+        "06b"
+      ],
+      "contracts": [
+        "C01",
+        "C07",
+        "C08",
+        "C12"
+      ],
+      "tests": [
+        "V08",
+        "V09",
+        "V10"
+      ],
+      "days": [
+        1,
+        1.5
+      ],
+      "title": "拆分渠道运行时",
+      "steps": [
+        "先分离测试与命令解析，再提取入站、会话协调、输入泵和恢复",
+        "保留已有 management、outbound、input_pump 模块与原状态，统一转交注入的接纳上下文"
+      ],
+      "accept": "同一输入只领取一次；重连、发送、取消和退役顺序符合原约束，旧 handler 无法操作新实例",
+      "rollback": "每次提取仅一类职责，退回转发入口，不新建第二条消息循环。",
+      "status": "planned",
+      "next": [
+        "06d"
+      ],
+      "mode": "实现与定向验证"
+    },
+    {
+      "id": "08b",
+      "phase": "08",
+      "wave": 6,
+      "owner": "E",
+      "files": [
+        "E0",
+        "E1"
+      ],
+      "needs": [
+        "08a",
+        "02c"
+      ],
+      "contracts": [
+        "C09",
+        "C10"
+      ],
+      "tests": [
+        "V11",
+        "V12",
+        "V13"
+      ],
+      "days": [
+        1,
+        1.5
+      ],
+      "title": "登记内容根与嵌套引用",
+      "steps": [
+        "按 codec 组织消息、模型窗口、工具、记忆和运行数据枚举器，交给 F 签名对应的 visitor",
+        "输出可达、候选、保留、未知及原因。比较两次独立扫描"
+      ],
+      "accept": "共享块计一次，旧版和未知 codec 安全保留，FK 未覆盖的正文仍可读。生产只读",
+      "rollback": "任一解析失败则本次无删除资格，只报告失败。",
+      "status": "planned",
+      "next": [
+        "07d",
+        "08d"
+      ],
+      "mode": "实现与定向验证"
+    },
+    {
+      "id": "08c",
+      "phase": "08",
+      "wave": 6,
+      "owner": "F",
+      "files": [
+        "F1"
+      ],
+      "needs": [
+        "05a",
+        "02c"
+      ],
+      "contracts": [
+        "C10",
+        "C11"
+      ],
+      "tests": [
+        "V02",
+        "V12",
+        "V13"
+      ],
+      "days": [
+        1,
+        1.5
+      ],
+      "title": "内容池只读盘点与隔离回收试验",
+      "steps": [
+        "框架暴露受作用域限制的只读访问，校验哈希、长度、内容窗口和外键",
+        "合成副本中验证分批清理与重开，对照全量扫描与逐项删除成本。无生产自动删除入口"
+      ],
+      "accept": "保持原池去重与碰撞拒绝。读者、未知引用、待投递和不确定内容阻断清理",
+      "rollback": "销毁本批可丢弃副本或保留为失败样本，原库始终只读。",
+      "status": "planned",
+      "next": [
+        "08d"
+      ],
+      "mode": "实现与定向验证"
+    },
+    {
+      "id": "04d",
+      "phase": "04",
+      "wave": 7,
+      "owner": "Q",
+      "files": [
+        "Q0",
+        "Q1"
+      ],
+      "needs": [
+        "04b",
+        "04c"
+      ],
+      "contracts": [
+        "C03",
+        "C04",
+        "C12"
+      ],
+      "tests": [
+        "V03",
+        "V04",
+        "V05",
+        "V10"
+      ],
+      "days": [
+        1,
+        1.5
+      ],
+      "title": "验证调用链重启和交错",
+      "steps": [
+        "固定 04b 与 04c 的联合输入，注入提交前后错误、取消、迟到输出、子会话重入",
+        "对比主库当前状态、原工具结果、事件与重开读取。若无隔离快照，等待同依赖写入停止"
+      ],
+      "accept": "覆盖储存和执行两端，失败可定位到原操作。真实调用不会因恢复被重新启动",
+      "rollback": "记录失败，撤回该批候选启用，修复交回 D 或 R。",
+      "status": "planned",
+      "next": [
+        "07b",
+        "07c",
+        "08d"
+      ],
+      "mode": "实现与定向验证"
+    },
+    {
+      "id": "05d",
+      "phase": "05",
+      "wave": 7,
+      "owner": "U",
+      "files": [
+        "U0",
+        "U1"
+      ],
+      "needs": [
+        "05b"
+      ],
+      "contracts": [
+        "C05",
+        "C06",
+        "C07"
+      ],
+      "tests": [
+        "V06",
+        "V07",
+        "V09"
+      ],
+      "days": [
+        0.75,
+        1.25
+      ],
+      "title": "Tauri 和 React 只消费统一结果",
+      "steps": [
+        "命令改用应用服务。保持旧 IPC 路由兼容并增加精确版本，减少列表逐任务回查",
+        "编辑保留类型与时区，待绑定、过期、计划未启用、发送未知在 GUI 分开显示，历史按原版本关联"
+      ],
+      "accept": "GUI 与 Agent 同一输入得到等价结果。无 JS 舍入，不串接历史目标，不展示不可管理的插件操作",
+      "rollback": "先保留安全旧读取；旧写端缺版本时刷新，不发起无条件覆盖。",
+      "status": "planned",
+      "next": [
+        "07d",
+        "06d"
+      ],
+      "mode": "实现与定向验证"
+    },
+    {
+      "id": "05e",
+      "phase": "05",
+      "wave": 7,
+      "owner": "D",
+      "files": [
+        "D0",
+        "D1"
+      ],
+      "needs": [
+        "04b",
+        "05b",
+        "05c"
+      ],
+      "contracts": [
+        "C03",
+        "C06",
+        "C07",
+        "C11"
+      ],
+      "tests": [
+        "V07",
+        "V08",
+        "V14"
+      ],
+      "days": [
+        0.75,
+        1.25
+      ],
+      "title": "闭合终态到通知接纳的崩溃窗口",
+      "steps": [
+        "在工作区 Run 结算短事务中记录明确属于本次的新通知义务，复用 DeliveryStore 接纳身份",
+        "注入失败落盘后、投递建行前中断，证明仅补登记原义务，审查旧失败不会被补发"
+      ],
+      "accept": "完成、失败、取消、未知、历史无义务五类重开符合矩阵。不得再运行模型或用当前联系人兜底",
+      "rollback": "保留待处理记录和旧解码器，停用新增接纳，历史未知依旧禁止重发。",
+      "status": "planned",
+      "next": [
+        "07b",
+        "08d",
+        "06d"
+      ],
+      "mode": "实现与定向验证"
+    },
+    {
+      "id": "07a",
+      "phase": "07",
+      "wave": 7,
+      "owner": "R",
+      "files": [
+        "R1"
+      ],
+      "needs": [
+        "04c",
+        "06b"
+      ],
+      "contracts": [
+        "C01",
+        "C04",
+        "C08",
+        "C12"
+      ],
+      "tests": [
+        "V03",
+        "V10",
+        "V12"
+      ],
+      "days": [
+        1.5,
+        2
+      ],
+      "title": "统一对话执行和 Turn 结算",
+      "steps": [
+        "把输入准备、模式核验、窗口与资源获取从 ChatDriver 分离",
+        "普通、后台、Cron 执行使用 AgentTurnDriver 与原 turn_lifecycle，统一异常和取消映射",
+        "验证暂停、追加输入、工具尾包和物理 EOF"
+      ],
+      "accept": "保存真实结果和调用身份。队列接受不代表已处理，父 Turn 完成不覆盖子调用未知结果",
+      "rollback": "每种入口独立回退，保留旧结算调用直至切换完成。",
+      "status": "planned",
+      "next": [
+        "07b",
+        "07c",
+        "07d",
+        "06d"
+      ],
+      "mode": "实现与定向验证"
+    },
+    {
+      "id": "07b",
+      "phase": "07",
+      "wave": 8,
+      "owner": "D",
+      "files": [
+        "D2"
+      ],
+      "needs": [
+        "05e",
+        "04d",
+        "07a"
+      ],
+      "contracts": [
+        "C01",
+        "C03",
+        "C08",
+        "C10"
+      ],
+      "tests": [
+        "V05",
+        "V10",
+        "V12",
+        "V14"
+      ],
+      "days": [
+        1,
+        1.5
+      ],
+      "title": "拆开写入、展示、回放和保留",
+      "steps": [
+        "划分 transcript、checkpoint、chat_change 和 chat_control 的事实边界，分离维护与范围查询",
+        "核对事务内消息加窗口、发布确认、Fork/Side 转交与删除冲突，保持冻结位置和代次"
+      ],
+      "accept": "切片等价，不出现重复正文，取消与未确认内容不会显示成功。损坏时拒绝错误恢复",
+      "rollback": "保持原权威表和读取路径，对比失败时仅撤出新投影。",
+      "status": "planned",
+      "next": [
+        "06d"
+      ],
+      "mode": "实现与定向验证"
+    },
+    {
+      "id": "07c",
+      "phase": "07",
+      "wave": 8,
+      "owner": "R",
+      "files": [
+        "R0",
+        "R1"
+      ],
+      "needs": [
+        "07a",
+        "04d"
+      ],
+      "contracts": [
+        "C03",
+        "C08",
+        "C12"
+      ],
+      "tests": [
+        "V04",
+        "V10",
+        "V12"
+      ],
+      "days": [
+        0.75,
+        1.25
+      ],
+      "title": "区分工具明细与诊断摘要",
+      "steps": [
+        "在真实工具尝试路径保存唯一执行 ID、参数及结果，详情分块续读",
+        "列表只取所需摘要，确认观察事件、Trace、CommandCell 不拥有完成权"
+      ],
+      "accept": "大输出 UTF-8 和二进制跨块一致，失败退出与未知均可回查，关闭 UI 不影响实际结果",
+      "rollback": "保留原明细读取，禁止摘要代替输出原件。",
+      "status": "planned",
+      "next": [
+        "06d"
+      ],
+      "mode": "实现与定向验证"
+    },
+    {
+      "id": "07d",
+      "phase": "07",
+      "wave": 8,
+      "owner": "U",
+      "files": [
+        "U0",
+        "U2"
+      ],
+      "needs": [
+        "05d",
+        "07a",
+        "08b"
+      ],
+      "contracts": [
+        "C01",
+        "C08",
+        "C09",
+        "C10"
+      ],
+      "tests": [
+        "V09",
+        "V11",
+        "V12"
+      ],
+      "days": [
+        0.75,
+        1.25
+      ],
+      "title": "界面按原作用域读写",
+      "steps": [
+        "为采纳、激活、规则操作传原作用域、候选版次与摘要",
+        "拆分确认状态与刷新，保留原始错误和冲突提示；检查旧类型和模式编辑回归"
+      ],
+      "accept": "旧页面 A 的晚到请求不能改写页面 B，长历史分页不跳行，失败重试不制造重复变更",
+      "rollback": "回退展示层，继续对不完整旧写入拒绝并刷新。",
+      "status": "planned",
+      "next": [
+        "06d"
+      ],
+      "mode": "实现与定向验证"
+    },
+    {
+      "id": "08d",
+      "phase": "08",
+      "wave": 8,
+      "owner": "I",
+      "files": [
+        "I2"
+      ],
+      "needs": [
+        "08b",
+        "08c",
+        "05e",
+        "04d"
+      ],
+      "contracts": [
+        "C01",
+        "C06",
+        "C10",
+        "C11"
+      ],
+      "tests": [
+        "V02",
+        "V07",
+        "V12",
+        "V14"
+      ],
+      "days": [
+        1,
+        1.5
+      ],
+      "title": "拼接新根备份与独立恢复",
+      "steps": [
+        "核对应用格式和清单版本、数据库身份、托管附件、记忆文件、作用域依赖",
+        "源路径不可用时独立恢复到新目录，再备份再恢复。损坏与缺失依赖分别测试"
+      ],
+      "accept": "坏包拒绝，恢复时不触发模型、工具、通知和历史补偿，凭据不随任务迁移",
+      "rollback": "恢复目标不覆盖已有路径，保全旧包与原程序。",
+      "status": "planned",
+      "next": [
+        "06d"
+      ],
+      "mode": "实现与定向验证"
+    },
+    {
+      "id": "06d",
+      "phase": "06",
+      "wave": 9,
+      "owner": "I",
+      "files": [
+        "I0",
+        "I1",
+        "I2"
+      ],
+      "needs": [
+        "06b",
+        "06c",
+        "07a",
+        "07b",
+        "07c",
+        "07d",
+        "08d",
+        "05d",
+        "05e"
+      ],
+      "contracts": [
+        "C01",
+        "C02",
+        "C06",
+        "C07",
+        "C10",
+        "C11",
+        "C12"
+      ],
+      "tests": [
+        "V01",
+        "V03",
+        "V07",
+        "V08",
+        "V10",
+        "V14"
+      ],
+      "days": [
+        1,
+        1.5
+      ],
+      "title": "切换真实组合根与退出顺序",
+      "steps": [
+        "统一写入共享文件，先安装启动资源和能力，再开放新调用，接入原启动恢复",
+        "按已接纳的原实例排空、超时和失败回滚路径核对；移除已替代的重复注册和过期路由"
+      ],
+      "accept": "真实工作区、GUI、IM、定时、后台同源装配均通过。不得要求 UI 投影完成才结算",
+      "rollback": "仅在旧程序可读取原数据时退回旧组合；新根继续隔离，绝不错误开库。",
+      "status": "planned",
+      "next": [
+        "X2"
+      ],
+      "mode": "实现与定向验证"
+    },
+    {
+      "id": "X2",
+      "phase": "X",
+      "wave": 10,
+      "owner": "I",
+      "files": [
+        "I0",
+        "I1",
+        "I2"
+      ],
+      "needs": [
+        "06d"
+      ],
+      "contracts": [
+        "C01",
+        "C02",
+        "C03",
+        "C04",
+        "C05",
+        "C06",
+        "C07",
+        "C08",
+        "C09",
+        "C10",
+        "C11",
+        "C12"
+      ],
+      "tests": [
+        "V01",
+        "V02",
+        "V03",
+        "V07",
+        "V08",
+        "V09",
+        "V10",
+        "V11",
+        "V12",
+        "V13",
+        "V14"
+      ],
+      "days": [
+        0.5,
+        0.5
+      ],
+      "title": "合并前接口联调和移交",
+      "steps": [
+        "收齐各组消费者证据、源摘要及删除清单；检查公开重导出、版本、旧序列化和生成文件",
+        "以真实组合根替换测试替身，阻断二次注册、双写和混用版本"
+      ],
+      "accept": "发布可用于 09a 的不可变输入清单与未验证事项。接口未达成退回相关任务",
+      "rollback": "保持最近可验证切点，不把局部通过扩为整体验收。",
+      "status": "planned",
+      "next": [
+        "09a"
+      ],
+      "mode": "联调"
+    },
+    {
+      "id": "09a",
+      "phase": "09",
+      "wave": 11,
+      "owner": "Q",
+      "files": [
+        "Q0",
+        "Q1"
+      ],
+      "needs": [
+        "X2"
+      ],
+      "contracts": [
+        "C01",
+        "C02",
+        "C03",
+        "C04",
+        "C05",
+        "C06",
+        "C07",
+        "C08",
+        "C09",
+        "C10",
+        "C11",
+        "C12"
+      ],
+      "tests": [
+        "V01",
+        "V02",
+        "V03",
+        "V04",
+        "V05",
+        "V06",
+        "V07",
+        "V08",
+        "V09",
+        "V10",
+        "V11",
+        "V12",
+        "V13",
+        "V14",
+        "V16"
+      ],
+      "days": [
+        1,
+        1.5
+      ],
+      "title": "固定版本统一功能验收",
+      "steps": [
+        "串行运行配置矩阵、框架消费者、受控应用与 wire 数据重放、备份恢复和坏包拒绝",
+        "保留每个命令原出口。核实 feature、锁、程序和输入后发布同源可复用证据"
+      ],
+      "accept": "场景映射完整。未跑的真实模型、原生 GUI、手机和远端 CI 分项记录",
+      "rollback": "失败保留并修复，重跑受影响功能后再测性能。",
+      "status": "planned",
+      "next": [
+        "09b"
+      ],
+      "mode": "串行验收"
+    },
+    {
+      "id": "09b",
+      "phase": "09",
+      "wave": 12,
+      "owner": "Q",
+      "files": [
+        "Q0",
+        "Q1"
+      ],
+      "needs": [
+        "09a"
+      ],
+      "contracts": [
+        "C03",
+        "C08",
+        "C10",
+        "C12"
+      ],
+      "tests": [
+        "V12",
+        "V13",
+        "V15"
+      ],
+      "days": [
+        1,
+        2
+      ],
+      "title": "安静执行原规模性能",
+      "steps": [
+        "同源程序验证切片、历史、窗口重建、5000 次本地 HTTP 输入与混压。对照查询次数、体积、WAL 和并发",
+        "复核预先约定的绝对预算与基线差异。异常另立样本并查因"
+      ],
+      "accept": "保留 1k/10k/100k、5292436 字节、15/10/20 秒和所有内容校验。无功能先行失败、无竞跑",
+      "rollback": "不能用小样本替代。任何修正后回到受影响的 09a 步骤。",
+      "status": "planned",
+      "next": [
+        "09c"
+      ],
+      "mode": "串行验收"
+    },
+    {
+      "id": "09c",
+      "phase": "09",
+      "wave": 13,
+      "owner": "I",
+      "files": [
+        "I0",
+        "I3"
+      ],
+      "needs": [
+        "09b"
+      ],
+      "contracts": [
+        "C01",
+        "C11"
+      ],
+      "tests": [
+        "V01",
+        "V16"
+      ],
+      "days": [
+        1,
+        1.5
+      ],
+      "title": "整理交付和后续事项",
+      "steps": [
+        "核对文档、ADR、示例及官网来源，确认数据库版本和兼容声明",
+        "发布实际结果、剩余边界、各仓状态、接口变更记录及回退说明。按已有授权决定 Git 操作"
+      ],
+      "accept": "文档可追溯至对应源码与验收，所有未验项独立呈现，清理仅限自己的构建目录",
+      "rollback": "发现源码漂移即撤回受影响结论；文档修正单独检查。",
+      "status": "planned",
+      "next": [],
+      "mode": "串行验收"
+    }
+  ]
+}

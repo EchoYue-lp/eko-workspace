@@ -1,0 +1,1203 @@
+{
+  "frozen": {
+    "path": ".echo-semantic/local/architecture-work/09a/view-05/inputs-final.json",
+    "bytes": 852672,
+    "sha256": "6ac2ba5bf2a4bb73b862431f5cb1b60f7cf08b64ffb62f6aab351f3639714b34"
+  },
+  "producer_snapshot": {
+    "path": ".echo-semantic/local/architecture-work/09a/resume-05/inputs-final.json",
+    "bytes": 852672,
+    "sha256": "8cef27fad183b1955d296db2459eb7838085dab73bae8646f4336ca9946b765c"
+  },
+  "heads": {
+    ".": "47ecbb11057ad727825f42bb6272f4a4727b1bbf",
+    "echo-agent": "dade7edf4ba48345cafc12f748a4f08b3769011e",
+    "echo-agent-cli": "0315259df643b3f0942c1c7a39d330c88796f196",
+    "echo-website": "04a63b63c220fa818483296eee0f3507f505d8e6",
+    "echo-agent-sdk": "aa968a163868ae3c4fc9ea361f7c78d8953b1630"
+  },
+  "fingerprint": "962e71ac0ccdf201b79824d5ef5d8ba42dba926cb523a961b8368c8f87706965",
+  "inputs": 4243,
+  "wire": {
+    "path": ".echo-semantic/local/frontend-wire-rzlfh9uk/binding.json",
+    "bytes": 1054,
+    "sha256": "4e4f885503762841167531eaeefe1ec7884cf66bda3315873ec5d1a1604d8537"
+  },
+  "rust_source_files": 1477,
+  "programs": {
+    "path": ".echo-semantic/local/architecture-work/09a/resume-05/programs.sha256",
+    "bytes": 1339,
+    "sha256": "9c430ecdcf35905605af715af1ef618fdc68276aafb576687fdd8aba28e9cbb4"
+  },
+  "source_drift": [],
+  "tool_stats": [
+    "06a primary request schema scope=global profile=chat tools=20 schema_bytes=10185 estimated_tokens=2546",
+    "06a primary request schema scope=global profile=task-run tools=20 schema_bytes=10877 estimated_tokens=2719",
+    "06a primary request schema scope=06a-budget-a profile=chat tools=20 schema_bytes=10185 estimated_tokens=2546",
+    "06a primary request schema scope=06a-budget-a profile=task-run tools=20 schema_bytes=10877 estimated_tokens=2719",
+    "06a primary request schema scope=06a-budget-b profile=chat tools=20 schema_bytes=10185 estimated_tokens=2546",
+    "06a primary request schema scope=06a-budget-b profile=task-run tools=20 schema_bytes=10877 estimated_tokens=2719"
+  ],
+  "checks": {
+    "ts-format": {
+      "log": {
+        "path": ".echo-semantic/local/architecture-work/09a/view-05/ts-format.log",
+        "bytes": 66,
+        "sha256": "17aa973d3f004560237d9a95171210b0671deff23d61628eecf7322ff5938f20"
+      },
+      "exit": 0,
+      "exit_file": {
+        "path": ".echo-semantic/local/architecture-work/09a/view-05/ts-format.exit",
+        "bytes": 2,
+        "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa"
+      }
+    },
+    "frontend-all": {
+      "log": {
+        "path": ".echo-semantic/local/architecture-work/09a/view-05/frontend-all.log",
+        "bytes": 679,
+        "sha256": "6755f8eb6c1e40483036296025da38ed50436fca9179e16c6e8c2ef1de45bf94"
+      },
+      "exit": 0,
+      "exit_file": {
+        "path": ".echo-semantic/local/architecture-work/09a/view-05/frontend-all.exit",
+        "bytes": 2,
+        "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa"
+      },
+      "passed": 1710,
+      "skipped": 4
+    },
+    "frontend-build": {
+      "log": {
+        "path": ".echo-semantic/local/architecture-work/09a/view-05/frontend-build.log",
+        "bytes": 13405,
+        "sha256": "a963379b01d5199e5f84fa5ed20c13586d80abf847ebbcb6c77f3e565c9c624c"
+      },
+      "exit": 0,
+      "exit_file": {
+        "path": ".echo-semantic/local/architecture-work/09a/view-05/frontend-build.exit",
+        "bytes": 2,
+        "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa"
+      }
+    },
+    "app-fmt": {
+      "log": {
+        "path": ".echo-semantic/local/architecture-work/09a/resume-05/app-fmt.log",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "exit": 0,
+      "exit_file": {
+        "path": ".echo-semantic/local/architecture-work/09a/resume-05/app-fmt.exit",
+        "bytes": 2,
+        "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa"
+      }
+    },
+    "app-min": {
+      "log": {
+        "path": ".echo-semantic/local/architecture-work/09a/resume-05/app-min.log",
+        "bytes": 3963,
+        "sha256": "cc8e8276bb2860fff74f6e82e1de7f11922b8bd6df78f6d8989cf1c4be869307"
+      },
+      "exit": 0,
+      "exit_file": {
+        "path": ".echo-semantic/local/architecture-work/09a/resume-05/app-min.exit",
+        "bytes": 2,
+        "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa"
+      }
+    },
+    "gui": {
+      "log": {
+        "path": ".echo-semantic/local/architecture-work/09a/resume-05/gui.log",
+        "bytes": 2234,
+        "sha256": "f655f661656c6db155b0d2f6d7ea63e341c50899eb23c2d5c0b83513f5691af2"
+      },
+      "exit": 0,
+      "exit_file": {
+        "path": ".echo-semantic/local/architecture-work/09a/resume-05/gui.exit",
+        "bytes": 2,
+        "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa"
+      }
+    },
+    "app-clippy": {
+      "log": {
+        "path": ".echo-semantic/local/architecture-work/09a/resume-05/app-clippy.log",
+        "bytes": 1364,
+        "sha256": "f5b2cc8f776e804c3673b412bf28b09e2266b0aad7156b270873a7ac6baa38ee"
+      },
+      "exit": 0,
+      "exit_file": {
+        "path": ".echo-semantic/local/architecture-work/09a/resume-05/app-clippy.exit",
+        "bytes": 2,
+        "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa"
+      }
+    },
+    "app-strict": {
+      "log": {
+        "path": ".echo-semantic/local/architecture-work/09a/resume-05/app-strict.log",
+        "bytes": 1239,
+        "sha256": "466be2d9be7ec7b7c8636edef0a0d8a6da1e1ef9c68170d9f94ddea0e368263d"
+      },
+      "exit": 0,
+      "exit_file": {
+        "path": ".echo-semantic/local/architecture-work/09a/resume-05/app-strict.exit",
+        "bytes": 2,
+        "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa"
+      }
+    },
+    "capture": {
+      "log": {
+        "path": ".echo-semantic/local/architecture-work/09a/resume-05/capture.log",
+        "bytes": 104,
+        "sha256": "12492728be945148dbb66e12b6f106d1e663b5fa17252ad0a4cad3b2959c4e16"
+      },
+      "exit": 0,
+      "exit_file": {
+        "path": ".echo-semantic/local/architecture-work/09a/resume-05/capture.exit",
+        "bytes": 2,
+        "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa"
+      }
+    },
+    "focused": {
+      "log": {
+        "path": ".echo-semantic/local/architecture-work/09a/resume-05/focused.log",
+        "bytes": 1619,
+        "sha256": "aa9fbcd6cd1387f77d3cc2bfca183fbcefaefcf07cc235516a900fded0293051"
+      },
+      "exit": 0,
+      "exit_file": {
+        "path": ".echo-semantic/local/architecture-work/09a/resume-05/focused.exit",
+        "bytes": 2,
+        "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa"
+      },
+      "passed": 12,
+      "ignored": 0
+    },
+    "appcore-all": {
+      "log": {
+        "path": ".echo-semantic/local/architecture-work/09a/resume-05/appcore-all.log",
+        "bytes": 268417,
+        "sha256": "45b7f05246ad2052971c5a796f45c7c54412454b811bbaa8bfc95102ae0828ee"
+      },
+      "exit": 0,
+      "exit_file": {
+        "path": ".echo-semantic/local/architecture-work/09a/resume-05/appcore-all.exit",
+        "bytes": 2,
+        "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa"
+      },
+      "passed": 2648,
+      "ignored": 10
+    },
+    "tauri-all": {
+      "log": {
+        "path": ".echo-semantic/local/architecture-work/09a/resume-05/tauri-all.log",
+        "bytes": 29979,
+        "sha256": "b3e7120ccd5356cc5bdc04e30cc619146293c6858ec157aa6e637e47edf014f1"
+      },
+      "exit": 0,
+      "exit_file": {
+        "path": ".echo-semantic/local/architecture-work/09a/resume-05/tauri-all.exit",
+        "bytes": 2,
+        "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa"
+      },
+      "passed": 224,
+      "ignored": 5
+    },
+    "integration": {
+      "log": {
+        "path": ".echo-semantic/local/architecture-work/09a/resume-05/integration.log",
+        "bytes": 8165,
+        "sha256": "bf8ce478c8908acdb281ab58b6cd3f107b1224a00538ab934a36586bbe3b8467"
+      },
+      "exit": 0,
+      "exit_file": {
+        "path": ".echo-semantic/local/architecture-work/09a/resume-05/integration.exit",
+        "bytes": 2,
+        "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa"
+      }
+    },
+    "architecture_contracts": {
+      "log": {
+        "path": ".echo-semantic/local/architecture-work/09a/resume-05/architecture_contracts.log",
+        "bytes": 639,
+        "sha256": "abd6976c850efcad3de76afcbcd3320520c4cee75aad57cd04d63653585db167"
+      },
+      "exit": 0,
+      "exit_file": {
+        "path": ".echo-semantic/local/architecture-work/09a/resume-05/architecture_contracts.exit",
+        "bytes": 2,
+        "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa"
+      },
+      "passed": 6,
+      "ignored": 0
+    },
+    "architecture_queries": {
+      "log": {
+        "path": ".echo-semantic/local/architecture-work/09a/resume-05/architecture_queries.log",
+        "bytes": 465,
+        "sha256": "0fde5631b789c37c178c1ecae8bfecc2bc3ba5b7f79ec11b1cddddeeb2b49c61"
+      },
+      "exit": 0,
+      "exit_file": {
+        "path": ".echo-semantic/local/architecture-work/09a/resume-05/architecture_queries.exit",
+        "bytes": 2,
+        "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa"
+      },
+      "passed": 4,
+      "ignored": 0
+    },
+    "r4_app_core_modularization": {
+      "log": {
+        "path": ".echo-semantic/local/architecture-work/09a/resume-05/r4_app_core_modularization.log",
+        "bytes": 314,
+        "sha256": "d46f74c90b72a6e0b7b6b966af4fb790ffb476ace652063060864e19aecfd0d5"
+      },
+      "exit": 0,
+      "exit_file": {
+        "path": ".echo-semantic/local/architecture-work/09a/resume-05/r4_app_core_modularization.exit",
+        "bytes": 2,
+        "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa"
+      },
+      "passed": 3,
+      "ignored": 0
+    },
+    "fresh-acceptance": {
+      "log": {
+        "path": ".echo-semantic/local/architecture-work/09a/resume-05/fresh-acceptance.log",
+        "bytes": 59528,
+        "sha256": "81b24857a8f130e0fa892d7954072843df48ef05c457172256861bc58920a19f"
+      },
+      "exit": 0,
+      "exit_file": {
+        "path": ".echo-semantic/local/architecture-work/09a/resume-05/fresh-acceptance.exit",
+        "bytes": 2,
+        "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa"
+      },
+      "passed": 1,
+      "ignored": 0
+    },
+    "examples": {
+      "log": {
+        "path": ".echo-semantic/local/architecture-work/09a/resume-05/examples.log",
+        "bytes": 1585,
+        "sha256": "d269bdedd9e6d470f112fb39c23c68d9ef4bc9dbc3a01f02f678a1ab09cd26b2"
+      },
+      "exit": 0,
+      "exit_file": {
+        "path": ".echo-semantic/local/architecture-work/09a/resume-05/examples.exit",
+        "bytes": 2,
+        "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa"
+      }
+    },
+    "demo70": {
+      "log": {
+        "path": ".echo-semantic/local/architecture-work/09a/resume-05/demo70.log",
+        "bytes": 10554,
+        "sha256": "629b7db585f336f06065ed5f75f84baf81bcff8007d3a142499e3a7066e6cbc2"
+      },
+      "exit": 0,
+      "exit_file": {
+        "path": ".echo-semantic/local/architecture-work/09a/resume-05/demo70.exit",
+        "bytes": 2,
+        "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa"
+      }
+    },
+    "fw-sqlite-consumer": {
+      "log": {
+        "path": ".echo-semantic/local/architecture-work/09a/resume-05/fw-sqlite-consumer.log",
+        "bytes": 2904,
+        "sha256": "d7313183b8ae2b44116ac61c828eebb80cec6d7fa63ecf1e30cb21171149faf4"
+      },
+      "exit": 0,
+      "exit_file": {
+        "path": ".echo-semantic/local/architecture-work/09a/resume-05/fw-sqlite-consumer.exit",
+        "bytes": 2,
+        "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa"
+      },
+      "passed": 3,
+      "ignored": 0
+    },
+    "fw-min": {
+      "log": {
+        "path": ".echo-semantic/local/architecture-work/09a/resume-01/fw-min.log",
+        "bytes": 105376,
+        "sha256": "1df961d418d25a5c954ea8f17a2001d0c5fe1fe3a8e9b8f67048017d70ac3ce3"
+      },
+      "exit": 0,
+      "exit_file": {
+        "path": ".echo-semantic/local/architecture-work/09a/resume-01/fw-min.exit",
+        "bytes": 2,
+        "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa"
+      },
+      "passed": 1080,
+      "ignored": 2
+    },
+    "fw-files": {
+      "log": {
+        "path": ".echo-semantic/local/architecture-work/09a/resume-01/fw-files.log",
+        "bytes": 3162,
+        "sha256": "ed289e94ea33f3b6fb96faddb1d3b191c64cb26f0308b4a4630f0db93a935b4b"
+      },
+      "exit": 0,
+      "exit_file": {
+        "path": ".echo-semantic/local/architecture-work/09a/resume-01/fw-files.exit",
+        "bytes": 2,
+        "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa"
+      },
+      "passed": 3,
+      "ignored": 0
+    },
+    "fw-fixed": {
+      "log": {
+        "path": ".echo-semantic/local/architecture-work/09a/resume-01/fw-fixed.log",
+        "bytes": 144161,
+        "sha256": "9f1691318a270df254a78515b3bbf6fd2d3e567f5099f5d34df6e9fc5acc5153"
+      },
+      "exit": 0,
+      "exit_file": {
+        "path": ".echo-semantic/local/architecture-work/09a/resume-01/fw-fixed.exit",
+        "bytes": 2,
+        "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa"
+      },
+      "passed": 1473,
+      "ignored": 2
+    },
+    "fw-contracts": {
+      "log": {
+        "path": ".echo-semantic/local/architecture-work/09a/resume-01/fw-contracts.log",
+        "bytes": 6065,
+        "sha256": "570c56c30dd2cb29eaee8914f8624e017c11e6d33a1909afc002951f66578315"
+      },
+      "exit": 0,
+      "exit_file": {
+        "path": ".echo-semantic/local/architecture-work/09a/resume-01/fw-contracts.exit",
+        "bytes": 2,
+        "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa"
+      },
+      "passed": 8,
+      "ignored": 0
+    },
+    "channels": {
+      "log": {
+        "path": ".echo-semantic/local/architecture-work/09a/resume-01/channels.log",
+        "bytes": 58811,
+        "sha256": "d23db54a17ec3a7dcd75fc3a26c73fb02ae786debc6f90209ec3ecf4047e091b"
+      },
+      "exit": 0,
+      "exit_file": {
+        "path": ".echo-semantic/local/architecture-work/09a/resume-01/channels.exit",
+        "bytes": 2,
+        "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa"
+      },
+      "passed": 526,
+      "ignored": 0
+    },
+    "scheduler": {
+      "log": {
+        "path": ".echo-semantic/local/architecture-work/09a/resume-01/scheduler.log",
+        "bytes": 14547,
+        "sha256": "78070fff6490d75ec97d692fac6ca751edbe3c68dfd57dc8bd7966aac78ef045"
+      },
+      "exit": 0,
+      "exit_file": {
+        "path": ".echo-semantic/local/architecture-work/09a/resume-01/scheduler.exit",
+        "bytes": 2,
+        "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa"
+      },
+      "passed": 128,
+      "ignored": 0
+    },
+    "state-sql": {
+      "log": {
+        "path": ".echo-semantic/local/architecture-work/09a/resume-01/state-sql.log",
+        "bytes": 55309,
+        "sha256": "40cea857359e2a10af87884fb133643fae4e1a9fa2c5c2e40250336dd03a7c9b"
+      },
+      "exit": 0,
+      "exit_file": {
+        "path": ".echo-semantic/local/architecture-work/09a/resume-01/state-sql.exit",
+        "bytes": 2,
+        "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa"
+      },
+      "passed": 592,
+      "ignored": 0
+    },
+    "fw-fmt": {
+      "log": {
+        "path": ".echo-semantic/local/architecture-work/09a/resume-01/fw-fmt.log",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "exit": 0,
+      "exit_file": {
+        "path": ".echo-semantic/local/architecture-work/09a/resume-01/fw-fmt.exit",
+        "bytes": 2,
+        "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa"
+      }
+    },
+    "site-sync": {
+      "log": {
+        "path": ".echo-semantic/local/architecture-work/09a/resume-02/site-sync.log",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "exit": 0,
+      "exit_file": {
+        "path": ".echo-semantic/local/architecture-work/09a/resume-02/site-sync.exit",
+        "bytes": 2,
+        "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa"
+      }
+    },
+    "site-source": {
+      "log": {
+        "path": ".echo-semantic/local/architecture-work/09a/resume-02/site-source.log",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "exit": 0,
+      "exit_file": {
+        "path": ".echo-semantic/local/architecture-work/09a/resume-02/site-source.exit",
+        "bytes": 2,
+        "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa"
+      }
+    },
+    "site-discovery": {
+      "log": {
+        "path": ".echo-semantic/local/architecture-work/09a/resume-02/site-discovery.log",
+        "bytes": 346,
+        "sha256": "b175323452786cab66c016ad5e0b8024028df972090200d515586a67f6b0a1f9"
+      },
+      "exit": 0,
+      "exit_file": {
+        "path": ".echo-semantic/local/architecture-work/09a/resume-02/site-discovery.exit",
+        "bytes": 2,
+        "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa"
+      }
+    },
+    "site-verify": {
+      "log": {
+        "path": ".echo-semantic/local/architecture-work/09a/resume-02/site-verify.log",
+        "bytes": 46114,
+        "sha256": "318b3ebee6925dacb03e37e654c04feab4eab5b9844f1a4dfa14a425549f98c9"
+      },
+      "exit": 0,
+      "exit_file": {
+        "path": ".echo-semantic/local/architecture-work/09a/resume-02/site-verify.exit",
+        "bytes": 2,
+        "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa"
+      },
+      "unit_passed": 66,
+      "e2e_passed": 15,
+      "e2e_skipped": 1
+    },
+    "docs-parity": {
+      "log": {
+        "path": ".echo-semantic/local/architecture-work/09a/resume-02/docs-parity.log",
+        "bytes": 80,
+        "sha256": "639603afbd69b0450d096d71f56a9a6a8422b3efdec481a2e1ccfdfbc7b8ee43"
+      },
+      "exit": 0,
+      "exit_file": {
+        "path": ".echo-semantic/local/architecture-work/09a/resume-02/docs-parity.exit",
+        "bytes": 2,
+        "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa"
+      }
+    },
+    "scale": {
+      "log": {
+        "path": ".echo-semantic/local/architecture-work/09b/resume-05/scale.log",
+        "bytes": 51770,
+        "sha256": "d5b91bf9562e11c0c0ec654dc4c4f31bd1cce1792d920797a9ff48907bc5b069"
+      },
+      "exit": 0,
+      "exit_file": {
+        "path": ".echo-semantic/local/architecture-work/09b/resume-05/scale.exit",
+        "bytes": 2,
+        "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa"
+      },
+      "passed": 1,
+      "ignored": 0
+    },
+    "http-pressure": {
+      "log": {
+        "path": ".echo-semantic/local/architecture-work/09b/resume-05/http-pressure.log",
+        "bytes": 23591,
+        "sha256": "ed1a2367e4e65c1bb835bcfc88e3fa1b0390261b3d2b865954b5c233dd053bf2"
+      },
+      "exit": 0,
+      "exit_file": {
+        "path": ".echo-semantic/local/architecture-work/09b/resume-05/http-pressure.exit",
+        "bytes": 2,
+        "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa"
+      },
+      "passed": 1,
+      "ignored": 0
+    },
+    "summarize": {
+      "log": {
+        "path": ".echo-semantic/local/architecture-work/09b/resume-05/summarize.log",
+        "bytes": 107,
+        "sha256": "280eb46ffc84f8dda77ef19623ca00220a35c6deba8210dd8ae90051ea786252"
+      },
+      "exit": 0,
+      "exit_file": {
+        "path": ".echo-semantic/local/architecture-work/09b/resume-05/summarize.exit",
+        "bytes": 2,
+        "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa"
+      }
+    },
+    "scale-rss": {
+      "log": {
+        "path": ".echo-semantic/local/architecture-work/09b/resume-05/scale-rss.log",
+        "sha256": "d6ce5b3a11eac3366c697d6dab707d3f1ecf2cede740bd69badc1dc65cc81b9e",
+        "bytes": 52656
+      },
+      "exit_file": {
+        "path": ".echo-semantic/local/architecture-work/09b/resume-05/scale-rss.exit",
+        "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa",
+        "bytes": 2
+      },
+      "exit": 0,
+      "passed": 1,
+      "ignored": 0
+    },
+    "long-run": {
+      "log": {
+        "path": ".echo-semantic/local/architecture-work/09b/resume-05/long-run.log",
+        "sha256": "db0268c2188fdf45f62556b52a65200cda81ae1f303028d001c7989ec36f297b",
+        "bytes": 1649
+      },
+      "exit_file": {
+        "path": ".echo-semantic/local/architecture-work/09b/resume-05/long-run.exit",
+        "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa",
+        "bytes": 2
+      },
+      "exit": 0,
+      "passed": 1,
+      "ignored": 0
+    },
+    "http-rss": {
+      "log": {
+        "path": ".echo-semantic/local/architecture-work/09b/resume-05/http-rss.log",
+        "sha256": "91861df5abfe05cde26d1caa337c943e072274f25e24fb49b2cae642618d2eff",
+        "bytes": 24360
+      },
+      "exit_file": {
+        "path": ".echo-semantic/local/architecture-work/09b/resume-05/http-rss.exit",
+        "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa",
+        "bytes": 2
+      },
+      "exit": 0,
+      "passed": 1,
+      "ignored": 0
+    }
+  },
+  "scenarios": {
+    "V01": {
+      "capture": "capture",
+      "app-fmt": "app-fmt",
+      "fw-fmt": "fw-fmt"
+    },
+    "V02": {
+      "app_sqlite_schema_rejects_user_database_without_adding_tables": [
+        "appcore-all",
+        1777
+      ],
+      "sql_allows_cross_run_duplicate_session_owner_but_service_and_restore_refuse": [
+        "appcore-all",
+        1915
+      ],
+      "installed_capture_requires_the_original_database_identity_and_safe_manifest_shape": [
+        "appcore-all",
+        193
+      ]
+    },
+    "V03": {
+      "three_domain_primary_request_schema_stays_within_budget": [
+        "appcore-all",
+        2460
+      ],
+      "same_named_tasks_keep_exact_workspace_through_edit_and_reload": [
+        "appcore-all",
+        1628
+      ],
+      "workspace_primary_and_pool_inherit_scheduler_tools_once_per_catalog": [
+        "appcore-all",
+        125
+      ],
+      "readonly_or_restricted_invocation_cannot_expose_or_activate_schedule_tools": [
+        "appcore-all",
+        2457
+      ],
+      "disabled_schedule_tool_is_hidden_and_tool_search_cannot_activate_it": [
+        "appcore-all",
+        2451
+      ],
+      "invocation_schema_budget_does_not_regress": [
+        "appcore-all",
+        2523
+      ],
+      "final_request_schema_rejects_large_discovered_tools_without_dropping_them": [
+        "appcore-all",
+        2452
+      ],
+      "frozen_primary_contract_binds_mode_authority_and_rejects_widened_tool_context": [
+        "appcore-all",
+        471
+      ],
+      "model_switch_retries_after_foreground_turn_settles": [
+        "appcore-all",
+        1721
+      ]
+    },
+    "V04": {
+      "governed_production_client_saturates_five_requests_cancels_waiter_and_drains": [
+        "appcore-all",
+        1236
+      ],
+      "five_real_writes_use_independent_identities_cancel_waiter_and_reenter": [
+        "appcore-all",
+        748
+      ],
+      "subagent_admission_shares_five_slots_across_workspace_keys": [
+        "appcore-all",
+        2072
+      ],
+      "final_factory_managers_share_one_physical_slot_across_workspace_shell_cell_and_code": [
+        "appcore-all",
+        2076
+      ],
+      "cross_workspace_write_admission_shares_the_process_governor_peak_and_returns_to_zero": [
+        "appcore-all",
+        516
+      ]
+    },
+    "V05": {
+      "architecture_contracts": "architecture_contracts",
+      "architecture_queries": "architecture_queries",
+      "conversation_query_skips_1k_and_100k_unrelated_runs_and_deletes_all_matches": [
+        "appcore-all",
+        1957
+      ],
+      "conversation_query_skips_10k_unrelated_runs_and_deletes_all_matches": [
+        "appcore-all",
+        1956
+      ],
+      "long_run_single_commits_measure_writes_and_recover_earliest_facts": [
+        "appcore-all",
+        1963
+      ],
+      "public_driver_one_todo_multiple_calls_and_same_child_session_without_dag": [
+        "appcore-all",
+        2218
+      ]
+    },
+    "V06": {
+      "local_preview_rejects_dst_gap_and_overlap_and_preserves_explicit_instants": [
+        "scheduler",
+        131
+      ],
+      "preview_interval_reuses_alignment_rules_and_rejects_90": [
+        "scheduler",
+        136
+      ],
+      "cron_validation_accepts_standard_weekday_forms_and_rejects_invalid_ones": [
+        "scheduler",
+        22
+      ],
+      "disable_then_reenable_does_not_admit_stale_occurrence": [
+        "scheduler",
+        77
+      ],
+      "expired_once_task_name_edit_does_not_renormalize_schedule": [
+        "appcore-all",
+        1623
+      ],
+      "monitor_with_colons_cannot_be_selected_by_name_or_id": [
+        "appcore-all",
+        1643
+      ]
+    },
+    "V07": {
+      "binding_guards_stale_configuration_and_concurrent_resume": [
+        "appcore-all",
+        1632
+      ],
+      "legacy_compound_update_rejected_before_writing_either_owner": [
+        "appcore-all",
+        1639
+      ],
+      "old_slot_without_run_never_uses_later_target_or_reopened_owner": [
+        "appcore-all",
+        1625
+      ],
+      "previously_admitted_failure_recovers_original_delivery_without_backfill": [
+        "appcore-all",
+        2297
+      ],
+      "failed_obligation_recovery_does_not_backfill_legacy_failed_runs": [
+        "appcore-all",
+        2288
+      ],
+      "failed_result_notice_obligation_recovers_once_after_crash_before_admission": [
+        "appcore-all",
+        2289
+      ],
+      "query_commit_reports_facts_at_the_original_identity": [
+        "appcore-all",
+        1627
+      ],
+      "cancellation_during_verification_does_not_commit_definition": [
+        "appcore-all",
+        1633
+      ]
+    },
+    "V08": {
+      "proactive_card_preserves_business_ack_and_never_invents_one": [
+        "channels",
+        36
+      ],
+      "blocked_dingtalk_does_not_block_feishu_or_other_reconnect": [
+        "appcore-all",
+        261
+      ],
+      "settlement_separates_not_sent_rejected_accepted_unknown": [
+        "appcore-all",
+        1382
+      ],
+      "later_run_cannot_settle_or_replay_an_in_flight_head": [
+        "appcore-all",
+        2292
+      ],
+      "observed_contacts_never_cross_workspace_or_account": [
+        "appcore-all",
+        258
+      ],
+      "list_task_snapshots_is_one_batch_across_workspaces_without_plugins": [
+        "appcore-all",
+        1624
+      ],
+      "channels": "channels",
+      "fw-contracts": "fw-contracts"
+    },
+    "V09": {
+      "frontend-all": "frontend-all",
+      "capture": "capture",
+      "exact_control_revision_accepts_only_canonical_u64_strings": [
+        "tauri-all",
+        194
+      ],
+      "task_row_carries_exact_version_batch_binding_expiry_and_kind": [
+        "tauri-all",
+        199
+      ],
+      "recent_notification_requires_the_current_definition_version": [
+        "tauri-all",
+        198
+      ],
+      "history_cursor_retains_u64_identity_without_javascript_rounding": [
+        "appcore-all",
+        1596
+      ],
+      "tools_do_not_list_or_mutate_another_workspace": [
+        "appcore-all",
+        1647
+      ]
+    },
+    "V10": {
+      "actual_background_agent_tool_retains_original_physical_lease_until_cancelled_child_settles": [
+        "appcore-all",
+        48
+      ],
+      "cancelled_child_invocation_stays_unsettled_until_original_model_returns_then_reopens_once": [
+        "appcore-all",
+        514
+      ],
+      "native_failed_cancelled_or_receipt_eof_never_releases_unconfirmed_candidate": [
+        "appcore-all",
+        340
+      ],
+      "native_hitl_timeout_and_reused_request_id_keep_original_foreground_owner": [
+        "appcore-all",
+        343
+      ]
+    },
+    "V11": {
+      "reviewed_candidate_witness_is_checked_by_each_mutation_owner": [
+        "appcore-all",
+        970
+      ],
+      "reviewed_generation_keeps_original_candidate_guard_and_returns_real_receipt": [
+        "appcore-all",
+        1039
+      ],
+      "skill_activation_rejects_changed_draft_or_candidate_without_writes": [
+        "appcore-all",
+        1041
+      ],
+      "reviewed_sqlite_prepare_failure_keeps_history_and_files_unchanged": [
+        "fw-fixed",
+        1124
+      ],
+      "skill_activation_retry_is_idempotent_and_reports_receipt": [
+        "appcore-all",
+        1042
+      ],
+      "evidence_pages_bind_filters_and_only_decode_selected_rows": [
+        "appcore-all",
+        962
+      ],
+      "missing_or_changed_rule_cannot_commit_during_projection_recovery": [
+        "appcore-all",
+        991
+      ],
+      "frontend-all": "frontend-all"
+    },
+    "V12": {
+      "native_real_journal_reopen_preserves_signature_block_coordinates_and_replay_order": [
+        "appcore-all",
+        350
+      ],
+      "slice_equivalence_keeps_one_body_for_1_100_1000_10000_blocks": [
+        "appcore-all",
+        1790
+      ],
+      "replay_cursor_does_not_bind_generation_after_delete_recreate": [
+        "appcore-all",
+        623
+      ],
+      "five_thousand_native_events_survive_completed_cold_restarts_once": [
+        "appcore-all",
+        299
+      ],
+      "capture": "capture"
+    },
+    "V13": {
+      "rowid_hot_write_keeps_peer_scope_and_scales": [
+        "state-sql",
+        460
+      ],
+      "activity_header_nested_reference_is_reachable": [
+        "appcore-all",
+        1681
+      ],
+      "chat_source_template_references_are_reachable": [
+        "appcore-all",
+        1682
+      ],
+      "format_11_disposable_copy_cleanup_keeps_live_content_and_reopens": [
+        "appcore-all",
+        1684
+      ]
+    },
+    "V14": {
+      "fresh-acceptance": "fresh-acceptance",
+      "backup_memory_v2_restores_current_files_and_rejects_damage": [
+        "appcore-all",
+        184
+      ],
+      "credential_and_unlisted_scope_files_are_not_packaged_or_restored": [
+        "appcore-all",
+        188
+      ],
+      "damaged_package_file_is_rejected_and_restore_does_not_overwrite_target": [
+        "appcore-all",
+        189
+      ],
+      "external_dependency_matrix_separates_missing_dependency_from_bad_package": [
+        "appcore-all",
+        190
+      ],
+      "restore_reports_unavailable_external_dependencies": [
+        "appcore-all",
+        204
+      ]
+    },
+    "V16": {
+      "site-verify": "site-verify",
+      "site-source": "site-source",
+      "app-fmt": "app-fmt",
+      "app-min": "app-min",
+      "gui": "gui",
+      "app-clippy": "app-clippy",
+      "app-strict": "app-strict",
+      "ts-format": "ts-format",
+      "frontend-build": "frontend-build",
+      "examples": "examples",
+      "demo70": "demo70",
+      "fw-sqlite-consumer": "fw-sqlite-consumer",
+      "docs-parity": "docs-parity"
+    },
+    "V15": [
+      "scale",
+      "http-pressure",
+      "summarize",
+      "scale-rss",
+      "long-run",
+      "http-rss"
+    ]
+  },
+  "performance": {
+    "scale": {
+      "path": ".echo-semantic/local/architecture-work/09b/resume-05/scale/performance-report.json",
+      "bytes": 132036,
+      "sha256": "02899721685f69c51b2072d5893ad3f070831f2ffe4c8c27444893f3bf860541"
+    },
+    "metrics": {
+      "path": ".echo-semantic/local/architecture-work/09b/resume-05/metrics.json",
+      "bytes": 58926,
+      "sha256": "4d2b1c618eb69605a8ecc62a4e394a05b4054726b7a48f9e362459d8a42fcccb"
+    },
+    "original": {
+      "path": ".echo-semantic/local/architecture-work/09b/resume-05/http-child.stderr.log",
+      "bytes": 16878,
+      "sha256": "bd1ab8a0f1c73a0bea317f34ba4852a443bcc5f2d7bd03f428c6d55486d30148"
+    },
+    "source": "1f213b3f478097af25767a47e733cfdf1030dc5453827f986e98fb6d9ecf16a6",
+    "http_seconds": [
+      0.839107,
+      0.479851,
+      1.6685
+    ],
+    "repeat": {
+      "path": ".echo-semantic/local/architecture-work/09b/resume-05/scale-rss/performance-report.json",
+      "sha256": "1c4213d2b1e47fda346fcd8a14da32836ba1fccd0b008d29d48908a5c6a61886",
+      "bytes": 132129
+    },
+    "rss_bytes": {
+      "scale-rss": 347029504,
+      "long-run": 32260096,
+      "http-rss": 112721920
+    },
+    "long_run": [
+      {
+        "apply_ns": 9769667,
+        "blob_byte_delta": 16717,
+        "blob_delta": 40,
+        "event_inserts": 10,
+        "full_run_updates": 0,
+        "receipt_inserts": 10,
+        "record_updates": 20,
+        "reopen_ns": 2739291,
+        "run_updates": 10,
+        "single_commits": 10
+      },
+      {
+        "apply_ns": 99933583,
+        "blob_byte_delta": 217156,
+        "blob_delta": 400,
+        "event_inserts": 100,
+        "full_run_updates": 0,
+        "receipt_inserts": 100,
+        "record_updates": 200,
+        "reopen_ns": 2699334,
+        "run_updates": 100,
+        "single_commits": 100
+      },
+      {
+        "apply_ns": 1151127917,
+        "blob_byte_delta": 7538860,
+        "blob_delta": 4000,
+        "event_inserts": 1000,
+        "full_run_updates": 0,
+        "receipt_inserts": 1000,
+        "record_updates": 2000,
+        "reopen_ns": 3027458,
+        "run_updates": 1000,
+        "single_commits": 1000
+      }
+    ],
+    "http_runs": [
+      {
+        "name": "http-pressure",
+        "seconds": [
+          0.839107,
+          0.479851,
+          1.6685
+        ],
+        "counts": {
+          "next-settled": {
+            "input_polls": 89,
+            "model_calls": 7,
+            "producer_reasoning": 5000
+          },
+          "reader-return": {
+            "read_batches": 2,
+            "reasoning": 1,
+            "through": "67",
+            "tool_results": 1
+          },
+          "http-complete": {
+            "accepted": 3,
+            "business_replies": 1,
+            "send_requests": 3
+          }
+        },
+        "exit": 0,
+        "parent_test_seconds": 1.81
+      },
+      {
+        "name": "http-rss",
+        "seconds": [
+          0.584061,
+          0.437674,
+          1.14008
+        ],
+        "counts": {
+          "next-settled": {
+            "input_polls": 73,
+            "model_calls": 7,
+            "producer_reasoning": 5000
+          },
+          "reader-return": {
+            "read_batches": 2,
+            "reasoning": 1,
+            "through": "67",
+            "tool_results": 1
+          },
+          "http-complete": {
+            "accepted": 3,
+            "business_replies": 1,
+            "send_requests": 3
+          }
+        },
+        "exit": 0,
+        "parent_test_seconds": 1.17
+      }
+    ]
+  },
+  "provenance": {
+    "acceptance": {
+      "path": ".echo-semantic/local/architecture-work/09a/resume-05/fresh/acceptance-report.json",
+      "sha256": "a66f6e101174d642d5f10499320e43c3feede3bcc86214b5ec64a53f2c1373f2",
+      "bytes": 73756
+    },
+    "preflight": {
+      "path": ".echo-semantic/local/architecture-work/09b/resume-05/preflight",
+      "sha256": "62772cbd4d551b1005438017ff9e0567583c4b20d91c89768132676a6efbf0e0",
+      "bytes": 1717
+    },
+    "cli_lock": {
+      "path": "echo-agent-cli/Cargo.lock",
+      "sha256": "9eb6d30bee2bce1b0b82c64fea98b66fc31f9f3a4e392f51138538394f580d9a",
+      "bytes": 209621
+    },
+    "framework_lock": {
+      "path": "echo-agent/Cargo.lock",
+      "sha256": "9ada36d1582b8f538faeee93eacb1b453bfa9fbf090e5372681bbd9067577827",
+      "bytes": 172358
+    },
+    "app_commands": {
+      "path": ".echo-semantic/local/architecture-work/09a/resume-05/timeline",
+      "sha256": "7fbfb404774ea47491b59a4819458a9822c922494413af9ea26d0d88eb897693",
+      "bytes": 10922
+    },
+    "fw_commands": {
+      "path": ".echo-semantic/local/architecture-work/09a/resume-01/timeline",
+      "sha256": "a6548334cdf05dc121346994b7860fbe0f02163e4bbfb0df04b209e0dbf8e71d",
+      "bytes": 6763
+    },
+    "perf_commands": {
+      "path": ".echo-semantic/local/architecture-work/09b/resume-05/timeline",
+      "sha256": "89f7380f3f896c38c3d9326a681b41325275aadc1f9a5a682a6e867ef72bc482",
+      "bytes": 4633
+    },
+    "wire_source": {
+      "path": ".echo-semantic/local/frontend-wire-rzlfh9uk/sources.json",
+      "sha256": "5d7c70240a3db15923f2c866141d5cfe29931034dd4735ef14988a66fb042c04",
+      "bytes": 219530
+    },
+    "website": {
+      "path": "echo-website/docs-sync-manifest.json",
+      "sha256": "2abdb45f06b54e027ffc5109f20a0bf9b802b24cc639b987ab0e84132215613a",
+      "bytes": 127654
+    },
+    "compressed_programs": {
+      "path": ".echo-semantic/local/architecture-work/09c/r03/storage/programs.jsonl",
+      "sha256": "6b5691e4dea268ad7bc795dcd151c3c1ae3cd82a4aaae9a171699beed6109564",
+      "bytes": 5331
+    },
+    "compressed_fixtures": {
+      "path": ".echo-semantic/local/architecture-work/09c/r03/storage/synthetic.jsonl",
+      "sha256": "13331fd5c818e605cdc11a095b45c429294a1fe32689511b5193f49312897eb4",
+      "bytes": 2334
+    }
+  },
+  "program_sha256": {
+    ".echo-semantic/local/frontend-wire-rzlfh9uk/echo_agent_app_core-1db0248cd6d34322": "023a9143295b92443c6d00d4e28e228f52eb35bbf30771c0585db7109f79447a",
+    ".echo-semantic/local/frontend-wire-rzlfh9uk/echo_agent_cli-38b0c883becf68d5": "e718dea7bd2b74c2a742841c6c671e580dd8e6382eca7ad01be3a549d42f2684",
+    ".echo-semantic/local/architecture-work/09a/resume-05/architecture_contracts": "3cf4a77281cbfb6347d0d444562224a68786ad35924bc5a20db027409010aa36",
+    ".echo-semantic/local/architecture-work/09a/resume-05/architecture_queries": "b1160d53e1fc04822e55b159707169f184c73aa2d30d43fa53f8f6439ab186e3",
+    ".echo-semantic/local/architecture-work/09a/resume-05/r4_app_core_modularization": "e6188d61a846e4d0557d519e2288516e8aed527a54c7941e85bbe026f20434a3",
+    ".echo-semantic/local/architecture-work/09a/resume-05/sqlite_business_acceptance": "bed98c3e96f5c67c218dc2e75acf95b56ee27e4f14247e7aa9d06e55c4eb92c7",
+    ".echo-semantic/local/architecture-work/09a/resume-05/sqlite_business_performance": "7bf107dc5f7ceaf97266fceef8654209596fd1a0fffc76ae1c85cdc02ee7aff6"
+  },
+  "commands": {
+    "framework": "09a/resume-01/driver.sh + next.sh + finalize-fw.sh",
+    "application": "09a/run05.sh + tail05.sh",
+    "web": "09a/frontend.sh view-05 resume-05",
+    "website": "09a/resume-01/site.sh resume-02",
+    "measurements": "09a/perf-retry.sh resume-05 + 09a/rss.sh"
+  },
+  "features": {
+    "target": "aarch64-apple-darwin",
+    "application": "--workspace --lib --all-features",
+    "framework": "--no-default-features; sqlite,channels,subagent; isolation_finalizer with files",
+    "profile": "Cargo dev/test debug=0; application test profile optimized",
+    "jobs": 5,
+    "offline": true,
+    "toolchain": {
+      "rustc": "1.99.1 (58cf8f9c3 2026-10-13)",
+      "cargo": "1.99.1 (5f94df478 2026-08-27)",
+      "node": "22.19.0",
+      "python": "3.9.6"
+    }
+  },
+  "original_failures": {
+    "09a/resume-01/fw-feature": {
+      "exit": 101,
+      "log": ".echo-semantic/local/architecture-work/09a/resume-01/fw-feature.log",
+      "sha256": "d3d074b556bc245cb5975584efb876a659719c382918a612ee20a97ee67aaff9"
+    },
+    "09a/resume-01/fw-retry": {
+      "exit": 101,
+      "log": ".echo-semantic/local/architecture-work/09a/resume-01/fw-retry.log",
+      "sha256": "42ee9be887d4ce27ab4b5be3b1eb5165680be399aebbfdb9ff34418d9b8f8f83"
+    },
+    "09a/resume-03/app-min": {
+      "exit": 101,
+      "log": ".echo-semantic/local/architecture-work/09a/resume-03/app-min.log",
+      "sha256": "64cf3b285a234f76b108b41ecfb6c16602d2a8101db7c1277942098bbd4e9b17"
+    },
+    "09a/resume-03/app-clippy": {
+      "exit": 101,
+      "log": ".echo-semantic/local/architecture-work/09a/resume-03/app-clippy.log",
+      "sha256": "e359017811ff8c6bcc4e577b6151b629bc21e56cf148243df6f199f8eef9b81c"
+    },
+    "09a/resume-03/gui": {
+      "exit": 101,
+      "log": ".echo-semantic/local/architecture-work/09a/resume-03/gui.log",
+      "sha256": "99b1743ef7c4dd588cb1225b704ef5ca3ea7cba08499c3a6dd84ef0d12962c03"
+    },
+    "09a/resume-03/app-strict": {
+      "exit": 101,
+      "log": ".echo-semantic/local/architecture-work/09a/resume-03/app-strict.log",
+      "sha256": "e29847c5089e9acbcb6e7992e7ce85a31764485316fac80ad678cef4b08c94a8"
+    },
+    "09a/resume-04/focused": {
+      "exit": 101,
+      "log": ".echo-semantic/local/architecture-work/09a/resume-04/focused.log",
+      "sha256": "dd305ec761da4b2212c4ea2d0555dbba2e614549640feabbfe37d38b94f8d121"
+    },
+    "09a/resume-05/frontend-all": {
+      "exit": 1,
+      "log": ".echo-semantic/local/architecture-work/09a/resume-05/frontend-all.log",
+      "sha256": "cf352a47b6d9d57410d48bed410ea24da888125890855b6afa11a14ea2b3c24e"
+    },
+    "09b/resume-05/preflight-01": {
+      "exit": 1,
+      "log": ".echo-semantic/local/architecture-work/09b/resume-05/preflight-01.log",
+      "sha256": "aa355cad4a156219eca16a5946a2dee9f8f586fb44e72508b383323b7cfe7c4b"
+    }
+  }
+}
