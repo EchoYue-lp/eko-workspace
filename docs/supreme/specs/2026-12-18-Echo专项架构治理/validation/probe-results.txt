@@ -1,0 +1,14 @@
+Python SQLite 3.54.0 合成结构测试，非产品验收
+普通表 39 字段 303
+当前查所有运行 SCAN r | CORRELATED SCALAR SUBQUERY 1 | SEARCH d USING COVERING INDEX idx_task_record_page (run_id=? AND record_kind=?) | USE TEMP B-TREE FOR ORDER BY
+按会话查运行 SEARCH r USING INDEX idx_task_run_conversation (conversation_id=?) | CORRELATED SCALAR SUBQUERY 1 | SEARCH d USING COVERING INDEX idx_task_record_page (run_id=? AND record_kind=?)
+SQL 返回行数 10000 1
+终态恢复 SCAN r | CORRELATED SCALAR SUBQUERY 1 | SEARCH d USING COVERING INDEX idx_task_record_page (run_id=? AND record_kind=?) | SEARCH f USING INDEX idx_task_record_identity (record_kind=? AND record_id=? AND run_id=?) LEFT-JOIN
+历史页 SEARCH m USING INDEX idx_compact_dialogue (conversation_id=? AND epoch=? AND canonical_ordinal<?) | SEARCH b USING INDEX sqlite_autoindex_echo_agent_content_blob_1 (content_id=?) LEFT-JOIN
+到期页 SEARCH echo_agent_schedule USING INDEX idx_schedule_due (scope_id=? AND enabled=? AND next_due_at>? AND next_due_at<?)
+原删除 FTS5 逻辑删除行 1 SQLite VM 回调次数 150097
+定位行号 FTS5 逻辑删除行 1 SQLite VM 回调次数 130
+现有恢复 SQL 选中 ['admitted', 'ok'] 未选中 miss 和 settled
+直写 NULL 主键数 2 同调用 ID 跨 Run 行数 2
+仅 JSON 引用的块删除后 FK 检查仍通过。合成载荷不验证 Rust 解码。
+候选 DDL 仅在内存验证，互斥、孤立绑定、重复调用三个反例已拒绝。

@@ -1,0 +1,4227 @@
+{
+ "schema": "r01.x2-inputs/v1",
+ "freeze_id": "R01-X2-1",
+ "written_at": "2026-12-19T19:58:00+08:00",
+ "baseline_heads": {
+  ".": "47ecbb11057ad727825f42bb6272f4a4727b1bbf",
+  "echo-agent": "dade7edf4ba48345cafc12f748a4f08b3769011e",
+  "echo-agent-cli": "0315259df643b3f0942c1c7a39d330c88796f196",
+  "echo-website": "04a63b63c220fa818483296eee0f3507f505d8e6"
+ },
+ "state": {
+  "accepted": 39,
+  "total": 43,
+  "next": "09a",
+  "note": "06d 已验收（39/43）；仅 X2 就绪；09a/09b/09c 待前序。"
+ },
+ "manifest": {
+  "root": "lp-agent",
+  "manifest_text": ".echo-semantic/local/architecture-work/X2/batch-01/input-sha256.txt",
+  "count": 149,
+  "bytes": 9201518,
+  "sha256": "2cdc8335f2632b04fdd7336bc36b4b2a0292965886aa1e7e385f332c146919c7",
+  "files": [
+   {
+    "path": "echo-agent-cli/echo-agent-app-core/src/agent_pool/pool.rs",
+    "sha256": "82383392389ace0249248cdb34a3920b0f2b11923f9bbc36f578d961c74abb05",
+    "bytes": 116481,
+    "git": "M"
+   },
+   {
+    "path": "echo-agent-cli/echo-agent-app-core/src/agent_pool/tests.rs",
+    "sha256": "3305428351a4cbac5b4786b74ce95eef37aac40828ec5653647500a5a7e6537e",
+    "bytes": 208980,
+    "git": "M"
+   },
+   {
+    "path": "echo-agent-cli/echo-agent-app-core/src/application_backup.rs",
+    "sha256": "552dd3a0e879e6d045b6b7e9f1e945f657c10bf4c8c1d022db86371bc68af9cf",
+    "bytes": 223099,
+    "git": "M"
+   },
+   {
+    "path": "echo-agent-cli/echo-agent-app-core/src/channel_runtime.rs",
+    "sha256": "868e2499fcab2623d9da4d799c637cc5d0f6b17ae370aecb245109a67db5b8fc",
+    "bytes": 24708,
+    "git": "M"
+   },
+   {
+    "path": "echo-agent-cli/echo-agent-app-core/src/channel_runtime/commands.rs",
+    "sha256": "037f47eec2e9fc3bee4410dcde57d3b164adc7892736eee423bf023695b4fa04",
+    "bytes": 143425,
+    "git": "??"
+   },
+   {
+    "path": "echo-agent-cli/echo-agent-app-core/src/channel_runtime/execution.rs",
+    "sha256": "8da0e12aaba9b6476bca535a79a476c7d402ec24b779edd8541cdf10c6f9282a",
+    "bytes": 154651,
+    "git": "??"
+   },
+   {
+    "path": "echo-agent-cli/echo-agent-app-core/src/channel_runtime/ingress.rs",
+    "sha256": "32085ddee59651a2fb61c5154979d976e073385d09be91e2c93aff5c9c665f7e",
+    "bytes": 31355,
+    "git": "??"
+   },
+   {
+    "path": "echo-agent-cli/echo-agent-app-core/src/channel_runtime/lifecycle.rs",
+    "sha256": "3c765f0434d862d573041bb5b67f6d35d4297e6ca292a94302e3fce7566a140c",
+    "bytes": 36252,
+    "git": "??"
+   },
+   {
+    "path": "echo-agent-cli/echo-agent-app-core/src/channel_runtime/management.rs",
+    "sha256": "4998cc144d1c9cef13f82e569f3d28e7f3ac2e2426685a0576dd726281c27027",
+    "bytes": 144812,
+    "git": "M"
+   },
+   {
+    "path": "echo-agent-cli/echo-agent-app-core/src/channel_runtime/management/weixin_auth.rs",
+    "sha256": "7317886fe4b8c1779011a9daa9a798336d2e4feabada5cf090d15ac39ff8e323",
+    "bytes": 94957,
+    "git": "M"
+   },
+   {
+    "path": "echo-agent-cli/echo-agent-app-core/src/channel_runtime/original_composition_tests.rs",
+    "sha256": "1698b59ebf775b7d76ea3c1f6daecded78a6991b2ae97b5bf1cabb673a6c3a38",
+    "bytes": 7654,
+    "git": "??"
+   },
+   {
+    "path": "echo-agent-cli/echo-agent-app-core/src/channel_runtime/recovery.rs",
+    "sha256": "8d442ed44cb3249b8fe1e50cacb129c3a92b4f8e632b0c5cb6c0d92f23569551",
+    "bytes": 16978,
+    "git": "??"
+   },
+   {
+    "path": "echo-agent-cli/echo-agent-app-core/src/channel_runtime/reflection_adapter_tests.rs",
+    "sha256": "4ac4a7e2a31beb8bff7de8f517c3e0e81a51dcf1768a1bce470131301dc98668",
+    "bytes": 588,
+    "git": "??"
+   },
+   {
+    "path": "echo-agent-cli/echo-agent-app-core/src/channel_runtime/session.rs",
+    "sha256": "7ef7758856d2281de36e37effbf78daaf0773f21f1223c8955de0c170c719e12",
+    "bytes": 51158,
+    "git": "??"
+   },
+   {
+    "path": "echo-agent-cli/echo-agent-app-core/src/channel_runtime/tests.rs",
+    "sha256": "0c1d5c557cdb6571adcf3d8c945cfe3722e82719934430a5e4541cc371a07ad1",
+    "bytes": 308947,
+    "git": "??"
+   },
+   {
+    "path": "echo-agent-cli/echo-agent-app-core/src/channel_runtime/weixin_control.rs",
+    "sha256": "9a5218e5d2bc92814023e0d19eb568bfe8938fdc0e9611064a081ce0c54344de",
+    "bytes": 55742,
+    "git": "M"
+   },
+   {
+    "path": "echo-agent-cli/echo-agent-app-core/src/chat_driver.rs",
+    "sha256": "5f00b13368520f2f0b91e5d0e3ab4f839c2d2f70dabaa69de99114c7cd46a3cd",
+    "bytes": 286538,
+    "git": "M"
+   },
+   {
+    "path": "echo-agent-cli/echo-agent-app-core/src/chat_driver/preparation.rs",
+    "sha256": "aa455fb5eac1cb9dcbcc1f71530841cff119956c2735b10713cc22cf1ad16149",
+    "bytes": 42851,
+    "git": "??"
+   },
+   {
+    "path": "echo-agent-cli/echo-agent-app-core/src/chat_driver/settlement.rs",
+    "sha256": "30171a6d38dbc885d465f0efc77ed3844f4b80777a28376878d6f380f7a0c26a",
+    "bytes": 21507,
+    "git": "??"
+   },
+   {
+    "path": "echo-agent-cli/echo-agent-app-core/src/chat_event_log/chat_event_store.rs",
+    "sha256": "e3f1fcadcd883357007522eb1fa8b1fb6be7f779732c5621c9765186a958387c",
+    "bytes": 139679,
+    "git": "M"
+   },
+   {
+    "path": "echo-agent-cli/echo-agent-app-core/src/chat_event_log/journal.rs",
+    "sha256": "739ea37f5966ecd438fd678c48233947bec9f1af8b0d3664e73befbaef285712",
+    "bytes": 174094,
+    "git": "M"
+   },
+   {
+    "path": "echo-agent-cli/echo-agent-app-core/src/chat_event_log/mod.rs",
+    "sha256": "d0e4b7b4cb868370b46c052fe4e3b66b78e0157dcd726aabf198b544255e5af9",
+    "bytes": 3185,
+    "git": "M"
+   },
+   {
+    "path": "echo-agent-cli/echo-agent-app-core/src/chat_event_log/projection.rs",
+    "sha256": "ae61fe98c5ef2fa460452b0efad4634713036d096d3aacc700de6622c9417957",
+    "bytes": 132775,
+    "git": "M"
+   },
+   {
+    "path": "echo-agent-cli/echo-agent-app-core/src/chat_event_log/retention.rs",
+    "sha256": "8e93f4080e3b0db27d9a23d33d0d4ba2d673eef159d7148a9e3d4b0c5fc0c5d6",
+    "bytes": 34195,
+    "git": "??"
+   },
+   {
+    "path": "echo-agent-cli/echo-agent-app-core/src/chat_resources.rs",
+    "sha256": "9c55d7c1f9e60641d2c97aeab37c8655bcc970cc7dc4873eec677d418e7b2500",
+    "bytes": 127039,
+    "git": "M"
+   },
+   {
+    "path": "echo-agent-cli/echo-agent-app-core/src/conversation_deletion.rs",
+    "sha256": "1ab25b841274345765bd788391b034d20f62afcd284408d47fd287af8af15bea",
+    "bytes": 129902,
+    "git": "M"
+   },
+   {
+    "path": "echo-agent-cli/echo-agent-app-core/src/delegation_scope.rs",
+    "sha256": "9d0f57614a829cbf2d04b88255922ddf8e9fcecf9bd76db2ed28b964449c7903",
+    "bytes": 55625,
+    "git": "M"
+   },
+   {
+    "path": "echo-agent-cli/echo-agent-app-core/src/evolution/background_review_owner.rs",
+    "sha256": "f4f2e12a263039109654810c113015602b44f2e7ee65b349b18509522145a245",
+    "bytes": 52091,
+    "git": "M"
+   },
+   {
+    "path": "echo-agent-cli/echo-agent-app-core/src/evolution/managed_memory.rs",
+    "sha256": "6e029dfa67e3277ae7defbf9412bd9045d2f6e28a3e821afa47c2aa0f0ea4a75",
+    "bytes": 19105,
+    "git": "M"
+   },
+   {
+    "path": "echo-agent-cli/echo-agent-app-core/src/evolution/mod.rs",
+    "sha256": "99a08f5fd8fc43d1306c11a0a7a013a93b75ce87b15f062ddc73f76983a0863b",
+    "bytes": 2164,
+    "git": "M"
+   },
+   {
+    "path": "echo-agent-cli/echo-agent-app-core/src/evolution/projection.rs",
+    "sha256": "a651f5d2c1d553b77fd1561924af25f96323a9c910d79dacc25b3b9458e595cf",
+    "bytes": 29452,
+    "git": "??"
+   },
+   {
+    "path": "echo-agent-cli/echo-agent-app-core/src/evolution/recovery.rs",
+    "sha256": "24ebf7007643272c0371f68674dc94de332e8598f99391f98b662b46d8f483bf",
+    "bytes": 8526,
+    "git": "??"
+   },
+   {
+    "path": "echo-agent-cli/echo-agent-app-core/src/evolution/review_integration.rs",
+    "sha256": "3edfd6ab2c34970e1d4f2441a4bb5781defa1084962c2a85db32ff9a47f1e8c2",
+    "bytes": 200555,
+    "git": "M"
+   },
+   {
+    "path": "echo-agent-cli/echo-agent-app-core/src/evolution/rule_promoter.rs",
+    "sha256": "cc58e913aa70f13d3c4ed4ce16108d4faca045ce6aa0c5d90d6327d9eed4d122",
+    "bytes": 79861,
+    "git": "M"
+   },
+   {
+    "path": "echo-agent-cli/echo-agent-app-core/src/evolution/skill_lifecycle.rs",
+    "sha256": "90cd24fd830b720f2b36228b3cfff604068bfaf75d8497fe6eb38ad790eaaba0",
+    "bytes": 61992,
+    "git": "??"
+   },
+   {
+    "path": "echo-agent-cli/echo-agent-app-core/src/extension_control/policy.rs",
+    "sha256": "5d4d1955d8d60706508347ab6f6360739b24bc36f7e276af46df0205ee15389e",
+    "bytes": 4064,
+    "git": "M"
+   },
+   {
+    "path": "echo-agent-cli/echo-agent-app-core/src/extension_control/service.rs",
+    "sha256": "464ebca854e3ed13d3aa7f3d2390e22eab27c53354067cf518a353b31aeaa530",
+    "bytes": 68377,
+    "git": "M"
+   },
+   {
+    "path": "echo-agent-cli/echo-agent-app-core/src/extension_control/types.rs",
+    "sha256": "2907eb0c1b2aa56ace3db3487730cbab84baf1542af1895ec39549f4fb483e1d",
+    "bytes": 10533,
+    "git": "M"
+   },
+   {
+    "path": "echo-agent-cli/echo-agent-app-core/src/infra/llm.rs",
+    "sha256": "ba0e5c772be25e96d2a0c974845b84f7e67a61a559b365f7f0e3d68f53cd69b7",
+    "bytes": 18623,
+    "git": "M"
+   },
+   {
+    "path": "echo-agent-cli/echo-agent-app-core/src/infra/tests.rs",
+    "sha256": "400b9963eb3be3ad2482e0426ae0d8873584dfdb34e808a751433d1143d7332b",
+    "bytes": 130177,
+    "git": "M"
+   },
+   {
+    "path": "echo-agent-cli/echo-agent-app-core/src/lib.rs",
+    "sha256": "da8877a95ac6fe1b3ce2e02ff95bf7b9b57e70ae4e3bfad1ab52b49fd8424d5d",
+    "bytes": 4788,
+    "git": "M"
+   },
+   {
+    "path": "echo-agent-cli/echo-agent-app-core/src/notifications/delivery.rs",
+    "sha256": "e4541874543f2e46010c47b7e8b24a730a19f2c6e760ffe29bf09efb8aecb601",
+    "bytes": 14643,
+    "git": "??"
+   },
+   {
+    "path": "echo-agent-cli/echo-agent-app-core/src/notifications/destination.rs",
+    "sha256": "2d6b1524e20e698162ac45080108b8ad97baa8a08a4f9d81250e13f6fc577005",
+    "bytes": 26023,
+    "git": "??"
+   },
+   {
+    "path": "echo-agent-cli/echo-agent-app-core/src/notifications/mod.rs",
+    "sha256": "c94b463553639e6841df589edd8f45e2d08c57af6e9d22a9db1d6066f130a3d5",
+    "bytes": 306,
+    "git": "??"
+   },
+   {
+    "path": "echo-agent-cli/echo-agent-app-core/src/plugin_runtime/publication.rs",
+    "sha256": "e048f3ec3046a4761c5fdd10cc3989df65c6397f6816bcc015a408e3c45bc5d3",
+    "bytes": 18676,
+    "git": "M"
+   },
+   {
+    "path": "echo-agent-cli/echo-agent-app-core/src/plugin_runtime/runtime.rs",
+    "sha256": "31229305f1b0c8fcc670a00cc92a571c544166abd7b179b337b38de04ba2183a",
+    "bytes": 130619,
+    "git": "M"
+   },
+   {
+    "path": "echo-agent-cli/echo-agent-app-core/src/run_driver.rs",
+    "sha256": "f6e8dace52ed74fc29612e4420dac02791e752df153a98058297bb9e3a4b7a56",
+    "bytes": 23076,
+    "git": "M"
+   },
+   {
+    "path": "echo-agent-cli/echo-agent-app-core/src/runtime.rs",
+    "sha256": "acdbf54c31f51db556c87bf50f50c6f23eb5bb7a4d82c30d8d562e01462e17cc",
+    "bytes": 195565,
+    "git": "M"
+   },
+   {
+    "path": "echo-agent-cli/echo-agent-app-core/src/scheduler/binding.rs",
+    "sha256": "f9b5d87d9d50a0484216ccf65f806d997cd03c8c750c8a042c199bfc404a965c",
+    "bytes": 19140,
+    "git": "??"
+   },
+   {
+    "path": "echo-agent-cli/echo-agent-app-core/src/scheduler/management.rs",
+    "sha256": "e992949ec3b53827211451623f9e9a93138d4b51824942f4b76252d5ad65949c",
+    "bytes": 20653,
+    "git": "M"
+   },
+   {
+    "path": "echo-agent-cli/echo-agent-app-core/src/scheduler/mod.rs",
+    "sha256": "cec1cc9519c9b254071c314431fadfede05525088641fbf037092d3a120fe038",
+    "bytes": 5939,
+    "git": "M"
+   },
+   {
+    "path": "echo-agent-cli/echo-agent-app-core/src/scheduler/notifications.rs",
+    "sha256": "18336adccb64d9b9e41fd6bdb3f6bc544ab0662952fa054ecb3222e6d62a6f9a",
+    "bytes": 13153,
+    "git": "M"
+   },
+   {
+    "path": "echo-agent-cli/echo-agent-app-core/src/scheduler/runner.rs",
+    "sha256": "aba8845fa0315dd92f8ae167e30c82853d3986ff053de4a1a1837835b16fd701",
+    "bytes": 141097,
+    "git": "M"
+   },
+   {
+    "path": "echo-agent-cli/echo-agent-app-core/src/scheduler/runtime_binding.rs",
+    "sha256": "9e59717cb34e9ec7cb0b72e5b2f1bfcd39e9cca3d8a3135e103e323983c58247",
+    "bytes": 3785,
+    "git": "M"
+   },
+   {
+    "path": "echo-agent-cli/echo-agent-app-core/src/scheduler/service.rs",
+    "sha256": "f86cbef3da45f5e186b7bb266f4ce03695fa8f82ba5734c7c675f5d4dc4523ca",
+    "bytes": 51817,
+    "git": "??"
+   },
+   {
+    "path": "echo-agent-cli/echo-agent-app-core/src/scheduler/service_tests.rs",
+    "sha256": "51e40ddf0fa37e2d8913c4f07ef25337b1f85bcfe1bbda85062d98309750282c",
+    "bytes": 20811,
+    "git": "??"
+   },
+   {
+    "path": "echo-agent-cli/echo-agent-app-core/src/scheduler/tools.rs",
+    "sha256": "93c9b4c948513409c3d88014e3c5b231ea9ff78a0056a429df71007f66b5f8d0",
+    "bytes": 45416,
+    "git": "M"
+   },
+   {
+    "path": "echo-agent-cli/echo-agent-app-core/src/scheduler/tools/schema.rs",
+    "sha256": "b1a51910545d0c87d5e226fa7826c964618c9e901948c5307d87cd0cda2375ce",
+    "bytes": 15348,
+    "git": "??"
+   },
+   {
+    "path": "echo-agent-cli/echo-agent-app-core/src/scheduler/tools/selection.rs",
+    "sha256": "70f7354eb5626c6c66e4a35e0115936afdcd2a7d55a9b8de86fa171c4bc75ffc",
+    "bytes": 8843,
+    "git": "M"
+   },
+   {
+    "path": "echo-agent-cli/echo-agent-app-core/src/state/agent_control.rs",
+    "sha256": "bc7fcc4aa7dea193c8f9fb61500e6637bab845d86d49dfc05da815e38918ad53",
+    "bytes": 9061,
+    "git": "??"
+   },
+   {
+    "path": "echo-agent-cli/echo-agent-app-core/src/state/app_state.rs",
+    "sha256": "3d456f7a64701fad5c39be58091d18768a0ff4340db8f6d1b6487976e58c392a",
+    "bytes": 313560,
+    "git": "M"
+   },
+   {
+    "path": "echo-agent-cli/echo-agent-app-core/src/state/composition.rs",
+    "sha256": "792bc3dd747cc4a1269b875b3b89950e759a2f4cd3a692518d3f952ac91fe441",
+    "bytes": 17468,
+    "git": "??"
+   },
+   {
+    "path": "echo-agent-cli/echo-agent-app-core/src/state/content_inventory.rs",
+    "sha256": "eb1ff1c9cb032361d14f919eecac6a4535f2fdf1e1b688a40fd5407dfdef8a17",
+    "bytes": 79407,
+    "git": "??"
+   },
+   {
+    "path": "echo-agent-cli/echo-agent-app-core/src/state/content_inventory_tests.rs",
+    "sha256": "32b17c9e317fc2e4c0c54968471b14d7747e6bd1b7b7f2192ae98970f16679ce",
+    "bytes": 28456,
+    "git": "??"
+   },
+   {
+    "path": "echo-agent-cli/echo-agent-app-core/src/state/mod.rs",
+    "sha256": "72b831d20fc35105bf2a42c9acb5eaebdfe0c1ed8abc3a436b21d3dae5583294",
+    "bytes": 802,
+    "git": "M"
+   },
+   {
+    "path": "echo-agent-cli/echo-agent-app-core/src/state/shutdown.rs",
+    "sha256": "68eeff761c7cf88d643df0e02b0a2e2c1bda12053f561f40b8bb9fd81e65b5f6",
+    "bytes": 18238,
+    "git": "??"
+   },
+   {
+    "path": "echo-agent-cli/echo-agent-app-core/src/state/tests.rs",
+    "sha256": "1248d444281dde8af19f98b6ac0b1946659de0b90b4d67d9239fbdc3f1894ced",
+    "bytes": 398707,
+    "git": "M"
+   },
+   {
+    "path": "echo-agent-cli/echo-agent-app-core/src/state/transcript/conversation.rs",
+    "sha256": "6a1eba4e864c22d3993a39c0cffdd1dace4fe9049f6a41c5337c88c278406ab4",
+    "bytes": 63897,
+    "git": "M"
+   },
+   {
+    "path": "echo-agent-cli/echo-agent-app-core/src/state/workspace_service.rs",
+    "sha256": "fc4dcd06cefeac73e289fa2ca520df63466261900f2e5c2edf9f8f7b2cbd02ba",
+    "bytes": 39146,
+    "git": "??"
+   },
+   {
+    "path": "echo-agent-cli/echo-agent-app-core/src/stream_storage_tests.rs",
+    "sha256": "2279b12b6a419dedfdfd4fc611509aaef1cd256cbd86df8c6fbdcd4c7bc77dd0",
+    "bytes": 45219,
+    "git": "M"
+   },
+   {
+    "path": "echo-agent-cli/echo-agent-app-core/src/tasks/service.rs",
+    "sha256": "6758e1112f5f8de728eb32ae70258328eefccc9d6ade9ad5d56dfee8ca7af0a0",
+    "bytes": 48200,
+    "git": "M"
+   },
+   {
+    "path": "echo-agent-cli/echo-agent-app-core/src/tasks/task_runtime/agent_invocation_store.rs",
+    "sha256": "d82923911fa49d4cde244178c7688dce7bc075d35d6c6ed230ac0e31ffe15c87",
+    "bytes": 138047,
+    "git": "M"
+   },
+   {
+    "path": "echo-agent-cli/echo-agent-app-core/src/tasks/task_runtime/business_tables/authority.rs",
+    "sha256": "5a22899892a29fe3ff6aae09e0b707ed155330faeafeca6639babc31a70a07e1",
+    "bytes": 20040,
+    "git": "M"
+   },
+   {
+    "path": "echo-agent-cli/echo-agent-app-core/src/tasks/task_runtime/business_tables/mod.rs",
+    "sha256": "eea2174e495722b89659b3b9b018eccc55d644d96fc9fce5b7caeb3774909238",
+    "bytes": 8172,
+    "git": "M"
+   },
+   {
+    "path": "echo-agent-cli/echo-agent-app-core/src/tasks/task_runtime/business_tables/result_notice.rs",
+    "sha256": "ed8691e90a8a189eecbb03ace94dea732528aaea2b24d435013740651923f098",
+    "bytes": 26806,
+    "git": "??"
+   },
+   {
+    "path": "echo-agent-cli/echo-agent-app-core/src/tasks/task_runtime/business_tables/shadow.rs",
+    "sha256": "5f38389e1b43b863c8c74589726ccac48d5f99b9da23a2f450ef98a6b9d4b766",
+    "bytes": 28983,
+    "git": "M"
+   },
+   {
+    "path": "echo-agent-cli/echo-agent-app-core/src/tasks/task_runtime/business_tables/state.rs",
+    "sha256": "fe6220ce763ff21eca47d3a4017d29deeec2ddf9fa087adf74ef83de55ef6d76",
+    "bytes": 6909,
+    "git": "M"
+   },
+   {
+    "path": "echo-agent-cli/echo-agent-app-core/src/tasks/task_runtime/business_tables/store.rs",
+    "sha256": "6cb8d54be61040a415b204ab960834a132853cf1819a9e6b687e467c38af1128",
+    "bytes": 104444,
+    "git": "M"
+   },
+   {
+    "path": "echo-agent-cli/echo-agent-app-core/src/tasks/task_runtime/business_tables/tests.rs",
+    "sha256": "3e100d1e0a0ce4180cdc642938300ed09b38aaf6d3d1cf7cfb383312a6326f7e",
+    "bytes": 50824,
+    "git": "M"
+   },
+   {
+    "path": "echo-agent-cli/echo-agent-app-core/src/tasks/task_runtime/event_rebuild.rs",
+    "sha256": "b208baef6d54fce50ba8cc9eb58109cbade44f77111182d0f8adbacc1ef262d9",
+    "bytes": 68922,
+    "git": "M"
+   },
+   {
+    "path": "echo-agent-cli/echo-agent-app-core/src/tasks/task_runtime/executor/dispatch.rs",
+    "sha256": "fe303b96a95916cf9fafe292d5e16eac7f2394ab823140e577efae2466c5dbeb",
+    "bytes": 49182,
+    "git": "M"
+   },
+   {
+    "path": "echo-agent-cli/echo-agent-app-core/src/tasks/task_runtime/executor/events.rs",
+    "sha256": "01185832b14cbbefbb61c2ca2713cd095a14b20c437eff9ff19ffd31a4b3f81f",
+    "bytes": 35648,
+    "git": "M"
+   },
+   {
+    "path": "echo-agent-cli/echo-agent-app-core/src/tasks/task_runtime/executor/limits.rs",
+    "sha256": "713bec1bdc2690bcea7d561788ffa1ec19123f0d45fa5158c883809bdb3e0d72",
+    "bytes": 19406,
+    "git": "M"
+   },
+   {
+    "path": "echo-agent-cli/echo-agent-app-core/src/tasks/task_runtime/executor/run_contract_tests.rs",
+    "sha256": "f10ea6b5461a59bc2ce379cdabc2f19d598ce484bde14030b2dd05d7e145157e",
+    "bytes": 90994,
+    "git": "M"
+   },
+   {
+    "path": "echo-agent-cli/echo-agent-app-core/src/tasks/task_runtime/file_store.rs",
+    "sha256": "29535ec497effb0f6c03eb69c72efd8a4a39eec54330de6107a1bc3e3399b574",
+    "bytes": 17119,
+    "git": "M"
+   },
+   {
+    "path": "echo-agent-cli/echo-agent-app-core/src/tasks/task_runtime/register.rs",
+    "sha256": "d80604b69056782eaf8f9e74f7d3e239b654097232363b50c108556c53b2cdbf",
+    "bytes": 6722,
+    "git": "M"
+   },
+   {
+    "path": "echo-agent-cli/echo-agent-app-core/src/tasks/task_runtime/restore_validation.rs",
+    "sha256": "e8f5253a36853cd087490217ce1e35481c1fcb1aa66b812f0a13871f1df3d5fb",
+    "bytes": 12217,
+    "git": "M"
+   },
+   {
+    "path": "echo-agent-cli/echo-agent-app-core/src/tasks/task_runtime/restore_validation_tests.rs",
+    "sha256": "0e6fee913072fd86d053ac28094d9e07ba1028fe5d9ed2b204f817f765296322",
+    "bytes": 15146,
+    "git": "M"
+   },
+   {
+    "path": "echo-agent-cli/echo-agent-app-core/src/tasks/task_runtime/store/runtime.rs",
+    "sha256": "6a28db29ecde555398d1fa62602a045cec26ef47587a5c2f1041060e608554e7",
+    "bytes": 284469,
+    "git": "M"
+   },
+   {
+    "path": "echo-agent-cli/echo-agent-app-core/src/tasks/task_runtime/turn_lifecycle.rs",
+    "sha256": "1350a484a6a6ed2a5ef4ba7693d9b8cadfc72b56aaf4d23abc9a2234fedb08c8",
+    "bytes": 16172,
+    "git": "M"
+   },
+   {
+    "path": "echo-agent-cli/echo-agent-app-core/src/tasks/task_runtime/weixin_delivery.rs",
+    "sha256": "318f16d5cf4770b452baffcb281b7f8c9cd6fed348035763d8535d233f30404f",
+    "bytes": 121862,
+    "git": "M"
+   },
+   {
+    "path": "echo-agent-cli/echo-agent-app-core/src/tool_assembly.rs",
+    "sha256": "beaaae1daf20ac2e30ea1743f83b83e8d33c0464c9f17fafcf9fd644b608e85d",
+    "bytes": 42808,
+    "git": "??"
+   },
+   {
+    "path": "echo-agent-cli/echo-agent-app-core/src/tool_execution.rs",
+    "sha256": "6476883104796511a41af0fc33a5639c1f6b73981116c56cb19b1edad1aad50f",
+    "bytes": 252600,
+    "git": "M"
+   },
+   {
+    "path": "echo-agent-cli/echo-agent-app-core/src/weixin_cron.rs",
+    "sha256": "453cb2c7837ce6e6d36f69afe3a202398081fd689522702b03d27a30a3ea4513",
+    "bytes": 46524,
+    "git": "M"
+   },
+   {
+    "path": "echo-agent-cli/echo-agent-app-core/tests/architecture_contracts.rs",
+    "sha256": "9231cc20c57fda73e3c8e9d6e2fe0e874aab26b19c4f2649fc0f18fe86b9926a",
+    "bytes": 49471,
+    "git": "??"
+   },
+   {
+    "path": "echo-agent-cli/echo-agent-app-core/tests/architecture_queries.rs",
+    "sha256": "12953d0b6c712cef358e26683e572c0d9536ef55c6d59e715ee0f501e2215545",
+    "bytes": 16549,
+    "git": "??"
+   },
+   {
+    "path": "echo-agent-cli/echo-agent-app-core/tests/support/architecture_fixtures.rs",
+    "sha256": "cc7ec3dea5e6714ceb727c234563219e7925e86a6b2dd5b264f50a247438fbdd",
+    "bytes": 21767,
+    "git": "??"
+   },
+   {
+    "path": "echo-agent-cli/src/tauri/commands/channels.rs",
+    "sha256": "86d2012577a9a6cf131af3aa4da4d8f7d20d944b9edaad3d256089792042a0ae",
+    "bytes": 16876,
+    "git": "M"
+   },
+   {
+    "path": "echo-agent-cli/src/tauri/commands/panels.rs",
+    "sha256": "2f20365a31a977e4a1ff84d89d7316f24a1bcf5fb97dede213438770c2e5b5ec",
+    "bytes": 147713,
+    "git": "M"
+   },
+   {
+    "path": "echo-agent-cli/src/tauri/commands/scheduler.rs",
+    "sha256": "067673a2831dd559f9db7cdee80a146b5b401b3e8d010f58de85e01eea00cd51",
+    "bytes": 41553,
+    "git": "M"
+   },
+   {
+    "path": "echo-agent-cli/src/tauri/mod.rs",
+    "sha256": "8ec71a5ae9b360b9f4da91d80ebe6d7bb9eeceaf1fcfd5f568126f97c382ffc8",
+    "bytes": 24050,
+    "git": "M"
+   },
+   {
+    "path": "echo-agent-cli/web-frontend/src/api/endpoints.ts",
+    "sha256": "be8c1e92e0002e1cdc05a4424d2bd7fdcaacd69fd1fedcd0dc34aea9ea6ca115",
+    "bytes": 136155,
+    "git": "M"
+   },
+   {
+    "path": "echo-agent-cli/web-frontend/src/api/evolution-invoke-contract.test.ts",
+    "sha256": "1cff6c348b0c6d95b59c84f4cf599e1f92e46ec3a19f8d069308df08900dee37",
+    "bytes": 10486,
+    "git": "??"
+   },
+   {
+    "path": "echo-agent-cli/web-frontend/src/api/scheduler-invoke-contract.test.ts",
+    "sha256": "8641384c96000adeb34c11d63fae7c25d80a1129c789a2515b21777c48555814",
+    "bytes": 14279,
+    "git": "M"
+   },
+   {
+    "path": "echo-agent-cli/web-frontend/src/api/weixin-invoke-contract.test.ts",
+    "sha256": "d8014c8b3aaeb69aa16dfaa49d8e4b7f38f3a498c30a464306ad9205c5d8dcb0",
+    "bytes": 14810,
+    "git": "M"
+   },
+   {
+    "path": "echo-agent-cli/web-frontend/src/components/evolution/EvolutionPanel.test.tsx",
+    "sha256": "6cbca85eca9c8899fb91d8f6c1b8aba8aa743285a2255ffc63b0e322c97251a6",
+    "bytes": 40081,
+    "git": "M"
+   },
+   {
+    "path": "echo-agent-cli/web-frontend/src/components/evolution/EvolutionPanel.tsx",
+    "sha256": "07516c07eb0acdf6c32b0bbe28580cadef0a78b5252302ad5ee0dae1a13a4a8f",
+    "bytes": 50146,
+    "git": "M"
+   },
+   {
+    "path": "echo-agent-cli/web-frontend/src/components/evolution/ManagedMemorySection.test.tsx",
+    "sha256": "bfab5f4b08b61350691c7468b3eb1501b6d0f3bf12c9a2f7d5cca297083a867c",
+    "bytes": 12792,
+    "git": "M"
+   },
+   {
+    "path": "echo-agent-cli/web-frontend/src/components/evolution/ManagedMemorySection.tsx",
+    "sha256": "d9118e6991082ad6cbb4b9565410b6208633dcf517a00fc3458fddaedc077f02",
+    "bytes": 17001,
+    "git": "M"
+   },
+   {
+    "path": "echo-agent-cli/web-frontend/src/components/evolution/RuleSuggestions.tsx",
+    "sha256": "12708dc75e7221c2af4004a2cff0cc0268f86a5711f46143f5a25f96a36edeef",
+    "bytes": 5346,
+    "git": "M"
+   },
+   {
+    "path": "echo-agent-cli/web-frontend/src/components/evolution/SkillSuggestions.tsx",
+    "sha256": "6bf28e651f26768245f129805ca9410982961cf9466e39c90687596e54551a69",
+    "bytes": 7948,
+    "git": "M"
+   },
+   {
+    "path": "echo-agent-cli/web-frontend/src/components/scheduler/NotificationReceipt.tsx",
+    "sha256": "9460e930e921edc194e75dab3f3520f61fff66e889b44428cfec6855d753e99e",
+    "bytes": 5114,
+    "git": "M"
+   },
+   {
+    "path": "echo-agent-cli/web-frontend/src/components/scheduler/SchedulerHistory.test.tsx",
+    "sha256": "8ac9149e01a88eff04bffa3867cad5927d3a18aae2e014fe090ddbdb3befdeff",
+    "bytes": 19461,
+    "git": "M"
+   },
+   {
+    "path": "echo-agent-cli/web-frontend/src/components/scheduler/SchedulerHistory.tsx",
+    "sha256": "ad3f234fe3a2de41319a219c2c231d20f089344ff5591e05b98c8322615db1f7",
+    "bytes": 9110,
+    "git": "M"
+   },
+   {
+    "path": "echo-agent-cli/web-frontend/src/components/scheduler/SchedulerPanel.test.tsx",
+    "sha256": "9e674e3a7b2fd0e19718d0fb216d18e8c960dd649452c13f7576712c9c0134a6",
+    "bytes": 25259,
+    "git": "M"
+   },
+   {
+    "path": "echo-agent-cli/web-frontend/src/components/scheduler/SchedulerPanel.tsx",
+    "sha256": "4a9779321ba22b1ccb8e8f9fc8554876edc27a4f45be17f5bce071139bdc0d25",
+    "bytes": 39951,
+    "git": "M"
+   },
+   {
+    "path": "echo-agent-cli/web-frontend/src/components/scheduler/WeixinNotification.test.tsx",
+    "sha256": "b2dd557afd53c46763f2af88d980e3589592933fcf388b8936bd2aee8bd47d7d",
+    "bytes": 24514,
+    "git": "M"
+   },
+   {
+    "path": "echo-agent-cli/web-frontend/src/components/scheduler/WeixinNotification.tsx",
+    "sha256": "eb56cc317ce4f0f4de29793919042712eb7dda135acf66bfcf761f59c65ab1f5",
+    "bytes": 12498,
+    "git": "M"
+   },
+   {
+    "path": "echo-agent-cli/web-frontend/src/types/api.ts",
+    "sha256": "8533f9448d01269078587222dd690bb20cf1b7f00709072d90bee0b1ce065287",
+    "bytes": 53232,
+    "git": "M"
+   },
+   {
+    "path": "echo-agent/docs/adr/0123-scheduler-contract.md",
+    "sha256": "15ad021f3b1f8b9ae8b3cfd07f77998c708ce12deac1edb7409d795989477d96",
+    "bytes": 8369,
+    "git": "??"
+   },
+   {
+    "path": "echo-agent/docs/adr/0124-notification-outcomes.md",
+    "sha256": "0df9dd811636d5b23db8347a36cb3021eec2ebe9f092549c225de749b8743ab3",
+    "bytes": 6613,
+    "git": "??"
+   },
+   {
+    "path": "echo-agent/docs/adr/0125-content-pool-inventory.md",
+    "sha256": "4d89f004ea434b4f96b21454e193e4010ddf5a0bf5f26551fd3eda830790972f",
+    "bytes": 7124,
+    "git": "??"
+   },
+   {
+    "path": "echo-agent/docs/zh/15-im-channels.md",
+    "sha256": "3690dd06d66e0cfad400c651624852725b0d4619b7b3f3bfd35d430b73ce9721",
+    "bytes": 40083,
+    "git": "M"
+   },
+   {
+    "path": "echo-agent/docs/zh/29-long-running-tasks.md",
+    "sha256": "ba0bcb3a2b11d1e468b376c8b3a40c14bf96bddac99c9774a17262ca38ac40f3",
+    "bytes": 18948,
+    "git": "M"
+   },
+   {
+    "path": "echo-agent/echo-agent-learning/examples/demo38_im_channels.rs",
+    "sha256": "2a0df39dd842e28385fa9679c175723ba00ad878260b8b4092bd3ecea046a844",
+    "bytes": 4952,
+    "git": "M"
+   },
+   {
+    "path": "echo-agent/echo-agent-learning/examples/demo70_scheduler.rs",
+    "sha256": "774268e373a6e2260b4b9fc031cb058faca124c13758d152e6814aeb28663662",
+    "bytes": 7639,
+    "git": "M"
+   },
+   {
+    "path": "echo-agent/echo-core/src/tools/mod.rs",
+    "sha256": "457e3ff7fa2c24063ef6daa3ad6614d4ad8949caf3167028d3dd8c93c32ee27f",
+    "bytes": 98654,
+    "git": "M"
+   },
+   {
+    "path": "echo-agent/echo-execution/src/tools.rs",
+    "sha256": "02d97f07827294e4740d89ca16f6b2329ec90b750e4501bb371f55fe181a5cc4",
+    "bytes": 224685,
+    "git": "M"
+   },
+   {
+    "path": "echo-agent/echo-integration/src/channels/channels/dingtalk/notification.rs",
+    "sha256": "eaa5635170ce8b7bcae50085761d4d92ef6972ee38b6016eb340508b6699bbc9",
+    "bytes": 15160,
+    "git": "M"
+   },
+   {
+    "path": "echo-agent/echo-integration/src/channels/channels/feishu/channel.rs",
+    "sha256": "9554e835d9c22e842b4372a70dfad72484a51cf8d441e708c5e9b231a08070b9",
+    "bytes": 36510,
+    "git": "M"
+   },
+   {
+    "path": "echo-agent/echo-integration/src/channels/channels/mod.rs",
+    "sha256": "9eba7ac11536e7c3c585d9e0cd294b72e956db791ca8477bb582c4cac664792a",
+    "bytes": 33324,
+    "git": "M"
+   },
+   {
+    "path": "echo-agent/echo-integration/src/channels/channels/qq/channel.rs",
+    "sha256": "3a3bf86161d85c2777e547d8f611cbe645462d01cc29df085160e2de59b0c8f5",
+    "bytes": 23397,
+    "git": "M"
+   },
+   {
+    "path": "echo-agent/echo-integration/src/channels/channels/wecom/mod.rs",
+    "sha256": "8b247401500f33e9a18f65ef037948cc92309023aa1a139d4efe637a8f18dba8",
+    "bytes": 17088,
+    "git": "M"
+   },
+   {
+    "path": "echo-agent/echo-integration/src/channels/channels/weixin/channel.rs",
+    "sha256": "03dadfcc5aedc0005a54f8f589a432af4e01d0ef2b651b982efd490ac6c88117",
+    "bytes": 114969,
+    "git": "M"
+   },
+   {
+    "path": "echo-agent/echo-integration/src/channels/manager.rs",
+    "sha256": "b73fb1d0ee489ac1bfc2a55afa87062b50546cfc73b5edde3470f54758776914",
+    "bytes": 115529,
+    "git": "M"
+   },
+   {
+    "path": "echo-agent/echo-integration/src/channels/types.rs",
+    "sha256": "d3e7ecbb7fb195eea353bcd5bfc22db1a395c9455fb6c7895b47485dd26cc313",
+    "bytes": 34348,
+    "git": "M"
+   },
+   {
+    "path": "echo-agent/echo-orchestration/src/scheduler/cron_task.rs",
+    "sha256": "3f417a4461f6cb16c1594f4d428593b474b2b5be61b3195356ff176c73f8e430",
+    "bytes": 73801,
+    "git": "M"
+   },
+   {
+    "path": "echo-agent/echo-orchestration/src/scheduler/definition_sqlite.rs",
+    "sha256": "e88d9f4f9590e3694a903fae89fe9af4e7d13a9aeafcf62ea85c126e42393280",
+    "bytes": 59653,
+    "git": "??"
+   },
+   {
+    "path": "echo-agent/echo-orchestration/src/scheduler/mod.rs",
+    "sha256": "f0bdfe989f3af66c6349b6354fa0902f915244e10dcff8d66b9be6154c0f89bf",
+    "bytes": 3169,
+    "git": "M"
+   },
+   {
+    "path": "echo-agent/echo-orchestration/src/scheduler/runner.rs",
+    "sha256": "e1f2b79fb2a3f63e486905e4acbff8f4719169591fca4d544bc5bac194ec51c8",
+    "bytes": 203899,
+    "git": "M"
+   },
+   {
+    "path": "echo-agent/echo-orchestration/src/scheduler/schedule_sqlite.rs",
+    "sha256": "567954e79dabc209ae7928ddaacc14ad2b502dec576fb8e24fec4272208b4cae",
+    "bytes": 70164,
+    "git": "M"
+   },
+   {
+    "path": "echo-agent/echo-orchestration/src/scheduler/schedule_store.rs",
+    "sha256": "7d234833ce62ae2b0602e46aea4aca27676c1f50d6b7d4db352c13d1ad8ae357",
+    "bytes": 50469,
+    "git": "M"
+   },
+   {
+    "path": "echo-agent/echo-orchestration/src/scheduler/timezone.rs",
+    "sha256": "a2e8a034635a3c6a883e682c39f5161ae25b149cec47def75483c76a8211dc4a",
+    "bytes": 31537,
+    "git": "??"
+   },
+   {
+    "path": "echo-agent/echo-state/src/memory/sqlite_store.rs",
+    "sha256": "f0eb38ee351e4057fdad55b2f3f6d172b9240bea84129ad0fe48bfa9c5f63f28",
+    "bytes": 201199,
+    "git": "M"
+   },
+   {
+    "path": "echo-agent/echo-state/src/sqlite/content_inventory.rs",
+    "sha256": "0b7828e3ba191900b82e8226930e6a7c08acd09349747142617db02db1723ea2",
+    "bytes": 124484,
+    "git": "??"
+   },
+   {
+    "path": "echo-agent/echo-state/src/sqlite/mod.rs",
+    "sha256": "59868247abbd6be4a5a27c90e75e48195d7654667f4e0618abf29c536ed4f3ab",
+    "bytes": 2397,
+    "git": "M"
+   },
+   {
+    "path": "echo-agent/tests/channel_receipt_contract.rs",
+    "sha256": "ca97cea38c34263d7fe27527d9efbee22a278896fb24d00553cf05abcc3b8a1d",
+    "bytes": 5755,
+    "git": "??"
+   },
+   {
+    "path": "echo-agent/tests/scheduler_contract.rs",
+    "sha256": "035bb938fb2c17f2b4bab8280e1855c2da522eeacc1dc773a915875131ad57bc",
+    "bytes": 6065,
+    "git": "??"
+   },
+   {
+    "path": "echo-agent/tests/scheduler_sqlite_facade.rs",
+    "sha256": "483477fe892bfff2ce07ca88310a4ebf2e5c6fc36a335f1a2f188c288eab65b1",
+    "bytes": 6800,
+    "git": "M"
+   }
+  ]
+ },
+ "key_files": [
+  {
+   "path": "echo-agent-cli/echo-agent-app-core/src/runtime.rs",
+   "sha256": "acdbf54c31f51db556c87bf50f50c6f23eb5bb7a4d82c30d8d562e01462e17cc",
+   "lines": 4694,
+   "origin": "06d",
+   "role": "ApplicationServices::compose 真实组合根、门序与 fail-closed rollback"
+  },
+  {
+   "path": "echo-agent-cli/echo-agent-app-core/src/state/app_state.rs",
+   "sha256": "3d456f7a64701fad5c39be58091d18768a0ff4340db8f6d1b6487976e58c392a",
+   "lines": 7480,
+   "origin": "06b/06d",
+   "role": "start_scheduler_and_task_service 唯一入口；register_scheduler_tools 委派 + Result"
+  },
+  {
+   "path": "echo-agent-cli/echo-agent-app-core/src/state/workspace_service.rs",
+   "sha256": "fc4dcd06cefeac73e289fa2ca520df63466261900f2e5c2edf9f8f7b2cbd02ba",
+   "lines": 928,
+   "origin": "06b/06d",
+   "role": "C01 capture_scope / ScopeCoordinate / ExpectedScope；workspace 作用域访问"
+  },
+  {
+   "path": "echo-agent-cli/echo-agent-app-core/src/state/composition.rs",
+   "sha256": "792bc3dd747cc4a1269b875b3b89950e759a2f4cd3a692518d3f952ac91fe441",
+   "lines": 381,
+   "origin": "06b",
+   "role": "AppState::from_shared 组合体（GlobalDatabaseHoldings.open）"
+  },
+  {
+   "path": "echo-agent-cli/echo-agent-app-core/src/state/shutdown.rs",
+   "sha256": "68eeff761c7cf88d643df0e02b0a2e2c1bda12053f561f40b8bb9fd81e65b5f6",
+   "lines": 459,
+   "origin": "06d",
+   "role": "两阶段退出 begin_application_shutdown / join_application_lifecycle"
+  },
+  {
+   "path": "echo-agent-cli/echo-agent-app-core/src/state/agent_control.rs",
+   "sha256": "bc7fcc4aa7dea193c8f9fb61500e6637bab845d86d49dfc05da815e38918ad53",
+   "lines": 237,
+   "origin": "06d",
+   "role": "agent_control 工具安装 + 启动回执（双侧弱引用 + global 非 Failed）"
+  },
+  {
+   "path": "echo-agent-cli/echo-agent-app-core/src/state/mod.rs",
+   "sha256": "72b831d20fc35105bf2a42c9acb5eaebdfe0c1ed8abc3a436b21d3dae5583294",
+   "lines": 27,
+   "origin": "06b/06d",
+   "role": "state 子模块声明（composition/workspace_service/shutdown/agent_control/content_inventory）"
+  },
+  {
+   "path": "echo-agent-cli/echo-agent-app-core/src/state/tests.rs",
+   "sha256": "1248d444281dde8af19f98b6ac0b1946659de0b90b4d67d9239fbdc3f1894ced",
+   "lines": 9917,
+   "origin": "06d",
+   "role": "start_scheduler_and_task_service() 无参适配（1 行）"
+  },
+  {
+   "path": "echo-agent-cli/echo-agent-app-core/src/state/content_inventory.rs",
+   "sha256": "eb1ff1c9cb032361d14f919eecac6a4535f2fdf1e1b688a40fd5407dfdef8a17",
+   "lines": 2200,
+   "origin": "08b",
+   "role": "C10 格式 11 只读内容盘点（无生产调用者、无删除 API）"
+  },
+  {
+   "path": "echo-agent-cli/echo-agent-app-core/src/application_backup.rs",
+   "sha256": "552dd3a0e879e6d045b6b7e9f1e945f657c10bf4c8c1d022db86371bc68af9cf",
+   "lines": 5575,
+   "origin": "08d",
+   "role": "C10/C11 备份-恢复-再备份；manifest v1 读 / v2 写"
+  },
+  {
+   "path": "echo-agent-cli/echo-agent-app-core/src/lib.rs",
+   "sha256": "da8877a95ac6fe1b3ce2e02ff95bf7b9b57e70ae4e3bfad1ab52b49fd8424d5d",
+   "lines": 143,
+   "origin": "06a/06c/05c",
+   "role": "模块声明（tool_assembly/notifications/channel_runtime/chat_driver）与 api 门面"
+  },
+  {
+   "path": "echo-agent-cli/echo-agent-app-core/src/tool_assembly.rs",
+   "sha256": "beaaae1daf20ac2e30ea1743f83b83e8d33c0464c9f17fafcf9fd644b608e85d",
+   "lines": 1150,
+   "origin": "06a",
+   "role": "C02 install_primary_tools：identity+witness 复用、六工具安装、预算测量"
+  },
+  {
+   "path": "echo-agent-cli/echo-agent-app-core/src/agent_pool/pool.rs",
+   "sha256": "82383392389ace0249248cdb34a3920b0f2b11923f9bbc36f578d961c74abb05",
+   "lines": 2807,
+   "origin": "06a",
+   "role": "workspace primary 继承 program；ensure_primary_tool_assembly"
+  },
+  {
+   "path": "echo-agent-cli/echo-agent-app-core/src/tasks/task_runtime/register.rs",
+   "sha256": "d80604b69056782eaf8f9e74f7d3e239b654097232363b50c108556c53b2cdbf",
+   "lines": 151,
+   "origin": "06a",
+   "role": "register_run_tools_on_agent 按真实 tool_names 幂等（不重复 add）"
+  },
+  {
+   "path": "echo-agent-cli/echo-agent-app-core/src/scheduler/service.rs",
+   "sha256": "f86cbef3da45f5e186b7bb266f4ce03695fa8f82ba5734c7c675f5d4dc4523ca",
+   "lines": 1362,
+   "origin": "05b",
+   "role": "C05/C06 ScheduleService：compare_and_apply、typed 管理面、批列表"
+  },
+  {
+   "path": "echo-agent-cli/echo-agent-app-core/src/scheduler/service_tests.rs",
+   "sha256": "51e40ddf0fa37e2d8913c4f07ef25337b1f85bcfe1bbda85062d98309750282c",
+   "lines": 559,
+   "origin": "05b",
+   "role": "S 侧新测试（stale-expected 零写、query_commit、批列表）"
+  },
+  {
+   "path": "echo-agent-cli/echo-agent-app-core/src/scheduler/binding.rs",
+   "sha256": "f9b5d87d9d50a0484216ccf65f806d997cd03c8c750c8a042c199bfc404a965c",
+   "lines": 457,
+   "origin": "05b",
+   "role": "BindingAdmissionHost + host_snapshot proof；非同一事务绑定提交"
+  },
+  {
+   "path": "echo-agent-cli/echo-agent-app-core/src/scheduler/runner.rs",
+   "sha256": "aba8845fa0315dd92f8ae167e30c82853d3986ff053de4a1a1837835b16fd701",
+   "lines": 3321,
+   "origin": "05b/05e",
+   "role": "Runner 构造（new_with_sqlite_definitions）、恢复与通知 e2e"
+  },
+  {
+   "path": "echo-agent-cli/echo-agent-app-core/src/scheduler/tools.rs",
+   "sha256": "93c9b4c948513409c3d88014e3c5b231ea9ff78a0056a429df71007f66b5f8d0",
+   "lines": 1201,
+   "origin": "05b",
+   "role": "六个 scheduler_* 工具（统一走 ScheduleService）"
+  },
+  {
+   "path": "echo-agent-cli/echo-agent-app-core/src/scheduler/tools/schema.rs",
+   "sha256": "b1a51910545d0c87d5e226fa7826c964618c9e901948c5307d87cd0cda2375ce",
+   "lines": 372,
+   "origin": "05b",
+   "role": "输入 schema（ExpectedDefinition）"
+  },
+  {
+   "path": "echo-agent-cli/echo-agent-app-core/src/scheduler/notifications.rs",
+   "sha256": "18336adccb64d9b9e41fd6bdb3f6bc544ab0662952fa054ecb3222e6d62a6f9a",
+   "lines": 384,
+   "origin": "05b",
+   "role": "绑定摘要 / notification configuration 入口"
+  },
+  {
+   "path": "echo-agent-cli/echo-agent-app-core/src/scheduler/mod.rs",
+   "sha256": "cec1cc9519c9b254071c314431fadfede05525088641fbf037092d3a120fe038",
+   "lines": 142,
+   "origin": "05b",
+   "role": "调度模块公开出口（ScheduleService/TaskSnapshot/SqliteCronDefinitionStore 等）"
+  },
+  {
+   "path": "echo-agent-cli/echo-agent-app-core/src/channel_runtime.rs",
+   "sha256": "868e2499fcab2623d9da4d799c637cc5d0f6b17ae370aecb245109a67db5b8fc",
+   "lines": 692,
+   "origin": "06c",
+   "role": "渠道运行时拆分 root（兼容 import 按 cfg(test) 拆分）"
+  },
+  {
+   "path": "echo-agent-cli/echo-agent-app-core/src/channel_runtime/ingress.rs",
+   "sha256": "32085ddee59651a2fb61c5154979d976e073385d09be91e2c93aff5c9c665f7e",
+   "lines": 762,
+   "origin": "06c",
+   "role": "C01 唯一真实 capture_scope 消费者（capture/revalidate）"
+  },
+  {
+   "path": "echo-agent-cli/echo-agent-app-core/src/channel_runtime/lifecycle.rs",
+   "sha256": "3c765f0434d862d573041bb5b67f6d35d4297e6ca292a94302e3fce7566a140c",
+   "lines": 916,
+   "origin": "06c/05c",
+   "role": "准入许可 + 发送租约；SendEvidence 生成"
+  },
+  {
+   "path": "echo-agent-cli/echo-agent-app-core/src/chat_driver.rs",
+   "sha256": "5f00b13368520f2f0b91e5d0e3ab4f839c2d2f70dabaa69de99114c7cd46a3cd",
+   "lines": 7046,
+   "origin": "07a",
+   "role": "chat_driver 拆分 root（保留 re-export）"
+  },
+  {
+   "path": "echo-agent-cli/echo-agent-app-core/src/chat_driver/preparation.rs",
+   "sha256": "aa455fb5eac1cb9dcbcc1f71530841cff119956c2735b10713cc22cf1ad16149",
+   "lines": 1000,
+   "origin": "07a",
+   "role": "ChatDriver 准备阶段（scope/mode/tools 冻结）"
+  },
+  {
+   "path": "echo-agent-cli/echo-agent-app-core/src/chat_event_log/journal.rs",
+   "sha256": "739ea37f5966ecd438fd678c48233947bec9f1af8b0d3664e73befbaef285712",
+   "lines": 4209,
+   "origin": "07b",
+   "role": "C08 append FROZEN head / range snapshot / 读代次"
+  },
+  {
+   "path": "echo-agent-cli/echo-agent-app-core/src/chat_event_log/chat_event_store.rs",
+   "sha256": "e3f1fcadcd883357007522eb1fa8b1fb6be7f779732c5621c9765186a958387c",
+   "lines": 3393,
+   "origin": "07b",
+   "role": "C08 权威事件表、range read、head/tail 守卫"
+  },
+  {
+   "path": "echo-agent-cli/echo-agent-app-core/src/evolution/skill_lifecycle.rs",
+   "sha256": "90cd24fd830b720f2b36228b3cfff604068bfaf75d8497fe6eb38ad790eaaba0",
+   "lines": 1574,
+   "origin": "08a",
+   "role": "C09 技能候选/草稿/激活；ReviewedSkillDraft + 幂等 receipt"
+  },
+  {
+   "path": "echo-agent-cli/echo-agent-app-core/src/evolution/projection.rs",
+   "sha256": "a651f5d2c1d553b77fd1561924af25f96323a9c910d79dacc25b3b9458e595cf",
+   "lines": 785,
+   "origin": "08a",
+   "role": "规则/热记忆投影与 settlement"
+  },
+  {
+   "path": "echo-agent-cli/echo-agent-app-core/src/evolution/review_integration.rs",
+   "sha256": "3edfd6ab2c34970e1d4f2441a4bb5781defa1084962c2a85db32ff9a47f1e8c2",
+   "lines": 4893,
+   "origin": "08a",
+   "role": "ReviewIntegration 门面 + re-export（原 55 测试名保留）"
+  },
+  {
+   "path": "echo-agent-cli/echo-agent-app-core/src/notifications/delivery.rs",
+   "sha256": "e4541874543f2e46010c47b7e8b24a730a19f2c6e760ffe29bf09efb8aecb601",
+   "lines": 369,
+   "origin": "05c",
+   "role": "C07 SendEvidence / AttemptReceipt / 四态结算（未接 F2 OutboundReceipt）"
+  },
+  {
+   "path": "echo-agent-cli/echo-agent-app-core/src/notifications/destination.rs",
+   "sha256": "2d6b1524e20e698162ac45080108b8ad97baa8a08a4f9d81250e13f6fc577005",
+   "lines": 661,
+   "origin": "05c",
+   "role": "C07 FrozenDestination 五渠道归一 + 旧字节金样"
+  },
+  {
+   "path": "echo-agent-cli/echo-agent-app-core/src/tasks/task_runtime/weixin_delivery.rs",
+   "sha256": "318f16d5cf4770b452baffcb281b7f8c9cd6fed348035763d8535d233f30404f",
+   "lines": 2928,
+   "origin": "05c/05e",
+   "role": "通知义务/恢复；终态 result notice 恢复"
+  },
+  {
+   "path": "echo-agent-cli/echo-agent-app-core/src/tasks/task_runtime/business_tables/result_notice.rs",
+   "sha256": "ed8691e90a8a189eecbb03ace94dea732528aaea2b24d435013740651923f098",
+   "lines": 661,
+   "origin": "05e",
+   "role": "终态 result_notice 同事务写入（Completed/Failed 各一次）"
+  },
+  {
+   "path": "echo-agent-cli/echo-agent-app-core/src/tasks/task_runtime/agent_invocation_store.rs",
+   "sha256": "d82923911fa49d4cde244178c7688dce7bc075d35d6c6ed230ac0e31ffe15c87",
+   "lines": 3343,
+   "origin": "04b",
+   "role": "C04 record_call epoch/owner 守卫 + recover_interrupted_calls"
+  },
+  {
+   "path": "echo-agent-cli/echo-agent-app-core/src/tool_execution.rs",
+   "sha256": "6476883104796511a41af0fc33a5639c1f6b73981116c56cb19b1edad1aad50f",
+   "lines": 6514,
+   "origin": "07c",
+   "role": "C08 工具详情分页与失败分类"
+  },
+  {
+   "path": "echo-agent-cli/echo-agent-app-core/src/chat_resources.rs",
+   "sha256": "9c55d7c1f9e60641d2c97aeab37c8655bcc970cc7dc4873eec677d418e7b2500",
+   "lines": 2920,
+   "origin": "04c/07c",
+   "role": "C12 ChatToolExecutionScope::acquire_effect；工具明细读取"
+  },
+  {
+   "path": "echo-agent-cli/src/tauri/commands/scheduler.rs",
+   "sha256": "067673a2831dd559f9db7cdee80a146b5b401b3e8d010f58de85e01eea00cd51",
+   "lines": 1116,
+   "origin": "05d",
+   "role": "C05/C06 U 侧：8 条调度路由全部经 ScheduleService；精确版本解析"
+  },
+  {
+   "path": "echo-agent-cli/src/tauri/commands/channels.rs",
+   "sha256": "86d2012577a9a6cf131af3aa4da4d8f7d20d944b9edaad3d256089792042a0ae",
+   "lines": 518,
+   "origin": "05d",
+   "role": "C06 绑定路由带 expected_version 预核"
+  },
+  {
+   "path": "echo-agent-cli/src/tauri/commands/panels.rs",
+   "sha256": "2f20365a31a977e4a1ff84d89d7316f24a1bcf5fb97dede213438770c2e5b5ec",
+   "lines": 3945,
+   "origin": "07d",
+   "role": "C09 U 侧 scoped evolution：scope/witness 预核、skill draft、projection 重试"
+  },
+  {
+   "path": "echo-agent-cli/src/tauri/mod.rs",
+   "sha256": "8ec71a5ae9b360b9f4da91d80ebe6d7bb9eeceaf1fcfd5f568126f97c382ffc8",
+   "lines": 480,
+   "origin": "07d",
+   "role": "新增 3 条命令注册（list_skill_drafts / activate_reviewed_skill_draft / settle_evolution_memory_projection）"
+  },
+  {
+   "path": "echo-agent-cli/web-frontend/src/api/endpoints.ts",
+   "sha256": "be8c1e92e0002e1cdc05a4424d2bd7fdcaacd69fd1fedcd0dc34aea9ea6ca115",
+   "lines": 4260,
+   "origin": "05d/07d",
+   "role": "调度/进化 API 调用与 witness 协调（additive）"
+  },
+  {
+   "path": "echo-agent-cli/web-frontend/src/types/api.ts",
+   "sha256": "8533f9448d01269078587222dd690bb20cf1b7f00709072d90bee0b1ce065287",
+   "lines": 1872,
+   "origin": "07d",
+   "role": "新增 hand-written TS 类型（additive，未改 generated/）"
+  },
+  {
+   "path": "echo-agent-cli/web-frontend/src/components/evolution/EvolutionPanel.tsx",
+   "sha256": "07516c07eb0acdf6c32b0bbe28580cadef0a78b5252302ad5ee0dae1a13a4a8f",
+   "lines": 1240,
+   "origin": "07d",
+   "role": "C09 scope + witness 消费；unknown 回读；projection 重试"
+  },
+  {
+   "path": "echo-agent-cli/web-frontend/src/components/scheduler/SchedulerPanel.tsx",
+   "sha256": "4a9779321ba22b1ccb8e8f9fc8554876edc27a4f45be17f5bce071139bdc0d25",
+   "lines": 1015,
+   "origin": "05d",
+   "role": "C05/C06 版本化调度 UI（typed spec、四类状态）"
+  },
+  {
+   "path": "echo-agent/echo-orchestration/src/scheduler/definition_sqlite.rs",
+   "sha256": "e88d9f4f9590e3694a903fae89fe9af4e7d13a9aeafcf62ea85c126e42393280",
+   "lines": 1537,
+   "origin": "05a",
+   "role": "C05/C06 compare_and_apply + ExpectedDefinition + ScheduleAdmissionHost"
+  },
+  {
+   "path": "echo-agent/echo-orchestration/src/scheduler/timezone.rs",
+   "sha256": "a2e8a034635a3c6a883e682c39f5161ae25b149cec47def75483c76a8211dc4a",
+   "lines": 839,
+   "origin": "05a",
+   "role": "C05 timezone/preview（local/UTC/固定偏移）"
+  },
+  {
+   "path": "echo-agent/echo-orchestration/src/scheduler/runner.rs",
+   "sha256": "e1f2b79fb2a3f63e486905e4acbff8f4719169591fca4d544bc5bac194ec51c8",
+   "lines": 4993,
+   "origin": "05a",
+   "role": "SchedulerRunner / occurrence admission / history"
+  },
+  {
+   "path": "echo-agent/echo-orchestration/src/scheduler/schedule_sqlite.rs",
+   "sha256": "567954e79dabc209ae7928ddaacc14ad2b502dec576fb8e24fec4272208b4cae",
+   "lines": 1662,
+   "origin": "05a",
+   "role": "schedule DDL / occurrence claim 唯一写入口"
+  },
+  {
+   "path": "echo-agent/echo-orchestration/src/scheduler/mod.rs",
+   "sha256": "f0bdfe989f3af66c6349b6354fa0902f915244e10dcff8d66b9be6154c0f89bf",
+   "lines": 76,
+   "origin": "05a",
+   "role": "框架调度公开重导出（定义/时区/契约）"
+  },
+  {
+   "path": "echo-agent/echo-state/src/sqlite/content_inventory.rs",
+   "sha256": "0b7828e3ba191900b82e8226930e6a7c08acd09349747142617db02db1723ea2",
+   "lines": 3168,
+   "origin": "08c",
+   "role": "C10 框架 visit / VerifiedSnapshot（app 侧尚未消费）"
+  },
+  {
+   "path": "echo-agent/echo-state/src/sqlite/mod.rs",
+   "sha256": "59868247abbd6be4a5a27c90e75e48195d7654667f4e0618abf29c536ed4f3ab",
+   "lines": 52,
+   "origin": "08c",
+   "role": "框架 sqlite 模块导出（content_inventory）"
+  },
+  {
+   "path": "echo-agent/echo-integration/src/channels/types.rs",
+   "sha256": "d3e7ecbb7fb195eea353bcd5bfc22db1a395c9455fb6c7895b47485dd26cc313",
+   "lines": 1017,
+   "origin": "05a",
+   "role": "C07 OutboundReceipt / SendPhase / SafeReason（app 侧 0 引用）"
+  },
+  {
+   "path": "echo-agent/echo-core/src/tools/mod.rs",
+   "sha256": "457e3ff7fa2c24063ef6daa3ad6614d4ad8949caf3167028d3dd8c93c32ee27f",
+   "lines": 2585,
+   "origin": "04c",
+   "role": "C12 ToolExecutionScope 合同"
+  },
+  {
+   "path": "echo-agent/echo-execution/src/tools.rs",
+   "sha256": "02d97f07827294e4740d89ca16f6b2329ec90b750e4501bb371f55fe181a5cc4",
+   "lines": 5902,
+   "origin": "04c",
+   "role": "C12 acquire_effect 真实实现"
+  },
+  {
+   "path": "echo-agent/echo-integration/src/channels/manager.rs",
+   "sha256": "b73fb1d0ee489ac1bfc2a55afa87062b50546cfc73b5edde3470f54758776914",
+   "lines": 3100,
+   "origin": "05a",
+   "role": "C07 渠道 manager 观测/回执接线"
+  },
+  {
+   "path": "echo-agent/echo-integration/src/channels/channels/dingtalk/notification.rs",
+   "sha256": "eaa5635170ce8b7bcae50085761d4d92ef6972ee38b6016eb340508b6699bbc9",
+   "lines": 393,
+   "origin": "05a",
+   "role": "C07 notify_text_observed / OutboundReceipt 生产者"
+  }
+ ],
+ "contracts": [
+  {
+   "id": "C01",
+   "title": "原始执行作用域",
+   "status": "partial",
+   "producer": [
+    "echo-agent-cli/echo-agent-app-core/src/state/workspace_service.rs::capture_scope (L887)、ScopeCoordinate、ExpectedScope、ScopeAccessError",
+    "AppState::chat_runtime_for_scope / workspace_control_for_generation（原租约入口）"
+   ],
+   "consumers": [
+    "channel_runtime/ingress.rs::ChannelBoundScope::capture/revalidate (L58/L86) — capture_scope 唯一真实消费者",
+    "chat_runtime_for_scope / workspace_control_for_generation 仍在 channel_runtime、scheduler/runtime_binding、hitl/execution、manual_compression、tool_assembly 等入口使用"
+   ],
+   "evidence": [
+    "state::workspace_service::tests::scope_access_errors_keep_canonical_codes",
+    "state::workspace_service::tests::scope_coordinate_keeps_persistent_coordinate_distinct_from_view_token",
+    "state::workspace_transition_tests::captured_runtime_keeps_chat_input_artifacts_tools_and_trace_on_original_database",
+    "state::workspace_transition_tests::tool_read_scope_survives_focus_change_and_cancelled_waiter_without_retargeting",
+    "state::workspace_transition_tests::task_control_generation_retains_its_original_control_lease",
+    "channel_runtime::tests (97 passed, W06) / channel_runtime::management (19/73 等)"
+   ],
+   "gaps": [
+    "G03"
+   ],
+   "note": "capture_scope 仅 Channel 入口消费；GUI/Tauri/scheduler/delivery/background 未切 capture_scope，ScopeEntry 其余四变体无构造点；由 workspace_control_for_generation 等显式代次校验等效兜底。C01 全入口闭合留 09a V03/V10。"
+  },
+  {
+   "id": "C02",
+   "title": "工具目录",
+   "status": "closed_targeted",
+   "producer": [
+    "tool_assembly.rs::install_primary_tools (L274)、PrimaryToolProgram、PrimaryToolBindingSlot (L115)、install_scheduler_tools_for_app (L441)",
+    "agent_pool/pool.rs::AgentPool::ensure_primary_tool_assembly / bind_primary_tool_program"
+   ],
+   "consumers": [
+    "runtime.rs:1056 AppState::register_scheduler_tools（组合根，门以前）",
+    "agent_pool/pool.rs::fork_for_workspace → ensure_primary_tool_assembly(Workspace)",
+    "tasks/task_runtime/register.rs::register_run_tools_on_agent（四项 work tools 按真实 tool_names() 幂等）",
+    "infra/resolve_subagent_model_tests：subagent 工厂不注册 primary schedule tools；readonly subagent 拒绝"
+   ],
+   "evidence": [
+    "tool_assembly::tests::primary_tool_binding_installs_six_once_for_a_real_catalog_identity",
+    "tool_assembly::tests::pooled_view_reuses_primary_schedule_registration_without_second_install",
+    "tool_assembly::tests::replaced_or_removed_tool_witness_triggers_reinstall",
+    "tool_assembly::tests::independent_primaries_each_receive_six_scheduler_tools",
+    "tool_assembly::tests::three_domain_primary_request_schema_stays_within_budget（14914 B / 3728 token chat；14228 B / 3557 token task-run；限 16000/4000）",
+    "agent_pool::tests::workspace_primary_and_pool_inherit_scheduler_tools_once_per_catalog",
+    "tasks::task_runtime::register::tests::repeated_registration_reuses_existing_work_tools_without_duplicates"
+   ],
+   "gaps": [
+    "G06",
+    "G11"
+   ],
+   "note": "定向通过不等于 V03 全矩阵（动态刷新/模型切换/真实请求录制未做）。"
+  },
+  {
+   "id": "C03",
+   "title": "运行查询与状态存储",
+   "status": "closed_targeted",
+   "producer": [
+    "04a：RunSummary 四字段投影、query_run_summaries（默认 None + SQL 覆写）、FileTaskStore 两条摘要查询、occurrence_candidates、recover_incomplete（business_tables/*, store/runtime.rs, file_store.rs, event_rebuild.rs）"
+   ],
+   "consumers": [
+    "调度 occurrence 定位 → occurrence_run_view / occurrence_candidates",
+    "Tauri 列表/历史与恢复路径（04d/05d 消费）"
+   ],
+   "evidence": [
+    "W05 04a broad 121/121（04a-08 运行；核心 6/6、扩大回归 121/121）",
+    "architecture_queries 4/4；04d C1–C6/Q1–Q4",
+    "04a 长 Run 1000 更新：run_updates=1000, full_run_updates=0, record_updates=2000, event_inserts=1000, receipt_inserts=1000, blob_delta=4000（单次采样，非性能结论）"
+   ],
+   "gaps": [
+    "G14",
+    "G17"
+   ],
+   "note": "1k/10k/100k 无关 Run 与 V05 全矩阵未跑；1000 更新只有单次采样。"
+  },
+  {
+   "id": "C04",
+   "title": "稳定子会话与一次调用",
+   "status": "closed_targeted",
+   "producer": [
+    "tasks/task_runtime/agent_invocation_store.rs::record_call（epoch/owner 守卫）、recover_interrupted_calls"
+   ],
+   "consumers": [
+    "04c/04d 的调用持久化消费者；chat_driver 子会话准入/结算；delegation_scope / ordinary_invocation_control"
+   ],
+   "evidence": [
+    "W05 04b new 6/6（含 lead 夹具 schema 顺序修复）",
+    "04b groups：agent_invocation_store 21、restore_validation 3、delegation_scope 3、scope_discovery 2、ordinary_invocation_control 2、delegation_retry 1、command_cell 5",
+    "W07 04d 13/13：architecture_contracts 6（C1–C6）、architecture_queries 4、stream_storage E1–E3 3"
+   ],
+   "gaps": [
+    "G14"
+   ],
+   "note": "V05/V10 全矩阵（真实并发/多进程/规模）未跑；04d 是合成夹具子集。"
+  },
+  {
+   "id": "C05",
+   "title": "时间与定时管理",
+   "status": "closed_targeted",
+   "producer": [
+    "echo-agent/echo-orchestration/src/scheduler/definition_sqlite.rs::compare_and_apply、ExpectedDefinition",
+    "echo-agent/echo-orchestration/src/scheduler/timezone.rs（preview/timezone）",
+    "scheduler/service.rs（ScheduleService、list_task_snapshots、typed 管理面）",
+    "scheduler/management.rs::preview_schedule、scheduler/tools.rs（六工具）"
+   ],
+   "consumers": [
+    "src/tauri/commands/scheduler.rs（8 条路由全部经 ScheduleService；精确版本解析与 refresh_required）",
+    "scheduler/tools.rs（模型六工具）；SchedulerPanel/History/WeixinNotification（05d）"
+   ],
+   "evidence": [
+    "W05 框架 1719 项通过（sqlite 609 / default 577 / integration 525 / facade 3 / scheduler_contract 3 / channel_receipt_contract 2）",
+    "W05 05b 新测试与 scheduler service tests；W07 scheduler groups（tools 16, management 5, runner 20, service_tests 7）",
+    "W07 Tauri gui check exit 0；tauri::commands::scheduler 7 passed；前端 vitest 95 passed"
+   ],
+   "gaps": [
+    "G09",
+    "G10",
+    "G14"
+   ],
+   "note": "Tauri 旧 edit(expected, edit) 路由与 read_scheduler_history 直读仍保留；query_commit 仅返回 outcome_unknown、不自动分类；V06/V09 全矩阵未跑。"
+  },
+  {
+   "id": "C06",
+   "title": "收件目标与定义变更",
+   "status": "partial",
+   "producer": [
+    "scheduler/service.rs::configure_notification / configure_created / configure_legacy_notification",
+    "scheduler/notifications.rs（绑定摘要/配置入口）",
+    "scheduler/binding.rs::BindingAdmissionHost、snapshot_admission、freeze_from_host_snapshot"
+   ],
+   "consumers": [
+    "src/tauri/commands/channels.rs（expected_version 预核）",
+    "scheduler/runner.rs + weixin_cron.rs（host_snapshot 校验与冻结目标）",
+    "05e 终态通知恢复；06c 渠道 owner"
+   ],
+   "evidence": [
+    "W05 05b new：scheduler::binding 4 + service_tests 4；W06 05b new 3",
+    "W07 05e 9/9 + w07-groups 21/20/7；W07 Tauri 7 passed；05d 前端 95 passed",
+    "scheduler::service_tests::update_schedule_with_stale_expected_writes_nothing",
+    "scheduler::binding::tests::host_snapshot_round_trips_and_rejects_unknown_fields",
+    "scheduler::service_tests::admitted_manual_before_first_run_blocks_clear_and_rebind",
+    "scheduler::service_tests::old_slot_without_run_never_uses_later_target_or_reopened_owner"
+   ],
+   "gaps": [
+    "G02"
+   ],
+   "note": "C06 的 compare_and_apply「定义+接收人版本+启停同一事务」未成立：无 binding_revision/同库绑定表，绑定仍在 YAML（事务外）；复合编辑继续 non_atomic_update；Q1=B 已由 lead 裁定。"
+  },
+  {
+   "id": "C07",
+   "title": "通知义务、发送和回执",
+   "status": "partial",
+   "producer": [
+    "notifications/destination.rs::FrozenDestination（五渠道归一、旧字节金样）",
+    "notifications/delivery.rs::SendEvidence / AttemptReceipt / AttemptResult / SettlementPlan",
+    "tasks/task_runtime/weixin_delivery.rs（义务/恢复）、business_tables/result_notice.rs（终态义务）"
+   ],
+   "consumers": [
+    "channel_runtime/lifecycle.rs（租约→配置/账号→发送→观察）",
+    "weixin_cron.rs::send_attempt、scheduler/runner.rs",
+    "05e 终态通知恢复"
+   ],
+   "evidence": [
+    "W05 05c new 6/6（notifications::destination 3 + notifications::delivery 3）",
+    "W05 channel_receipt_contract 2；W07 05e 9/9；W08 组回归 weixin_delivery 21 / chat_event_log 等",
+    "W06 06c channel_runtime 97 + management 19 + lifecycle 6 + original 3 + reflection 1 + native 29",
+    "notifications::delivery::tests::settlement_separates_not_sent_rejected_accepted_unknown",
+    "notifications::destination::tests::legacy_weixin_serialization_goldens_cover_all_five_channels"
+   ],
+   "gaps": [
+    "G04"
+   ],
+   "note": "四态映射/金样已测；F2 的 OutboundReceipt/notify_text_observed 未被 app 消费；飞书/QQ 细粒度证据缺失；platform_code/message_id 不落库；真实渠道/账号未验。"
+  },
+  {
+   "id": "C08",
+   "title": "消息、窗口和工具历史",
+   "status": "partial",
+   "producer": [
+    "chat_event_log/journal.rs（append / 单快照窗口读）、chat_event_store.rs、retention.rs",
+    "tool_execution.rs（详情分页）、chat_resources.rs（原作用域保存/工具明细）",
+    "chat_driver/preparation.rs + settlement.rs"
+   ],
+   "consumers": [
+    "Tauri 会话历史 / replay / 对话页（U）",
+    "chat_driver、transcript、executor 工具结果保存"
+   ],
+   "evidence": [
+    "W08 07b 11/11 + 07c 6/6；chat_event_log 202（2 ignored）、state::transcript 9、tool_execution 43、chat_resources 20",
+    "chat_event_log::range_snapshot_tests::replay_window_reports_frozen_head_and_uses_it_as_upper_bound",
+    "chat_event_log::retention_tests::prune_conversation_retention_is_one_transaction_and_returns_floor",
+    "chat_event_log::read_generation_tests::read_only_authority_open_does_not_create_a_missing_scope_generation",
+    "state::transcript::conversation::slice_tests::slice_equivalence_keeps_one_body_for_1_100_1000_10000_blocks"
+   ],
+   "gaps": [
+    "G08",
+    "G14"
+   ],
+   "note": "G3 replay cursor 不绑 generation 未改（U 侧建议）；G5 删除后迟到 append 未改；G2 导入已确认回复 DB 位保持 0（显示走 import witness，搜索被排除）；V12 全矩阵未跑。"
+  },
+  {
+   "id": "C09",
+   "title": "建议与受审变更",
+   "status": "partial",
+   "producer": [
+    "evolution/skill_lifecycle.rs（ReviewedSkillDraft、activate_reviewed_skill、SkillLifecycleReceipt）",
+    "evolution/projection.rs（规则/热记忆投影 settlement）、evolution/review_integration.rs、extension_control/service.rs::publish_reviewed_curated_skill",
+    "src/tauri/commands/panels.rs（scoped evolution + evidence witness 预核 + 3 条新命令）"
+   ],
+   "consumers": [
+    "web-frontend EvolutionPanel / ManagedMemorySection / SkillSuggestions / endpoints.ts",
+    "Tauri panels command 消费；rule 03f 既有入口"
+   ],
+   "evidence": [
+    "W07 04d 13/13 + W08 07d：vitest 54/54、回归 310、endpoints 36；Tauri panels 30 passed（含 9 条 evolution_scope_tests）",
+    "W06 evolution 103、extension_control 34；W08 07d 新 11 条 vitest case",
+    "evolution::skill_lifecycle::tests::skill_activation_retry_is_idempotent_and_reports_receipt",
+    "evolution::skill_lifecycle::tests::skill_activation_preserves_manually_edited_active_file",
+    "W05 04d 之前 03f rule promotion 证据（沿用）"
+   ],
+   "gaps": [
+    "G01",
+    "G07",
+    "G12",
+    "G18"
+   ],
+   "note": "C09 字面「在原变更事务边界重读比对」未完全满足：evidence expected revision/fingerprint 只在 Tauri 预核，store accept/undo 仍只收 candidate_id（TOCTOU）。规则/技能 reviewed 路径有摘要校验，但 generate_skill_draft 摘要同样只在 Tauri 预核。"
+  },
+  {
+   "id": "C10",
+   "title": "内容与备份",
+   "status": "partial",
+   "producer": [
+    "state/content_inventory.rs（08b 只读盘点）、echo-state/src/sqlite/content_inventory.rs（08c visit/VerifiedSnapshot）",
+    "application_backup.rs（08d 备份/恢复/再备份）"
+   ],
+   "consumers": [
+    "src/tauri/commands/application_backup.rs（用户可见备份/恢复命令）",
+    "content_inventory 仅测试（无生产调用、无删除 API、无 Tauri 导出）"
+   ],
+   "evidence": [
+    "W06 state::content_inventory 16/16（含 scan_is_read_only）；echo-state content_inventory 14/14、content 16、backup 6、schema 10、db 30",
+    "W08 08d 6/6 + application_backup 27（1 ignored）；chat_event_log 202、state::transcript 9",
+    "application_backup::tests::manifest_version_format_and_identity_matrix_rejects_without_writing",
+    "application_backup::tests::independent_process_restore_from_unavailable_source_then_rebackup_and_restore"
+   ],
+   "gaps": [
+    "G05",
+    "G19"
+   ],
+   "note": "08b 明示不签 V13 清理、不提供删除 API；format 11 candidate→cleanup 端到端留 08d/Q/X2（X2 只读未跑）；app 仍 visit_content_fallback（未消费 F 的 visit）；08d external_dependencies 运行时断言与 Q1 acceptance 未重跑。"
+  },
+  {
+   "id": "C11",
+   "title": "数据库格式与校验",
+   "status": "closed_targeted",
+   "producer": [
+    "state/transcript/mod.rs::FORMAT_VERSION=11；echo-state/src/sqlite/schema.rs::FORMAT_VERSION=10",
+    "application_backup.rs：LEGACY_SCHEMA_VERSION=1 / SCHEMA_VERSION=2（读 1|2，写 2）",
+    "state/sqlite.rs / state/business_schema.rs 的格式与身份校验（本轮未改 DDL）"
+   ],
+   "consumers": [
+    "所有 SQLite 打开路径、备份/恢复、content_inventory 的格式版本常量"
+   ],
+   "evidence": [
+    "W08 08d manifest version/format/identity matrix 6/6；application_backup 27；state::sqlite 7",
+    "W05 04a V02 子集；W06 08b scan identity/format；W07 04d C1–C6（身份/零写）",
+    "diff 扫描：产品源码无新增 CREATE TABLE/INDEX/ALTER；仅测试内 corrupt-schema 字符串"
+   ],
+   "gaps": [
+    "G14"
+   ],
+   "note": "格式 11/10、备份清单 1/2 均未改；V02/V14 完整矩阵未跑（拒绝路径字节级对照/旧格式旧程序）。"
+  },
+  {
+   "id": "C12",
+   "title": "执行资源、取消和收尾",
+   "status": "closed_targeted",
+   "producer": [
+    "echo-agent/echo-core/src/tools/mod.rs::ToolExecutionScope（合同）",
+    "echo-agent/echo-execution/src/tools.rs（acquire_effect）、echo-agent-cli/.../chat_resources.rs::ChatToolExecutionScope::acquire_effect (L358)",
+    "InvocationResourceGuard（生产者持有）"
+   ],
+   "consumers": [
+    "tasks/task_runtime/executor/*、command_cells、stream_storage 测试、channel/子调用"
+   ],
+   "evidence": [
+    "W05 04c/06a；W07 04d E3（cross_workspace_write_admission_shares_the_process_governor_peak_and_returns_to_zero）",
+    "W07 05e 9 项与 recovery；W09 compose/shutdown 3/3",
+    "tasks::task_runtime::task_tools::execution_scope_tests 12；stream_storage E1–E3"
+   ],
+   "gaps": [
+    "G14"
+   ],
+   "note": "V04 全矩阵（LLM 饱和 / shell / 子调用 5 / 写入 4 / 模型 4 上限、真实峰值）未跑。"
+  }
+ ],
+ "consumer_evidence_by_group": {
+  "I": [
+   "06d: runtime.rs ApplicationServices::compose 门序 / fail-closed rollback / state::{shutdown,agent_control}.rs",
+   "06b: state/workspace_service.rs C01 capture_scope / state/composition.rs from_shared",
+   "06a I 侧接线: tool_assembly.rs / agent_pool/pool.rs / tasks/task_runtime/register.rs",
+   "08b: state/content_inventory.rs; 08d: application_backup.rs; lib.rs / state/mod.rs 模块声明; api/mod.rs 既有 scheduler/evolution 重导出",
+   "证据: W09 3/3 + groups 7 (245/161/59/19/85/9/433); W05 预算 14914 B/3728 token chat, 14228 B/3557 token task-run; W06 content/backup/schema/db; W08 08d 6"
+  ],
+  "D": [
+   "04a: RunSummary 投影 / query_run_summaries / occurrence_candidates / recover_incomplete (business_tables/*, store/runtime.rs, file_store.rs, event_rebuild.rs)",
+   "04b: agent_invocation_store.rs record_call / recover_interrupted_calls",
+   "05e: business_tables/result_notice.rs + weixin_delivery.rs 终态义务恢复",
+   "07b: chat_event_log/* + state/transcript/conversation.rs",
+   "证据: W05 04a 121 / 04b 6; W07 05e 9 + 04d 13; W08 07b 11 + chat_event_log 202"
+  ],
+  "R": [
+   "06a: tool_assembly.rs / agent_pool/pool.rs / register.rs / infra/tests",
+   "04c: ChatToolExecutionScope::acquire_effect (chat_resources.rs) 与资源准入",
+   "07a: chat_driver/{preparation,settlement}.rs; 07c: tool_execution.rs 工具明细与投影",
+   "证据: W05 new 26; W07 04d E1-E3 / chat_driver 54; W08 07c 6 / tool_execution 43 / chat_resources 20 / executor 25"
+  ],
+  "S": [
+   "05b: scheduler/service.rs (compare_and_apply, 批列表, typed 管理面), binding.rs, runner.rs, tools.rs",
+   "06d: new_scheduler_runner_for_runtime 接 open_business_schedule_store + BindingAdmissionHost",
+   "证据: W05/W06 scheduler::binding/service_tests; W07 scheduler groups 16+5+20+7 / Tauri scheduler 7; W09 scheduler 59"
+  ],
+  "E": [
+   "08a: evolution/{projection,skill_lifecycle,recovery,background_review_owner}.rs; 08b: state/content_inventory.rs; 03f 规则晋升沿用",
+   "证据: W06 evolution 103 / extension_control 34 / 08a 新增 5; W06 08b content_inventory 16; echo_state content_inventory 14",
+   "缺口: G01 (evidence TOCTOU), G07 (skill digest 预核), G12"
+  ],
+  "M": [
+   "05c: notifications/{destination,delivery}.rs + channel_runtime/lifecycle.rs + weixin_cron.rs; 06c: channel_runtime 拆分 + ingress capture_scope 消费",
+   "证据: W05 05c 6 + channels; W06 channel_runtime 97+19+6+3+1+29; W07 05e 9; W08 组回归",
+   "缺口: G04 (OutboundReceipt 未消费), G02 (binding 同事务)"
+  ],
+  "U": [
+   "05d: src/tauri/commands/{scheduler,channels}.rs + 调度前端 10 文件; 07d: src/tauri/commands/panels.rs (+665 行) / tauri/mod.rs 3 新命令 / evolution 前端 9 文件",
+   "证据: W07 vitest 95 / tauri gui check 0 / tauri scheduler 7; W08 vitest 54+310+36 / Tauri panels 30 / gui check 0",
+   "缺口: G15 (真实 IPC/GUI/wire 未做), G18"
+  ],
+  "F": [
+   "05a: echo-orchestration scheduler definition_sqlite.rs / timezone.rs / runner.rs / schedule_sqlite.rs / mod.rs / cron_task.rs + 新增 ADR 0123/0124 + channels/types.rs OutboundReceipt",
+   "08c: echo-state/src/sqlite/content_inventory.rs + ADR 0125",
+   "证据: W05 框架 1719; W06 echo_state content_inventory 14 / content 16 / backup 6 / schema 10 / db 30",
+   "缺口: G04 (F2 回执 app 未消费), G05 (visit 未接), G13 (docs/ADR 镜像未同步)"
+  ],
+  "Q": [
+   "04d: tests/architecture_contracts.rs + architecture_queries.rs 13 项 + support fixtures",
+   "W05-W09 各 check-01 的 --list / 逐项运行 / 分组 / 保留失败: coordination/w0{5,6,7,8,9}-check-01"
+  ]
+ },
+ "gaps": [
+  {
+   "id": "G01",
+   "contract": "C09",
+   "kind": "known-gap",
+   "title": "07d evidence action 的 expected revision/fingerprint 只在 Tauri 预核，未在变更事务边界重读",
+   "detail": "EvidenceStore::accept/undo 只收 candidate_id，事务内 expected 是它自己读的当前行；预核与 store 调用之间存在同进程另一 writer 可插入的 TOCTOU 窗口。edit/reject 无 action 身份/去重；unknown 后没有 evidence action 回执只读查询。C09 字面「apply(scope, candidate_key, expected_revision_or_digest, action, content?) 在原作用域和变更事务边界重读比对」未完全满足。",
+   "owner": "E（reviewed evidence action + typed conflict + receipt readback）；U 保留预核兜底",
+   "evidence": [
+    "07d/batch-02/handoff.md §4.2",
+    "07d/batch-01/design.md Q2 §6.1",
+    "src/tauri/commands/panels.rs（parse_evidence_witness 才在 Tauri 预核）"
+   ],
+   "handling_09a": "V11 的 evidence 过期页/手改/同进程竞态不得签「C09 完全满足」；记录为已知缺口；建议 09a 将该项单列为 partial。"
+  },
+  {
+   "id": "G02",
+   "contract": "C06",
+   "kind": "known-gap",
+   "title": "05b 未做「定义+接收人版本+启停」同事务提交",
+   "detail": "未建 echo_agent_schedule_notification 表、无 binding_revision、无同库绑定版本；绑定仍在 YAML（事务外）。改绑/清除需先暂停 → 未决检查 → YAML 写 → 显式启用；失败可能留下「已推进的暂停修订 + 旧配置」。正文/时间与通知同时改仍 non_atomic_update 拒绝；创建先禁用、configure_created 后显式启用。Q1=B 已由 lead 裁定，属已知接受项。",
+   "owner": "S / I2（new-root 候选，未做）",
+   "evidence": [
+    "05b/batch-02/handoff.md §7 第1–8条",
+    "05b/batch-01/design.md §3.3 / Q1",
+    "05d/batch-02/handoff.md §7.6（不存在 binding_revision）"
+   ],
+   "handling_09a": "V07 不得签 C06 同事务完全满足；记录 partial；V07 的崩溃/改绑组合场景若未做，单列未验。"
+  },
+  {
+   "id": "G03",
+   "contract": "C01",
+   "kind": "known-gap",
+   "title": "capture_scope 仅 Channel 入口消费；GUI/Tauri/scheduler/delivery/background 未切",
+   "detail": "06b 的 capture_scope / ExpectedScope 仅有 channel_runtime/ingress.rs 的 capture/revalidate 两个真实调用；ScopeEntry::Gui/Scheduler/AgentDelivery/Background 四个变体尚无构造点（保留 allow(dead_code)）。GUI/Tauri 仍用 workspace_control_for_generation 等显式代次校验。07a 不消费（lead 裁定）。",
+   "owner": "I；C01 全入口核对留 09a",
+   "evidence": [
+    "06d/batch-01/design.md Q4；06d/batch-02/handoff.md §2.5",
+    "grep: capture_scope 仅 state/workspace_service.rs 定义 + channel_runtime/ingress.rs 调用"
+   ],
+   "handling_09a": "V03/V10 需按全入口核对；若 09a 不做入口级复核，则 C01 只算 Channel 入口闭合。"
+  },
+  {
+   "id": "G04",
+   "contract": "C07",
+   "kind": "known-gap",
+   "title": "F2 OutboundReceipt / notify_text_observed 未被 app 消费；平台级回执证据不全",
+   "detail": "echo-agent/echo-integration/src/channels/types.rs 有 OutboundReceipt（phase/outcome/platform_code/platform_message_id/reason）与 notify_text_observed，但 echo-agent-cli 全仓 0 引用；M 的 notifications/delivery.rs 用本地 SendEvidence 从旧 WeixinSendOutcome/SendObservation(bool) 映射。飞书非零码/QQ ACK 无细粒度证据；platform_code/platform_message_id 不落库（沿用旧 reason/reply_message_id）；旧 WeixinCronDelivery::send 有损兼容仍在（不用于账本）。",
+   "owner": "M（适配）/F（F2 已交付）",
+   "evidence": [
+    "05c/batch-02/handoff.md §5 升级点、§6.2–6.5",
+    "echo-agent-cli grep OutboundReceipt = 0；channel_runtime/lifecycle.rs notify_text",
+    "05a/batch-03/handoff.md（F2 已落）"
+   ],
+   "handling_09a": "V08 不得签平台级已验证；四态语义与旧金样可复用；需记录「无真实账号/设备/平台回执」。"
+  },
+  {
+   "id": "G05",
+   "contract": "C10",
+   "kind": "known-gap",
+   "title": "08b 内容盘点无生产调用/无删除 API；format 11 candidate→cleanup 串联未做；F visit 未接",
+   "detail": "state/content_inventory 仅声明于 state/mod.rs，无生产调用、无 Tauri/API 导出、无删除 API（08b 明示不签 V13 清理）；app 仍 visit_content_fallback，没有消费 echo_state::sqlite::content_inventory 的 visit/VerifiedSnapshot；08c cleanup 只在框架格式 10 合成副本上测过；format 11 的 candidate→cleanup→restore 端到端留给 X2/Q，但 X2 只读未跑。",
+   "owner": "E/F/Q（09a/09c）",
+   "evidence": [
+    "08b/batch-02/handoff.md §5（不提供删除 API）；08c/batch-02/handoff.md",
+    "grep: content_inventory 仅 state/mod.rs 声明 + 测试；visit_content_fallback 仍用",
+    "08d/batch-02/handoff.md §5"
+   ],
+   "handling_09a": "V13 只能按已取得的只读盘点证据记录；清理/删除相关 V13 场景为未验。"
+  },
+  {
+   "id": "G06",
+   "contract": "C02",
+   "kind": "known-gap",
+   "title": "06d 的 fail-closed 只覆盖 global receipt；workspace catch-up 安装失败仍只 warning",
+   "detail": "install_scheduler_tools_for_app 对已加载 workspace 的 catch-up 结果只记日志（工具装配 R0 未改汇总返回）；compose 的 Err 只来自 global receipt / start 路径。若 workspace primary 补装失败，组合根不会 rollback。",
+   "owner": "R/I；09c 可评估",
+   "evidence": [
+    "06d/batch-02/handoff.md §5.2、§7 Q1 follow-up",
+    "tool_assembly.rs install_scheduler_tools_for_app 当前实现"
+   ],
+   "handling_09a": "V03 若在 workspace 上出现工具缺失，按实际归因；不得以此声称全目录 fail-closed。"
+  },
+  {
+   "id": "G07",
+   "contract": "C09",
+   "kind": "known-gap",
+   "title": "07d 技能草稿生成摘要只在 Tauri 预核；activate 双调用依赖幂等；若干 UI/分页未做",
+   "detail": "generate_skill_draft 的 candidateSha256 只在 Tauri list_skill_drafts() 预核后调 generate_skill_draft_receipted（后者不收 expected digest）→ 同类 TOCTOU。activate_reviewed_skill_draft 先 lease.activate_reviewed_skill 再 publish（publish 内再幂等 activate → Unchanged，不写第二批）；publish 的冲突仍是 anyhow 字符串。list_skill_drafts 不分页；review_run 响应未回显 workspace_id；get_review_receipt 新 UI 无消费按钮；非 Tauri 分支新命令明确「仅桌面模式」。",
+   "owner": "E/U",
+   "evidence": [
+    "07d/batch-02/handoff.md §4.3–4.8",
+    "07d/batch-02 §2.5"
+   ],
+   "handling_09a": "V11 技能换代/手改/重试用例按现有定向证据记录；digest 事务内重核未做。"
+  },
+  {
+   "id": "G08",
+   "contract": "C08",
+   "kind": "known-gap",
+   "title": "07b 残余：replay cursor 不绑 generation；删除后迟到 append 未改；导入已确认回复 DB 位为 0",
+   "detail": "G3：ChatEventReplay 无 generation 字段，U 的 replay_chat_events 只收 after_cursor；旧数字 cursor 在删除→重建后仍能读到新代次 position 2（已用新测试记录事实），修法（U 增加 generation / 前端清 cursor）未做。G5：conversation_deletion.rs 未动，删除后迟到 append 仍按旧语义。G2：导入 native 回复 final_body_confirmed=0，显示经 import witness（GUI 可用），但低层 get_history_page/read_page 的 content 为 None，会话搜索 SEARCH_BODY_VISIBLE 排除这些正文。",
+   "owner": "U/D2/E",
+   "evidence": [
+    "07b/batch-02/handoff.md §3–5",
+    "07b/batch-05/handoff.md"
+   ],
+   "handling_09a": "V12 的 generation/cursor 与删除后迟到写入、导入回复检索场景标未验/部分。"
+  },
+  {
+   "id": "G09",
+   "contract": "C05",
+   "kind": "known-gap",
+   "title": "05d 未做 query_commit 自动分类：Tauri 只回 outcome_unknown 与 cause，不自动重试",
+   "detail": "05b 提供 CommitQuery::Facts；05d 的 Tauri 命令在 commit_outcome_unknown 时仅返回 outcome_unknown:true + cause，由前端提示重读 list()；未自动分类 applied/not_applied/conflict/missing/unavailable。旧路由 edit(expected, edit) 仍走 edit_definition（兼容期），read_scheduler_history 仍直读 runner。",
+   "owner": "U/S",
+   "evidence": [
+    "05d/batch-02/handoff.md §7.6",
+    "06d/batch-01/design.md Q6"
+   ],
+   "handling_09a": "V09 的未知结果/旧游标/迟到响应/分页场景按实际覆盖记录；C05 未知回执自动分类未做。"
+  },
+  {
+   "id": "G10",
+   "contract": "C03",
+   "kind": "known-gap",
+   "title": "旧 Tauri 调度路由与 run_driver 无生产调用方仍保留；X2 未改",
+   "detail": "06d 明示：Tauri edit(expected, edit)→edit_definition、read_scheduler_history 直读 runner 未改（Q6 留给 X2/09c 或 U 小卡）；run_driver.rs 无生产调用方（Q8 仅记录）。X2 只读未删除/未改；保留兼容期成本。",
+   "owner": "U/I；09c 决策",
+   "evidence": [
+    "06d/batch-01/design.md Q6/Q8",
+    "06d/batch-02/handoff.md §7"
+   ],
+   "handling_09a": "作为兼容期存在记录；不属于功能失败，但 V01/V16 文档应写明。"
+  },
+  {
+   "id": "G11",
+   "contract": "C02",
+   "kind": "unverified",
+   "title": "V03 的动态刷新/模型切换/真实请求与插件 reload 后重测未做",
+   "detail": "06a 的预算来自同源 AgentRunSnapshot + ToolSearchTool::execute_with_context 直接断言，不是真实 think.rs ChatRequest 录制；动态刷新、模型切换后重测实际模型请求、插件 reload/MCP 刷新后重测均未单独验证。",
+   "owner": "R/Q",
+   "evidence": [
+    "06a/batch-01/handoff.md §5",
+    "05a/batch-03/handoff.md"
+   ],
+   "handling_09a": "V03 全矩阵必跑；不能用 3 域预算数字替代全部。"
+  },
+  {
+   "id": "G12",
+   "contract": "C09",
+   "kind": "known-gap",
+   "title": "08a 已知限制：Unchanged 时 receipt=None；generate draft receipt=None；受管记忆投影分离无单测；恢复不调 reconcile_skill_load_policy",
+   "detail": "SkillLifecycleReceipt 在 state-based Unchanged 重试时 receipt:None（框架无公开历史查询）；generate_skill_draft_receipted 的 receipt 也是 None；mutate_managed_memory 的 projection 分离没有新增单元测试；recover_skill_lifecycle 不调用 reconcile_skill_load_policy（启动后仍靠原调用点）；skill reviewed 路径未经真实 Tauri 录制（07d 补了 vitest/TS 契约与 Rust helper 单测）。",
+   "owner": "E",
+   "evidence": [
+    "08a/batch-02/handoff.md §5"
+   ],
+   "handling_09a": "V11 记录这些为已知限制，不签「完整 receipt 重放」。"
+  },
+  {
+   "id": "G13",
+   "contract": "V16",
+   "kind": "known-gap",
+   "title": "文档/官网镜像未同步（zh 两篇 + ADR 0123–0125）",
+   "detail": "echo-agent 本轮改了 docs/zh/15-im-channels.md、docs/zh/29-long-running-tasks.md 并新增 docs/adr/0123–0125 三篇；echo-website 工作树干净，src/docs/content/echo-agent/zh 的两篇与源 DIFF（en 相同），zh/en ADR 最新到 0122，docs-sync-manifest.json 仍写 framework revision dade7edf。",
+   "owner": "I3（09c）",
+   "evidence": [
+    "cmp: echo-agent/docs/zh/15-im-channels.md != echo-website/src/docs/content/echo-agent/zh/15-im-channels.md",
+    "cmp: echo-agent/docs/zh/29-long-running-tasks.md != echo-website/src/docs/content/echo-agent/zh/29-long-running-tasks.md",
+    "ls: echo-website/.../echo-agent/{zh,en}/adr 最新 0122",
+    "echo-website/docs-sync-manifest.json framework.revision = dade7edf4ba48345cafc12f748a4f08b3769011e"
+   ],
+   "handling_09a": "V16 文档/站点检查在此前不能签通过；09c 处理镜像与清单更新，重跑 npm run verify。"
+  },
+  {
+   "id": "G14",
+   "contract": "V01–V16",
+   "kind": "unverified",
+   "title": "V 矩阵整体未跑：V01–V14/V16 统一功能验收、feature matrix、all-features、demo、acceptance 未跑",
+   "detail": "W05–W09 只跑定向测试与组回归；feature matrix check、all-features、examples/demo、sqlite_business_acceptance::fresh_root_production_assembly、five_thousand_native_events_survive_completed_cold_restarts_once、sqlite_business_performance 均未在 R01 本轮运行；V15 性能属 09b。",
+   "owner": "Q（09a/09b）",
+   "evidence": [
+    "w05–w09 results-summary.json not_run",
+    "validation/runbook.md",
+    "validation/matrix.md"
+   ],
+   "handling_09a": "09a 必须从 V01 起逐项重跑 V01–V14 + V16；不得用定向测试替代 V 场景。"
+  },
+  {
+   "id": "G15",
+   "contract": "V09/V11/V12",
+   "kind": "unverified",
+   "title": "真实 Tauri IPC / GUI / 原 Rust 录制 / 线上 wire 未做；全量 vitest 有 4 个既有环境失败",
+   "detail": "05d/07d 只有 vitest mock + Rust 签名解析 + Rust helper 单测；没有真实 Tauri IPC/GUI 捕获。全量 vitest 自 05d 起 4 个既有/环境失败（NativeTimeline 需 ECHO_NATIVE_TIMELINE_CURRENT_CAPTURE_DIR；OrdinaryWork/SQLiteHistory 缺 fixtures；AssistantPreview provenance sha 旧），非本轮引入。",
+   "owner": "Q/U",
+   "evidence": [
+    "05d/batch-02/handoff.md §6.2",
+    "07d/batch-02/handoff.md §3",
+    "w07/w08 results-summary.json"
+   ],
+   "handling_09a": "09a 需按 runbook 产生真实 capture 或明确记录不可得；不得以 mock 签 V09。"
+  },
+  {
+   "id": "G16",
+   "contract": "V03/V04/V05/V10/V12",
+   "kind": "unverified",
+   "title": "规模/压力/竞态矩阵未跑：100k Run、1k/10k/50k FTS、5000 事件、并发峰值、HITL 超时等",
+   "detail": "04a 仅 1000 次长 Run 单次采样（并明确非性能结论）；V04 完整上限、V05 1k/10k/100k、V10 HITL/撤销/尾包/无终态 EOF、V12 10000 片等只做了子集（见 matrix）。",
+   "owner": "Q（09a/09b）",
+   "evidence": [
+    "validation/matrix.md",
+    "w05–w09 results-summary.json"
+   ],
+   "handling_09a": "V01–V14 全部重跑；09b 接 V15。"
+  },
+  {
+   "id": "G17",
+   "contract": "V04",
+   "kind": "unverified",
+   "title": "V04 资源上限全矩阵（LLM 饱和 / shell / 子调用 5 / 写入 4 / 模型 4）未跑",
+   "detail": "04c 与 04d E3 只验证了部分 governor 峰值/归零与跨工作区共享；完整 V04 上限与排队拒绝未跑。",
+   "owner": "Q",
+   "evidence": [
+    "04c 交接",
+    "04d E3",
+    "matrix V04"
+   ],
+   "handling_09a": "V04 按矩阵重跑；不得以 E3 签全矩阵。"
+  },
+  {
+   "id": "G18",
+   "contract": "C09",
+   "kind": "unverified",
+   "title": "07d 未有真实 IPC/GUI 录制；review receipt 读取按钮未消费；evidence unknown 回读只测 vitest",
+   "detail": "07d 新 Tauri 9 条断言的 helper 经过 w08 30 项通过；前端 54 条 vitest；但无真实 IPC 捕获。get_review_receipt 新 UI 只封装 reviewReceipt，无页面按钮消费；unknown 回读仅 vitest mock。",
+   "owner": "U/Q",
+   "evidence": [
+    "07d/batch-02/handoff.md §4.5–4.8"
+   ],
+   "handling_09a": "V09/V11 按实际证据；不把 vitest 当真实 wire。"
+  },
+  {
+   "id": "G19",
+   "contract": "C10",
+   "kind": "unverified",
+   "title": "08d 新 external_dependencies 运行时断言与 Q1 fresh_root_production_assembly 未重跑",
+   "detail": "08d 的 external_dependencies 新条目用测试手写清单，未断言真实 create_application_backup 输出；Q1 sqlite_business_acceptance 未改也未重跑。",
+   "owner": "Q",
+   "evidence": [
+    "08d/batch-02/handoff.md §5",
+    "08d/batch-03/handoff.md"
+   ],
+   "handling_09a": "09a 重跑 sqlite_business_acceptance（ignored 显式驱动）与 08d 组。"
+  },
+  {
+   "id": "G20",
+   "contract": "C05/C06",
+   "kind": "unverified",
+   "title": "V06 时间语义（DST/闰日/跨日/90 分钟拒绝/停机跳过等）完整矩阵未跑",
+   "detail": "05a 的 timezone/preview 单测与 05b 的调度服务测试覆盖了主要 API，但 V06 的固定 now 全枚举（星期 0/7/1、列表、范围、步长、英文名、local/UTC/Z/固定偏移/无效偏移、闰日、单次过期、跨日、DST 歧义、30/120 对齐、90 拒绝、停机跳过、旧 tick 失效、同名选择、插件隔离）尚未作为统一验收全跑。",
+   "owner": "Q",
+   "evidence": [
+    "matrix V06",
+    "05a/batch-03",
+    "05b/batch-02/04"
+   ],
+   "handling_09a": "V06 按矩阵重跑，不能用单测点替代。"
+  }
+ ],
+ "composition_root": [
+  {
+   "claim": "真实组合根 06d：ApplicationServices::compose 用真实 SQLite 调度库与真实 ChannelRuntime/控件工具，不是测试替身",
+   "status": "targeted-pass",
+   "evidence": [
+    "runtime.rs:1036 start_scheduler_and_task_service() → :1056 register_scheduler_tools() → :1063 ChannelRuntime::new → :1075 agent_control::install_agent_control_tools_for_app → :1087 cron_runtime.bind → :1090 recovery",
+    "state/app_state.rs:1710 start_scheduler_with_store（private）用 open_business_schedule_store + new_scheduler_runner_for_runtime + BindingAdmissionHost",
+    "scheduler/runner.rs:645–665 new_scheduler_runner_for_runtime → SchedulerRunner::new_with_sqlite_definitions(..., Some(BindingAdmissionHost))",
+    "runtime::tests::compose_installs_scheduler_and_control_capabilities_before_opening_cron_gate（W09 3/3 通过）"
+   ],
+   "gaps": [
+    "G06"
+   ]
+  },
+  {
+   "claim": "旧双定义源/旧 scheduler_store 已删除：运行期唯一调度存储为 open_business_schedule_store（全局库）",
+   "status": "targeted-pass",
+   "evidence": [
+    "runtime.rs 不再含 open_scheduler_store 实现；grep 仅注释 + 测试断言 retired scheduler_store 不存在",
+    "start_scheduler_with_store / start_scheduler_and_task_service 无 backend 参数；state/tests.rs:8584 已适配无参",
+    "runtime::tests::scheduler_uses_sqlite_and_never_reads_retired_file",
+    "runtime::tests::scheduler_corrupt_sqlite_fails_without_file_or_memory_fallback"
+   ],
+   "gaps": []
+  },
+  {
+   "claim": "06b 真实作用域入口：capture_scope 接入 channel ingress，其余入口保留显式代次门面；无测试替身替代真实 owner",
+   "status": "partial",
+   "evidence": [
+    "channel_runtime/ingress.rs:58/86 ChannelBoundScope::capture/revalidate 调 state.capture_scope",
+    "state/workspace_service.rs:887 capture_scope / 53 capture",
+    "grep: ScopeEntry 仅 Channel 构造；其余 4 变体无构造点"
+   ],
+   "gaps": [
+    "G03"
+   ]
+  },
+  {
+   "claim": "06c 渠道运行时单实例：Compose 创建 ChannelRuntime 一次，weixin_notifications.bind 一次，随后才开 cron 门",
+   "status": "targeted-pass",
+   "evidence": [
+    "runtime.rs:1063–1082",
+    "W06 channel_runtime 97、management 19、lifecycle 6、original 3、reflection 1、native 29 通过"
+   ],
+   "gaps": []
+  },
+  {
+   "claim": "06d 退出顺序两阶段，未跳后续 owner；state/shutdown.rs 拆分保留原 26 项顺序",
+   "status": "targeted-pass",
+   "evidence": [
+    "state/shutdown.rs APPLICATION_SHUTDOWN_ORDER 26 项；begin_application_shutdown / join_application_lifecycle",
+    "state::shutdown::tests::shutdown_order_is_two_phase_and_never_skips_a_later_owner",
+    "runtime 245 passed / 3 ignored（W09）；state 161 passed（含 shutdown/agent_control tests）"
+   ],
+   "gaps": []
+  }
+ ],
+ "block_double_registration": [
+  {
+   "id": "DR1",
+   "claim": "C02 primary 工具：按真实 ToolManager 实例 + program + task_runtime + 六工具 witness 判定 identity；相同 → Reused 不写；缺/换/删 → replace_tool 重装（无 duplicate add）",
+   "status": "targeted-pass",
+   "evidence": [
+    "tool_assembly.rs PrimaryToolProgram / PrimaryToolBindingSlot / PrimaryToolInstallOutcome::{Installed{first,..}, Reused, Failed}",
+    "tool_assembly::tests::primary_tool_binding_installs_six_once_for_a_real_catalog_identity",
+    "tool_assembly::tests::pooled_view_reuses_primary_schedule_registration_without_second_install",
+    "tool_assembly::tests::replaced_or_removed_tool_witness_triggers_reinstall",
+    "tool_assembly::tests::independent_primaries_each_receive_six_scheduler_tools"
+   ],
+   "gaps": []
+  },
+  {
+   "id": "DR2",
+   "claim": "C02 workspace primary：fork_for_workspace 后 ensure_primary_tool_assembly；每 workspace 独立目录六工具，inherit program 不继承已安装标志",
+   "status": "targeted-pass",
+   "evidence": [
+    "agent_pool/pool.rs::AgentPool::ensure_primary_tool_assembly(_with) / bind_primary_tool_program；fork_for_workspace 后调用",
+    "agent_pool::tests::workspace_primary_and_pool_inherit_scheduler_tools_once_per_catalog"
+   ],
+   "gaps": [
+    "G06"
+   ]
+  },
+  {
+   "id": "DR3",
+   "claim": "work tools 幂等：register_run_tools_on_agent 先按真实 tool_names() 判断 todo_update/todo_list/check_run_status/cancel_run，缺才 add_tool",
+   "status": "targeted-pass",
+   "evidence": [
+    "tasks/task_runtime/register.rs 新分支",
+    "tasks::task_runtime::register::tests::repeated_registration_reuses_existing_work_tools_without_duplicates"
+   ],
+   "gaps": []
+  },
+  {
+   "id": "DR4",
+   "claim": "agent_control：wake/ops 用 OnceLock 只发布一次；工具绑定按 receipt 校验（两弱引用 + global 非 Failed）；bootstrap 被正式 wake 替换恰一次",
+   "status": "targeted-pass",
+   "evidence": [
+    "state/agent_control.rs::install_agent_control_tools_for_app、AgentControlStartupReceipt::is_installed",
+    "state::agent_control::tests::startup_receipt_requires_both_weak_owners_and_non_failed_global_binding",
+    "state::agent_control_binding_tests::bootstrap_binding_is_replaced_once_by_the_formal_wake",
+    "state::agent_control_binding_tests::replaced_tool_manager_rebinds_exactly_once"
+   ],
+   "gaps": []
+  },
+  {
+   "id": "DR5",
+   "claim": "调度器只启动一次：start_scheduler_with_store 在 runner.is_some() 时直接返回；唯一 startup 入口 start_scheduler_and_task_service；旧 backend 参数删除",
+   "status": "targeted-pass",
+   "evidence": [
+    "state/app_state.rs:1710–1718（if runner.is_some() return）与 1858（唯一入口 doc）",
+    "06d 删除 start_scheduler_with_store / start_scheduler_and_task_service 的 backend 参数；state/tests.rs:8584 无参"
+   ],
+   "gaps": []
+  },
+  {
+   "id": "DR6",
+   "claim": "08a 技能激活幂等：reviewed 激活的 request_id 由 scope+name+candidate/draft/active 摘要确定；重放 → Unchanged，不产生第二 batch / 第二次文件写",
+   "status": "targeted-pass",
+   "evidence": [
+    "evolution/skill_lifecycle.rs::activate_reviewed_skill / deterministic request_id",
+    "evolution::skill_lifecycle::tests::skill_activation_retry_is_idempotent_and_reports_receipt",
+    "07d Tauri activate_reviewed_skill_draft：先 activate_reviewed_skill，再 publish；publish 内幂等 activate → Unchanged"
+   ],
+   "gaps": [
+    "G07"
+   ]
+  },
+  {
+   "id": "DR7",
+   "claim": "通知/终态：同一 claim 只结算一次；AttemptReceipt 核 attempt_id+attempt；终态 result_notice 每个 Run 恰一条（同 admission 身份）",
+   "status": "targeted-pass",
+   "evidence": [
+    "notifications/delivery.rs::AttemptReceipt::matches_claim/settlement",
+    "tasks/task_runtime/business_tables/result_notice.rs（terminal_settlement_writes_one_result_notice...、cancelled_terminal...）",
+    "05e/batch-04 3 处 fixture + W07 9/9"
+   ],
+   "gaps": []
+  }
+ ],
+ "block_double_write": [
+  {
+   "id": "DW1",
+   "claim": "调度 Tauri 写入口全部经 ScheduleService：无 runner.add_task/edit_task/set_status/remove_task_exact/run_once_with_receipt 直调",
+   "status": "targeted-pass",
+   "evidence": [
+    "grep src/tauri/commands/scheduler.rs 对上述旧方法 = 0 命中",
+    "src/tauri/commands/scheduler.rs 8 条命令 → create_schedule/update_schedule/set_paused/delete_schedule/run_schedule/read_snapshot/list_task_snapshots/preview_input",
+    "05d/batch-02/handoff.md §3.1"
+   ],
+   "gaps": [
+    "G09",
+    "G10"
+   ]
+  },
+  {
+   "id": "DW2",
+   "claim": "定义写唯一：生产 runner 经 new_with_sqlite_definitions → compare_and_apply；旧 add_task/edit_task/set_status/remove_task_exact 仅 DefinitionError::Unsupported 的旧构造器/嵌入回退",
+   "status": "targeted-pass",
+   "evidence": [
+    "scheduler/runner.rs:645–665 new_scheduler_runner_for_runtime → new_with_sqlite_definitions(..., Some(host))",
+    "scheduler/service.rs:321–... persist_create/update/retire 走 compare_and_apply；Unsupported 才回退旧方法",
+    "scheduler/service_tests::plugin_monitor_writes_use_the_definition_change_api",
+    "grep 旧方法在 service.rs 仅 Unsupported 分支；其余命中都在 #[cfg(test)] 测试内"
+   ],
+   "gaps": [
+    "G02"
+   ]
+  },
+  {
+   "id": "DW3",
+   "claim": "通知配置单一入口：Tauri channels 三 configure 带 expected_version 预核 → ScheduleService.configure_notification / configure_created；不直接写 YAML",
+   "status": "targeted-pass",
+   "evidence": [
+    "src/tauri/commands/channels.rs 调 require_expected_version + service 路径",
+    "scheduler/service.rs::configure_notification (604) / configure_created (613) / configure_legacy_notification (593)",
+    "05d vitest 95；W07 Tauri 7"
+   ],
+   "gaps": [
+    "G02"
+   ]
+  },
+  {
+   "id": "DW4",
+   "claim": "渠道回执单一：删除 NotificationAttempt（grep 0），统一 AttemptReceipt；旧 send 仅兼容（有损，不入账本）",
+   "status": "targeted-pass",
+   "evidence": [
+    "grep NotificationAttempt = 0",
+    "notifications/delivery.rs::AttemptReceipt；weixin_cron.rs::send_attempt → AttemptResult",
+    "05c/batch-02/handoff.md §2.2–2.3"
+   ],
+   "gaps": [
+    "G04"
+   ]
+  },
+  {
+   "id": "DW5",
+   "claim": "规则/技能写入单一：SkillMutationAuthority 为唯一技能写；rule 仍经既有 RulePromoter；reviewed 证据/技能冲突零写",
+   "status": "targeted-pass",
+   "evidence": [
+    "evolution/skill_lifecycle.rs（skill_mutation_authority 等）；extension_control/service.rs::publish_reviewed_curated_skill",
+    "evolution::skill_lifecycle::tests::skill_activation_rejects_changed_draft_or_candidate_without_writes",
+    "07d vitest evidence witness 冲突 0 写用例"
+   ],
+   "gaps": [
+    "G01",
+    "G07"
+   ]
+  },
+  {
+   "id": "DW6",
+   "claim": "chat event 写单一：append 经 ChatEventLog/journal 单事务；retention 单事务；工具明细只读观察不改终态",
+   "status": "targeted-pass",
+   "evidence": [
+    "chat_event_log/journal.rs append 与 retention.rs",
+    "chat_event_log::retention_tests::prune_conversation_retention_is_one_transaction_and_returns_floor",
+    "tool_execution::tests::observation_reads_cannot_create_or_complete_a_tool_execution",
+    "tasks::task_runtime::executor::tests::primary_tool_detail_projection_failure_is_debt_not_turn_failure"
+   ],
+   "gaps": [
+    "G08"
+   ]
+  }
+ ],
+ "block_mixed_version": [
+  {
+   "id": "MV1",
+   "claim": "调度版本：Tauri 只接受 canonical u64 十进制字符串 SchedulerTaskVersion；缺失→refresh_required 零写；不等→definition_conflict；service 内 current(expected) 再核",
+   "status": "targeted-pass",
+   "evidence": [
+    "src/tauri/commands/scheduler.rs parse_control_revision / taskVersion / require_expected_version",
+    "tauri::commands::scheduler::tests::exact_control_revision_accepts_only_canonical_u64_strings",
+    "tauri::commands::scheduler::tests::missing_expected_version_requires_refresh_and_stale_versions_conflict",
+    "scheduler::service_tests::update_schedule_with_stale_expected_writes_nothing"
+   ],
+   "gaps": []
+  },
+  {
+   "id": "MV2",
+   "claim": "occurrence 代次：definition_id/generation + control_revision + workspace 匹配才把旧 occurrence 关联到当前 task；旧 definition 的 occurrence 不填当前卡",
+   "status": "targeted-pass",
+   "evidence": [
+    "scheduler/service.rs occurrence_is_current / current(expected) / run_once_if_current",
+    "tauri::commands::scheduler::tests::recent_notification_requires_the_current_definition_version",
+    "scheduler::service_tests::old_slot_without_run_never_uses_later_target_or_reopened_owner"
+   ],
+   "gaps": []
+  },
+  {
+   "id": "MV3",
+   "claim": "host_snapshot 版本 v=1 与身份校验：admission 时写 proof + task/definition/control_revision/workspace；fire 时版本/身份不符 → binding_unconfirmed，不冻结目标",
+   "status": "targeted-pass",
+   "evidence": [
+    "scheduler/binding.rs HOST_SNAPSHOT_VERSION=1 / HostBindingSnapshot / freeze_from_host_snapshot",
+    "scheduler::binding::tests::host_snapshot_round_trips_and_rejects_unknown_fields",
+    "scheduler::binding::tests::host_snapshot_rejects_a_draft_whose_task_identity_differs",
+    "scheduler::binding::tests::host_snapshot_without_owner_fails_closed"
+   ],
+   "gaps": []
+  },
+  {
+   "id": "MV4",
+   "claim": "作用域代次：workspace_generation / database_id / product_data_generation 显式校验；scope mismatch → 拒绝（零写）",
+   "status": "targeted-pass",
+   "evidence": [
+    "state/workspace_service.rs capture_scope / workspace_control_for_generation；ExpectedScope",
+    "state::workspace_service::tests::scope_access_errors_keep_canonical_codes",
+    "state::workspace_service::tests::scope_coordinate_keeps_persistent_coordinate_distinct_from_view_token",
+    "06d/batch-01/design.md：GUI/Tauri 39 处 workspace_control_for_generation 调用"
+   ],
+   "gaps": [
+    "G03"
+   ]
+  },
+  {
+   "id": "MV5",
+   "claim": "数据库/清单格式版本：应用 11、框架 10、备份清单 v1 读/v2 写；未知/错版本拒绝且不改原包；旧格式不继承新写权",
+   "status": "targeted-pass",
+   "evidence": [
+    "state/transcript/mod.rs:30 FORMAT_VERSION=11；echo-state/src/sqlite/schema.rs:20 FORMAT_VERSION=10",
+    "application_backup.rs:32–33 LEGACY_SCHEMA_VERSION=1 / SCHEMA_VERSION=2；read_mapping 允许 1|2",
+    "application_backup::tests::manifest_version_format_and_identity_matrix_rejects_without_writing",
+    "diff 无产品 DDL 新增；Cargo.toml/Cargo.lock 未在 manifest 中"
+   ],
+   "gaps": []
+  },
+  {
+   "id": "MV6",
+   "claim": "审核/技能版本：SkillReviewScope + candidate/draft/active sha + lifecycle 不符 → typed conflict 零写；旧 activate_skill_draft(name) 恒 refresh_required",
+   "status": "targeted-pass",
+   "evidence": [
+    "evolution/skill_lifecycle.rs::activate_reviewed_skill / SkillLifecycleConflict",
+    "evolution::skill_lifecycle::tests::skill_activation_rejects_changed_draft_or_candidate_without_writes",
+    "tauri::commands::panels::evolution_scope_tests::legacy_skill_activation_requires_refresh_without_a_runtime",
+    "07d vitest: skill digest conflict / old candidate read-only"
+   ],
+   "gaps": [
+    "G01",
+    "G07"
+   ]
+  },
+  {
+   "id": "MV7",
+   "claim": "旧写请求一概零写拒绝：调度写缺版本 → refresh_required / Validation；旧 camelCase/snake_case 参数错误修正（runId/candidateId/skillName）",
+   "status": "targeted-pass",
+   "evidence": [
+    "scheduler.rs require_expected_version；channels.rs expected_version",
+    "07d/batch-02 §5（旧写缺 scope/版本/摘要 → refresh_required 或取参拒绝，零写）",
+    "web-frontend/src/api/evolution-invoke-contract.test.ts（7 条）",
+    "web-frontend/src/api/scheduler-invoke-contract.test.ts / weixin-invoke-contract.test.ts（W07 95 passed）"
+   ],
+   "gaps": []
+  }
+ ],
+ "replacements": [
+  {
+   "removed": "runtime.rs::open_scheduler_store 与 runtime 的 scheduler_store 块",
+   "replacement": "AppState::start_scheduler_with_store → open_business_schedule_store（全局库唯一调度库）",
+   "evidence": "06d/batch-02/handoff.md §2.1；runtime.rs grep open_scheduler_store 仅注释；runtime::tests::scheduler_uses_sqlite_and_never_reads_retired_file"
+  },
+  {
+   "removed": "start_scheduler_with_store(backend) / start_scheduler_and_task_service(backend) 的参数",
+   "replacement": "无参调用；state/tests.rs:8584 适配；backend 两份定义源删除",
+   "evidence": "06d/batch-02/handoff.md §2.1/§2.5"
+  },
+  {
+   "removed": "AppState::register_scheduler_tools 原内联六工具注册体",
+   "replacement": "tool_assembly::install_scheduler_tools_for_app；返回 Result，组合根 fail-closed",
+   "evidence": "state/app_state.rs:1825；06a/batch-01/handoff.md §3；06d/batch-02 §2.2"
+  },
+  {
+   "removed": "ScheduleService 中直接 runner.edit_task / set_status / remove_task_exact / run_once_with_receipt",
+   "replacement": "compare_and_apply(Create/Update/Retire) / run_once_if_current（仅 Unsupported 回退旧构造器）",
+   "evidence": "scheduler/service.rs；05b/batch-02/handoff.md §2.2；05b/batch-04"
+  },
+  {
+   "removed": "Tauri 调度命令直接操作 runner（add_scheduler_task → runner.add_task 等）",
+   "replacement": "8 条 Tauri 路由全部走 ScheduleService（list_task_snapshots / create_schedule / ...）",
+   "evidence": "src/tauri/commands/scheduler.rs；05d/batch-02/handoff.md §3.1"
+  },
+  {
+   "removed": "NotificationAttempt（M 三文件 29 处）",
+   "replacement": "AttemptResult::{Busy, Receipt(AttemptReceipt)} + SendEvidence（四态 + 平台码/消息 ID/阶段）",
+   "evidence": "05c/batch-02/handoff.md §2.2–2.3；grep NotificationAttempt = 0"
+  },
+  {
+   "removed": "单体 chat_driver.rs 的 preparation/settlement 逻辑",
+   "replacement": "chat_driver/{preparation.rs, settlement.rs}；root 保留 re-export",
+   "evidence": "07a；07a/batch-03/handoff.md"
+  },
+  {
+   "removed": "单体 channel_runtime.rs 的实现（约 5000 行的一部分）",
+   "replacement": "channel_runtime/{commands,execution,ingress,lifecycle,recovery,session,tests,original_composition_tests,reflection_adapter_tests}.rs；root 兼容 import 按 cfg(test) 拆分；channel_session_config 回 root pub(super)",
+   "evidence": "06c/batch-02/03/04 handoff"
+  },
+  {
+   "removed": "evolution/review_integration.rs 中投影、技能、恢复、后台回顾实现；CuratedSkillArtifactCommit",
+   "replacement": "evolution/{projection,skill_lifecycle,recovery,background_review_owner}.rs；CuratedSkillPublicationReceipt 增字段（mutation_state/receipt/projection_state）",
+   "evidence": "08a/batch-02/handoff.md §1–2"
+  },
+  {
+   "removed": "chat_event_log 的维护/保留逻辑散落（从 journal/event store 移出）",
+   "replacement": "chat_event_log/retention.rs + range snapshot 读路径",
+   "evidence": "07b/batch-02/handoff.md §1–2"
+  },
+  {
+   "removed": "state/app_state.rs 的 22 个作用域访问方法体、from_shared 组合体；runtime.rs 的 begin_shutdown/join_owned 主体；app_state 的 register_agent_control_tools 内联体",
+   "replacement": "state/workspace_service.rs、state/composition.rs、state/shutdown.rs、state/agent_control.rs（原签名门面保留）",
+   "evidence": "06b/batch-02/handoff.md；06d/batch-02/handoff.md §2.3–2.4"
+  },
+  {
+   "removed": "state/content_inventory.rs 没有删除 API（08b）；无生产调用",
+   "replacement": "只读盘点结果（InventoryOutcome）；清理仅 08c 框架格式 10 试验",
+   "evidence": "08b/batch-02/handoff.md §5；grep content_inventory 仅声明"
+  },
+  {
+   "removed": "旧 Tauri 参数名 run_id / candidate_id / skill_name（被 Tauri 当缺失→静默回落最新 Run 等）",
+   "replacement": "camelCase runId / candidateId / skillName 修正并锁入 evolution-invoke-contract.test.ts",
+   "evidence": "07d/batch-02/handoff.md §2.1；contract test 7 条"
+  },
+  {
+   "removed": "旧 activate_skill_draft(name) 直接 publish_curated_skill",
+   "replacement": "恒返回 Validation(refresh_required)，零写；新 activate_reviewed_skill_draft（scope+-reviewed 摘要）",
+   "evidence": "07d/batch-02 §2.1；w08 panels 30 passed"
+  },
+  {
+   "removed": "旧 SchedulerRunner 的 preview_schedule 导出（框架侧）",
+   "replacement": "框架 timezone::preview + app scheduler/management::preview_schedule",
+   "evidence": "echo-agent/echo-orchestration/src/scheduler/mod.rs；scheduler/management.rs:120"
+  },
+  {
+   "removed": "旧 `edit(expected, edit)` Tauri 调度路由 / read_scheduler_history 直读 runner / run_driver.rs 生产调用方（未删除，只记录）",
+   "replacement": "仍保留兼容期；edit 走 service.edit_definition；history 仍读 runner",
+   "evidence": "06d/batch-01/design.md Q6/Q8；06d/batch-02/handoff.md §7"
+  },
+  {
+   "removed": "旧 WeixinCronDelivery::send（保留）与 NotificationAttempt（删除）；MeixinCronBinding::send 有损兼容保留",
+   "replacement": "send_attempt → AttemptResult；账本/证据不再用旧 send",
+   "evidence": "05c/batch-02 §2.3、§6.5"
+  }
+ ],
+ "checks": {
+  "re_exports": {
+   "status": "checked_read_only",
+   "findings": [
+    "echo-agent-app-core/src/api/mod.rs 本轮未改（不在 manifest）：已含 pub mod scheduler / evolution / chat_driver / chat_event_log / channel_runtime（channels 门）/ application_backup / state / runtime / tool_execution 等；X1 已记录「本切点不需要新增共享导出」。",
+    "evolution/mod.rs 新增 pub mod projection / recovery / skill_lifecycle，并向公开重导出 ReviewedSkillDraft、SkillFileState、SkillLifecycleConflict、SkillLifecycleReceipt、SkillMutationState、SkillReviewScope；review_integration 保留 MemoryProjectionSettlementReceipt/Status 的兼容 re-export。",
+    "scheduler/mod.rs 公开重导出 ScheduleService、TaskSnapshot、CommitQuery、ScheduleCaller、SqliteCronDefinitionStore，以及 CreateInput/PauseInput/ScheduleSpec/SelectorInput/TaskSelector/UpdateInput。",
+    "lib.rs（对比 HEAD）新增 #![recursion_limit = \"256\"]、pub(crate) mod notifications（channels 门）与 pub(crate) mod tool_assembly；agent_control/chat_driver/channel_runtime 等模块声明原已存在。tool_assembly、notifications、state::content_inventory、state::workspace_service 等仍为 crate 内（不进 api 公共面）。",
+    "被移走的公开符号（remove_conversation、remove_workspace、MemoryProjectionSettlementStatus/Receipt、skill_mutation_authority、BackgroundReviewPass/Settlement/operation_id、bind_rule_projection_primary、set_evolution_observer、begin_background_review_shutdown、preview_schedule）逐个 grep 仍在（移动到新模块）；未见丢失。",
+    "遗留兼容出口保留：scheduler::open_schedule_store / open_business_schedule_store、旧 Tauri 调度 edit 路由、旧 WeixinCronDelivery::send。"
+   ]
+  },
+  "versions": {
+   "status": "checked_read_only",
+   "findings": [
+    "应用 DB 格式：state/transcript/mod.rs:30 FORMAT_VERSION = 11（未改）。",
+    "框架 DB 格式：echo-agent/echo-state/src/sqlite/schema.rs:20 FORMAT_VERSION = 10（未改）。",
+    "备份清单：application_backup.rs:32-33 LEGACY_SCHEMA_VERSION=1 / SCHEMA_VERSION=2；读允许 1|2，写 2。",
+    "接口合同：R01 v1（X1 冻结）；无 v2；无新共享导出。",
+    "调度 occurrence host_snapshot 新增内部版本 v=1（scheduler/binding.rs:239），未知 version 拒绝。",
+    "本轮无 Cargo.toml / Cargo.lock 变化（manifest 不含）；无产品 DDL 增加（diff 扫描仅测试内 corrupt-schema 字符串）。",
+    "应用/框架基线 SHA 未变（47ecbb11 / dade7edf / 0315259d / 04a63b63）；无新提交。"
+   ]
+  },
+  "old_serialization": {
+   "status": "checked_read_only",
+   "findings": [
+    "05c 保留 6 条旧 tuple 字节金样（微信本人/企微单聊/企微群+后台/钉钉单聊/飞书群/QQ 群）：to_string==原文、SHA、notification_id 一致；旧 tuple 仍可反序列化。",
+    "07d TS 仅 additive：旧 RuleProposal/SkillCandidateInfo/EvidenceCandidate/TaskMode 字段未改；旧 JSON 键 success/candidate/projection_settlement 保留；ManagedMemoryMutation.projection、CuratedSkillPublicationReceipt 新字段可选/保留旧 status 等。",
+    "05d 旧 IPC 路由名/参数名保留；只追加 binding/expired/schedule_kind/version/recent_notification_occurrence；旧 add/preview/edit(expected,edit)/list/history 仍可用；旧写缺版本→refresh_required/Validation（零写），旧 edit(expected,edit) 例外。",
+    "05c 旧 WeixinDeliveryTarget/WecomRoute/FrozenWeixinAdmission/notification_id/target_key 字段与算法一字未改。",
+    "06d 无 schema/数据/序列化变化；state/tests.rs 仅 1 行调用适配。",
+    "检查发现并保留的旧值：schedule 旧 numeric control_revision 仍在 list 行中保留（version.control_revision 为字符串新增）。",
+    "Tauri 默认 camelCase 参数名修正（runId/candidateId/skillName）是修复旧静默回落 bug，不是 breaking change。"
+   ]
+  },
+  "generated_files": {
+   "status": "checked_read_only",
+   "findings": [
+    "web-frontend/src/generated 221 个文件本轮均未改（不在 manifest）。",
+    "变更的 #[derive(ts_rs::TS)] 类型中，唯一新增字段的是无 #[ts(export)] 的 CuratedSkillPublicationReceipt（未生成）；其余 TS derive 文件变动不涉及导出字段；新 TS 类型由 web-frontend/src/types/api.ts 手写追加。",
+    "无新建/更新的生成文件；ts-rs 生成目录 / TS_RS_EXPORT_DIR 未在 R01 本轮重新导出。",
+    "【缺口 G13】echo-website 工作树干净：echo-agent docs/zh/15-im-channels.md、docs/zh/29-long-running-tasks.md 与站点镜像 DIFF；ADR 0123–0125 未镜像（站点最新 0122）；docs-sync-manifest.json 的 framework revision 仍为 dade7edf。→ 09c/V16。"
+   ]
+  }
+ },
+ "passed_validation": {
+  "note": "以下均为 W05–W09 的定向验证（不是 V01–V16 统一验收）。证据在 .echo-semantic/local/architecture-work/coordination/w0{5,6,7,8,9}-check-01/ 与各卡 batch。",
+  "waves": {
+   "w05": {
+    "evidence": "coordination/w05-check-01/results-summary.json",
+    "new_selectors": "26/26（04a broad 121/121，04b new 6/6，named reg 39，groups 7）",
+    "framework": "1719 通过（sqlite 609 / default 577 / integration 525 / facade 3 / scheduler_contract 3 / channel_receipt_contract 2）",
+    "not_run": "feature matrix / examples / all-features / V03–V12 全矩阵 / 性能"
+   },
+   "w06": {
+    "evidence": "coordination/w06-check-01/results-summary.json",
+    "new_selectors": "29/29（首跑 28，scan_is_read_only 修复后 29）；groups 15；echo_state 14+16+6+10+30",
+    "not_run": "feature matrix / all-features / demos / V03–V13 全矩阵 / 性能 / GUI"
+   },
+   "w07": {
+    "evidence": "coordination/w07-check-01/results-summary.json",
+    "new_selectors": "15/15（w07 new）+ 04d 13/13；groups 3（21/20/7）；Tauri gui check 0；tauri scheduler 7；vitest 95；前端 build/tsc/eslint/prettier pass",
+    "not_run": "V03–V14 全矩阵 / all feature matrix / full vitest / 性能 / 真实 GUI"
+   },
+   "w08": {
+    "evidence": "coordination/w08-check-01/results-summary.json",
+    "new_selectors": "23/23；groups 8（202/9/43/27/7/4/25/20）；Tauri gui check 0；panels 30；vitest 54 + 310 + 36；tsc/eslint/prettier/build pass",
+    "not_run": "V05/V07/V09–V14 全矩阵 / all-features / 性能 / 真实 GUI"
+   },
+   "w09": {
+    "evidence": "coordination/w09-check-01/results-summary.json",
+    "new_selectors": "3/3；groups 7（245/161/59/19/85/9/433）；Tauri gui check 0；tauri commands 203 passed / 5 ignored / 21 filtered",
+    "not_run": "V01/V03/V07/V08/V10/V14 全矩阵 / feature matrix / 06d acceptance per matrix"
+   }
+  },
+  "new_selector_counts": {
+   "w05": 26,
+   "w06": 29,
+   "w07": 15,
+   "w07_04d": 13,
+   "w08": 23,
+   "w09": 3
+  },
+  "evidence_root": ".echo-semantic/local/architecture-work/coordination/",
+  "all_results": "w05–w09 results-summary.json + cases/*/results.json"
+ },
+ "new_selectors": {
+  "w05": [
+   "tool_assembly::tests::disabled_schedule_tool_is_hidden_and_tool_search_cannot_activate_it",
+   "tool_assembly::tests::incomplete_program_fails_without_publishing_or_borrowing_another_catalog",
+   "tool_assembly::tests::independent_primaries_each_receive_six_scheduler_tools",
+   "tool_assembly::tests::pooled_view_reuses_primary_schedule_registration_without_second_install",
+   "tool_assembly::tests::primary_tool_binding_installs_six_once_for_a_real_catalog_identity",
+   "tool_assembly::tests::readonly_or_restricted_invocation_cannot_expose_or_activate_schedule_tools",
+   "tool_assembly::tests::replaced_or_removed_tool_witness_triggers_reinstall",
+   "tool_assembly::tests::three_domain_primary_request_schema_stays_within_budget",
+   "tool_assembly::tests::tool_search_discovers_and_activates_schedule_tools_by_name_or_schedule",
+   "notifications::delivery::tests::five_channel_evidence_maps_to_one_outcome_shape",
+   "notifications::delivery::tests::qq_acceptance_and_missing_observation_are_unknown",
+   "notifications::delivery::tests::settlement_separates_not_sent_rejected_accepted_unknown",
+   "notifications::destination::tests::frozen_destination_rejects_ambiguous_or_ownerless_legacy_targets",
+   "notifications::destination::tests::frozen_destination_round_trips_without_changing_ids",
+   "notifications::destination::tests::legacy_weixin_serialization_goldens_cover_all_five_channels",
+   "state::workspace_service::tests::scope_access_errors_keep_canonical_codes",
+   "state::workspace_service::tests::scope_coordinate_keeps_persistent_coordinate_distinct_from_view_token",
+   "evolution::skill_lifecycle::tests::pending_skill_operation_is_reconciled_before_activation_reads_state",
+   "evolution::skill_lifecycle::tests::skill_activation_preserves_manually_edited_active_file",
+   "evolution::skill_lifecycle::tests::skill_activation_rejects_changed_draft_or_candidate_without_writes",
+   "evolution::skill_lifecycle::tests::skill_activation_retry_is_idempotent_and_reports_receipt",
+   "evolution::recovery::tests::startup_hook_does_not_bind_skill_authority_without_pending_skill",
+   "agent_pool::tests::workspace_primary_and_pool_inherit_scheduler_tools_once_per_catalog",
+   "infra::resolve_subagent_model_tests::subagent_factories_never_register_primary_schedule_tools",
+   "infra::resolve_subagent_model_tests::readonly_subagent_refuses_primary_schedule_installation",
+   "tasks::task_runtime::register::tests::repeated_registration_reuses_existing_work_tools_without_duplicates"
+  ],
+  "w06": [
+   "chat_driver::settlement::tests::frozen_child_contract_inherits_parent_bound_and_rejects_foreign_identity",
+   "chat_driver::settlement::tests::frozen_mode_binding_rejects_changed_domain_binding_before_effect",
+   "chat_driver::settlement::tests::frozen_primary_contract_binds_mode_authority_and_rejects_widened_tool_context",
+   "chat_resources::tests::frozen_authority_rejects_tool_access_and_visibility_widening_before_effect",
+   "delegation_scope::tests::admission_readback_classifies_duplicate_without_a_second_start",
+   "scheduler::binding::tests::host_snapshot_for_plugin_is_an_explicit_none",
+   "scheduler::binding::tests::host_snapshot_rejects_a_draft_whose_task_identity_differs",
+   "scheduler::binding::tests::host_snapshot_round_trips_and_rejects_unknown_fields",
+   "scheduler::binding::tests::host_snapshot_without_owner_fails_closed",
+   "scheduler::service_tests::admitted_manual_before_first_run_blocks_clear_and_rebind",
+   "scheduler::service_tests::old_slot_without_run_never_uses_later_target_or_reopened_owner",
+   "scheduler::service_tests::plugin_monitor_writes_use_the_definition_change_api",
+   "scheduler::service_tests::query_commit_reports_facts_at_the_original_identity",
+   "state::content_inventory::tests::activity_header_nested_reference_is_reachable",
+   "state::content_inventory::tests::chat_source_template_references_are_reachable",
+   "state::content_inventory::tests::empty_database_completes_with_empty_sets",
+   "state::content_inventory::tests::inline_checkpoint_message_references_are_reachable",
+   "state::content_inventory::tests::missing_nested_reference_blocks_scan",
+   "state::content_inventory::tests::pending_delivery_and_prepared_mutation_are_pinned",
+   "state::content_inventory::tests::registry_matches_format_11_content_foreign_keys",
+   "state::content_inventory::tests::root_codec_mismatch_blocks_scan",
+   "state::content_inventory::tests::scan_identity_mismatch_is_rejected",
+   "state::content_inventory::tests::scan_is_read_only",
+   "state::content_inventory::tests::shared_block_counts_once_and_marks_shared",
+   "state::content_inventory::tests::spilled_message_references_are_reachable_without_fk",
+   "state::content_inventory::tests::task_text_references_are_reachable",
+   "state::content_inventory::tests::two_independent_scans_agree_and_mismatch_is_detected",
+   "state::content_inventory::tests::unknown_codec_blocks_candidates_and_is_retained",
+   "state::content_inventory::tests::unknown_pointer_field_in_known_message_blocks_scan"
+  ],
+  "w07": [
+   "tasks::task_runtime::business_tables::result_notice::tests::terminal_settlement_writes_one_result_notice_for_completed_and_failed",
+   "tasks::task_runtime::business_tables::result_notice::tests::cancelled_terminal_and_plain_runs_record_no_result_notice",
+   "tasks::task_runtime::business_tables::result_notice::tests::legacy_failed_run_without_result_notice_is_not_in_inventory",
+   "tasks::task_runtime::business_tables::result_notice::tests::result_notice_reuses_delivery_identity_with_the_frozen_target",
+   "tasks::task_runtime::business_tables::result_notice::tests::result_notice_restore_validation_accepts_consistent_and_rejects_tampered",
+   "tasks::task_runtime::weixin_delivery::tests::failed_result_notice_obligation_recovers_once_after_crash_before_admission",
+   "tasks::task_runtime::weixin_delivery::tests::failed_obligation_recovery_does_not_backfill_legacy_failed_runs",
+   "scheduler::runner::tests::failed_cron_run_recovers_its_original_notification_after_terminal_commit_crash",
+   "tasks::task_runtime::restore_validation::tests::restore_validation_accepts_consistent_result_notice_and_rejects_tampered_obligation",
+   "scheduler::service_tests::update_schedule_with_stale_expected_writes_nothing",
+   "scheduler::service_tests::list_task_snapshots_is_one_batch_across_workspaces_without_plugins",
+   "scheduler::service_tests::expired_once_task_name_edit_does_not_renormalize_schedule",
+   "chat_driver::tests::settle_driver_result_maps_non_observation_error_to_one_failed_turn",
+   "chat_driver::tests::settle_driver_result_keeps_observation_active_without_terminal",
+   "chat_driver::tests::settle_driver_result_preserves_typed_cancelled_receipt"
+  ],
+  "w07_04d": [
+   "child_session_reentry_keeps_original_owner_link_and_execution_uniqueness",
+   "cold_process_recovery_interrupts_old_epoch_calls_and_never_reaches_a_new_call",
+   "late_result_after_settlement_tombstone_and_event_deletion_keeps_original_result",
+   "post_commit_duplicate_retry_replays_original_revision_without_a_second_start",
+   "pre_commit_record_errors_roll_back_the_whole_call_and_retry_commits_once",
+   "second_process_cannot_join_live_owner_and_reopens_without_a_second_start",
+   "call_pages_and_parent_links_keep_owner_order_and_scope_after_reopen",
+   "raw_sql_snapshot_and_public_queries_agree_after_event_deletion_and_parent_tombstone",
+   "reopened_reads_match_original_rows_results_and_events_for_the_call_chain",
+   "scope_mismatch_unknown_session_and_unrelated_run_queries_stay_zero_side_effect",
+   "chat_driver::tests::stream_storage::cancelled_child_invocation_stays_unsettled_until_original_model_returns_then_reopens_once",
+   "chat_driver::tests::stream_storage::late_child_settlement_and_session_reentry_after_real_driver_keep_original_result",
+   "chat_driver::tests::stream_storage::cross_workspace_write_admission_shares_the_process_governor_peak_and_returns_to_zero"
+  ],
+  "w08": [
+   "tool_execution::tests::multibyte_utf8_and_control_bytes_survive_chunk_and_page_boundaries",
+   "tool_execution::tests::failed_exit_and_unknown_status_are_readable_without_fabricated_success",
+   "tool_execution::tests::summary_reads_never_hydrate_or_substitute_the_detail_body",
+   "tool_execution::tests::observation_reads_cannot_create_or_complete_a_tool_execution",
+   "tasks::task_runtime::executor::tests::primary_tool_detail_projection_failure_is_debt_not_turn_failure",
+   "chat_resources::tests::original_scope_saves_failed_terminal_and_error_chunk_without_faking_success",
+   "chat_event_log::retention_tests::prune_conversation_retention_is_one_transaction_and_returns_floor",
+   "chat_event_log::retention_tests::retention_prune_failure_rolls_back_changes_and_usage_together",
+   "chat_event_log::retention_tests::retention_prune_keeps_publication_control_and_turn_rows",
+   "chat_event_log::range_snapshot_tests::replay_window_reports_frozen_head_and_uses_it_as_upper_bound",
+   "chat_event_log::range_snapshot_tests::change_snapshot_matches_head_floor_and_generation_after_prune",
+   "chat_event_log::range_snapshot_tests::bounded_change_read_never_crosses_through_position",
+   "chat_event_log::range_snapshot_tests::replay_cursor_does_not_bind_generation_after_delete_recreate",
+   "chat_event_log::read_generation_tests::read_only_authority_open_does_not_create_a_missing_scope_generation",
+   "state::transcript::conversation::slice_tests::slice_equivalence_keeps_one_body_for_1_100_1000_10000_blocks",
+   "state::transcript::conversation::confirmation_tests::cancelled_turn_does_not_confirm_candidate_body_in_history",
+   "application_backup::tests::manifest_version_format_and_identity_matrix_rejects_without_writing",
+   "application_backup::tests::managed_attachment_memory_and_alias_damage_is_rejected_before_publication",
+   "application_backup::tests::external_dependency_matrix_separates_missing_dependency_from_bad_package",
+   "application_backup::tests::independent_process_restore_from_unavailable_source_then_rebackup_and_restore",
+   "application_backup::tests::restore_keeps_pending_invocation_notice_and_tool_records_without_recovery_or_effects",
+   "application_backup::tests::credential_and_unlisted_scope_files_are_not_packaged_or_restored",
+   "chat_event_log::range_snapshot_tests::replay_rejects_change_rows_beyond_the_authoritative_head"
+  ],
+  "w09": [
+   "runtime::tests::compose_installs_scheduler_and_control_capabilities_before_opening_cron_gate",
+   "state::shutdown::tests::shutdown_order_is_two_phase_and_never_skips_a_later_owner",
+   "state::agent_control::tests::startup_receipt_requires_both_weak_owners_and_non_failed_global_binding"
+  ]
+ },
+ "group_filters": {
+  "w05_groups": [
+   {
+    "filter": "tasks::task_runtime::agent_invocation_store::",
+    "summary": "test result: ok. 1 passed; 0 failed; 0 ignored"
+   },
+   {
+    "filter": "tasks::task_runtime::restore_validation::tests::",
+    "summary": "test result: ok. 3 passed; 0 failed; 0 ignored"
+   },
+   {
+    "filter": "delegation_scope::tests::",
+    "summary": "test result: ok. 3 passed; 0 failed; 0 ignored"
+   },
+   {
+    "filter": "agent_control::ordinary_invocation_control::scope_discovery_tests::",
+    "summary": "test result: ok. 2 passed; 0 failed; 0 ignored"
+   },
+   {
+    "filter": "ordinary_invocation_control_tests",
+    "summary": "test result: ok. 2 passed; 0 failed; 0 ignored"
+   },
+   {
+    "filter": "ordinary_delegation_retry_tests",
+    "summary": "test result: ok. 1 passed; 0 failed; 0 ignored"
+   },
+   {
+    "filter": "ordinary_command_cell_tests",
+    "summary": "test result: ok. 5 passed; 0 failed; 0 ignored"
+   }
+  ],
+  "w06_groups": [
+   {
+    "filter": "agent_pool::tests::",
+    "summary": "test result: ok. 85 passed; 0 failed; 0 ignored"
+   },
+   {
+    "filter": "tool_assembly::tests::",
+    "summary": "test result: ok. 9 passed; 0 failed; 0 ignored"
+   },
+   {
+    "filter": "state::workspace_transition_tests::",
+    "summary": "test result: ok. 34 passed; 0 failed; 0 ignored"
+   },
+   {
+    "filter": "runtime::tests::",
+    "summary": "test result: ok. 244 passed; 0 failed; 3 ignored"
+   },
+   {
+    "filter": "workspace::runtime::tests::",
+    "summary": "test result: ok. 19 passed; 0 failed; 1 ignored"
+   },
+   {
+    "filter": "evolution::",
+    "summary": "test result: ok. 103 passed; 0 failed; 0 ignored"
+   },
+   {
+    "filter": "extension_control::",
+    "summary": "test result: ok. 34 passed; 0 failed; 0 ignored"
+   },
+   {
+    "filter": "agent_invocation_store::",
+    "summary": "test result: ok. 1 passed; 0 failed; 0 ignored"
+   },
+   {
+    "filter": "restore_validation::tests::",
+    "summary": "test result: ok. 3 passed; 0 failed; 0 ignored"
+   },
+   {
+    "filter": "infra::resolve_subagent_model_tests::",
+    "summary": "test result: ok. 20 passed; 0 failed; 0 ignored"
+   },
+   {
+    "filter": "ordinary_invocation_control_tests",
+    "summary": "test result: ok. 2 passed; 0 failed; 0 ignored"
+   },
+   {
+    "filter": "ordinary_delegation_retry_tests",
+    "summary": "test result: ok. 1 passed; 0 failed; 0 ignored"
+   },
+   {
+    "filter": "ordinary_command_cell_tests",
+    "summary": "test result: ok. 5 passed; 0 failed; 0 ignored"
+   },
+   {
+    "filter": "delegation_scope::tests::",
+    "summary": "test result: ok. 4 passed; 0 failed; 0 ignored"
+   },
+   {
+    "filter": "channel_runtime::management::tests::",
+    "summary": "test result: ok. 19 passed; 0 failed; 0 ignored"
+   }
+  ],
+  "w07_groups": [
+   {
+    "filter": "tasks::task_runtime::weixin_delivery::tests::",
+    "summary": "test result: ok. 21 passed; 0 failed; 0 ignored"
+   },
+   {
+    "filter": "scheduler::runner::tests::",
+    "summary": "test result: ok. 20 passed; 0 failed; 0 ignored"
+   },
+   {
+    "filter": "scheduler::service_tests::",
+    "summary": "test result: ok. 7 passed; 0 failed; 0 ignored"
+   }
+  ],
+  "w08_groups": [
+   {
+    "filter": "chat_event_log::",
+    "summary": "test result: ok. 202 passed; 0 failed; 2 ignored"
+   },
+   {
+    "filter": "state::transcript::",
+    "summary": "test result: ok. 9 passed; 0 failed; 0 ignored"
+   },
+   {
+    "filter": "tool_execution::",
+    "summary": "test result: ok. 43 passed; 0 failed; 0 ignored"
+   },
+   {
+    "filter": "application_backup::tests::",
+    "summary": "test result: ok. 27 passed; 0 failed; 1 ignored"
+   },
+   {
+    "filter": "state::sqlite::tests::",
+    "summary": "test result: ok. 7 passed; 0 failed; 0 ignored"
+   },
+   {
+    "filter": "tasks::task_runtime::restore_validation::tests::",
+    "summary": "test result: ok. 4 passed; 0 failed; 0 ignored"
+   },
+   {
+    "filter": "tasks::task_runtime::executor::",
+    "summary": "test result: ok. 25 passed; 0 failed; 0 ignored"
+   },
+   {
+    "filter": "chat_resources::tests::",
+    "summary": "test result: ok. 20 passed; 0 failed; 0 ignored"
+   }
+  ],
+  "w09_groups": [
+   {
+    "filter": "runtime::tests::",
+    "summary": "test result: ok. 245 passed; 0 failed; 3 ignored"
+   },
+   {
+    "filter": "state::",
+    "summary": "test result: ok. 161 passed; 0 failed; 0 ignored"
+   },
+   {
+    "filter": "scheduler::",
+    "summary": "test result: ok. 59 passed; 0 failed; 0 ignored"
+   },
+   {
+    "filter": "workspace::runtime::tests::",
+    "summary": "test result: ok. 19 passed; 0 failed; 1 ignored"
+   },
+   {
+    "filter": "agent_pool::tests::",
+    "summary": "test result: ok. 85 passed; 0 failed; 0 ignored"
+   },
+   {
+    "filter": "tool_assembly::tests::",
+    "summary": "test result: ok. 9 passed; 0 failed; 0 ignored"
+   },
+   {
+    "filter": "tasks::task_runtime::",
+    "summary": "test result: ok. 1 passed; 0 failed; 0 ignored"
+   }
+  ]
+ },
+ "wave_summaries": {
+  "w05": {
+   "card_results": {
+    "04a": "completed in 19",
+    "05a": "batch-03 fixed; framework tests pass",
+    "05c": "batch-02",
+    "06a": "batch-01 + batch-02 test fix + lead wiring",
+    "06b": "batch-02",
+    "08a": "batch-02",
+    "04b": "batch-02; lead fixed fixture schema order"
+   },
+   "builds": {
+    "04a-08": "exit 0 15m15s",
+    "w05-build4": "exit 0 11m16s (recursion_limit=256 after E0275)",
+    "w05-build5": "exit 0 5m56s",
+    "w05-build6": "exit 0"
+   },
+   "app_core": {
+    "new_26": "26/26 exit 0",
+    "named_reg_39": "39 exit 0 (35 strict match; 4 interleaved receipt stdout)",
+    "groups_first_round": {
+     "evolution": "103",
+     "extension_control": "34",
+     "channel_runtime::management": "73",
+     "weixin_delivery": "19",
+     "weixin_cron": "6",
+     "agent_pool": "85",
+     "state::workspace_transition": "34",
+     "workspace::runtime": "19 passed/1 ignored",
+     "runtime::tests": "244 passed/3 ignored",
+     "infra::resolve_subagent_model_tests": "20",
+     "register": "3"
+    },
+    "04a_broad_rerun": "121 exit 0/120 strict match",
+    "04b_new": "6/6 after fixture reorder",
+    "04b_groups": "agent_invocation_store 21; restore_validation 3; delegation_scope 3; scope_discovery 2; ordinary_invocation_control 2; delegation_retry 1; command_cell 5"
+   },
+   "framework": {
+    "echo_orchestration_sqlite": "609 passed",
+    "echo_orchestration_default": "577 passed",
+    "echo_integration_channels": "525 passed",
+    "scheduler_sqlite_facade": "3 passed",
+    "scheduler_contract": "3 passed",
+    "channel_receipt_contract": "2 passed"
+   },
+   "budget_06a": {
+    "global_chat": {
+     "schema_bytes": 14914,
+     "estimated_tokens": 3728
+    },
+    "global_task_run": {
+     "schema_bytes": 14228,
+     "estimated_tokens": 3557
+    },
+    "workspace_a_chat": {
+     "schema_bytes": 14914,
+     "estimated_tokens": 3728
+    },
+    "workspace_b_chat": {
+     "schema_bytes": 14914,
+     "estimated_tokens": 3728
+    },
+    "limit": "16000 bytes / 4000 tokens"
+   },
+   "fixes_by_lead": [
+    "timezone.rs parse_timezone wrapper (05a)",
+    "lib.rs recursion_limit=256 (Send cycle via weixin_cron OriginalOwners -> ChannelRuntime)",
+    "lib.rs mod tool_assembly + app_state register_scheduler_tools delegation + runtime call moved after cron bind (06a wiring)",
+    "04b fixture: TaskRuntimeStore::open_for_workspace_sqlite before ensure_tool_execution_schema"
+   ],
+   "not_run": [
+    "cargo check feature matrix / examples",
+    "tull all-features",
+    "V03/V04/V05/V10/V12 full acceptance",
+    "performance claims"
+   ]
+  },
+  "w06": {
+   "cards": [
+    "04c",
+    "05b",
+    "06c",
+    "08b",
+    "08c"
+   ],
+   "builds": {
+    "build1": "exit 101: 9 errors (05b 4, 06c 3, 04c 1, 08b 1)",
+    "build2": "exit 0 15m41s after fixes",
+    "build3": "exit 0 after 08b test + init-failure test adaptation"
+   },
+   "new_selectors": {
+    "total": 29,
+    "initial_pass": 28,
+    "fixed": "state::content_inventory::tests::scan_is_read_only -> SELECT total_changes()"
+   },
+   "groups": {
+    "scheduler::tools": "16",
+    "scheduler::management": "5",
+    "scheduler::runner": "19",
+    "channel_runtime::tests": "97",
+    "channel_runtime::management": "19",
+    "channel_runtime::management::lifecycle": "6",
+    "channel_runtime::original_composition_tests": "3",
+    "channel_runtime::reflection_adapter_tests": "1",
+    "channel_runtime::native_message_tests": "29",
+    "chat_driver::tests": "51",
+    "chat_resources::tests": "19",
+    "delegation_scope": "4",
+    "executor": "24",
+    "execution_scope_tests": "12"
+   },
+   "cross_wave_groups": {
+    "agent_pool": 85,
+    "tool_assembly": 9,
+    "state::workspace_transition": 34,
+    "runtime::tests": 244,
+    "workspace::runtime": 19,
+    "evolution": 103,
+    "extension_control": 34,
+    "agent_invocation_store": 21,
+    "restore_validation": 3,
+    "infra": 20,
+    "ordinary_invocation_control": 2,
+    "ordinary_delegation_retry": 1,
+    "ordinary_command_cell": 5,
+    "delegation_scope": 4,
+    "channel_runtime::management": 19
+   },
+   "echo_state": {
+    "content_inventory": 14,
+    "content": 16,
+    "backup": 6,
+    "schema": 10,
+    "db": 30
+   },
+   "lead_fixes": [
+    "state/tests.rs scheduler_init_failure test adapted: corrupt schedule schema instead of ignored legacy backend",
+    "applied 05b I-side snippet in state/app_state.rs (SQLite definitions mode + BindingAdmissionHost)",
+    "state/mod.rs +content_inventory module (by e-08b)"
+   ],
+   "not_run": [
+    "feature matrix checks",
+    "all-features",
+    "demos",
+    "full V03-V13 matrix",
+    "performance",
+    "GUI/Tauri"
+   ]
+  },
+  "w07": {
+   "cards": [
+    "04d",
+    "05d",
+    "05e",
+    "07a"
+   ],
+   "builds": {
+    "build1": "exit 101: 3 errors",
+    "build2": "exit 0 838s",
+    "build3": "exit 0",
+    "build4": "lib exit 0",
+    "build5i": "integration exit 0 after column_names fix",
+    "build6/6i": "exit 0 after q-04d batch-03",
+    "build7i": "exit 0 after C5 redesign"
+   },
+   "new_selectors": {
+    "w07_new": "15/15 after fixes (5e 9, 05b-b4 3, 07a 3)",
+    "04d": "13/13 (contracts 6, queries 4, stream_storage 3) after 3 rounds of test-only fixes"
+   },
+   "tauri": {
+    "gui_check": "exit 0 212s",
+    "tauri_lib_scheduler": "7 passed"
+   },
+   "frontend": {
+    "vitest_focused": "95 passed",
+    "tsc": "pass",
+    "eslint": "pass",
+    "prettier": "pass",
+    "npm_build": "pass",
+    "vitest_full": "4 pre-existing/environment failures"
+   },
+   "regression": {
+    "weixin_delivery": 21,
+    "scheduler_runner": 20,
+    "scheduler_service_tests": 7,
+    "scheduler_tools": 16,
+    "scheduler_management": 5,
+    "chat_driver": 54,
+    "tasks_service": 4,
+    "run_driver": 6,
+    "executor": 24,
+    "execution_scope": 12,
+    "business_tables": 42,
+    "restore_validation": 4,
+    "agent_invocation_store": 21
+   },
+   "not_run": [
+    "V03-V14 full matrix",
+    "all feature matrix",
+    "full vitest",
+    "performance",
+    "real GUI"
+   ]
+  },
+  "w08": {
+   "cards": [
+    "07b",
+    "07c",
+    "07d",
+    "08d"
+   ],
+   "builds": {
+    "build1": "exit 101: 17 errors in 07c test helper visibility",
+    "build2": "exit 0 after moving tests",
+    "build3": "exit 0 after 4 test fixes",
+    "build4": "exit 0 after final 07b test fix"
+   },
+   "new_selectors": {
+    "w08": "23/23 after fixes (07b 11 after +1 new, 07c 6, 08d 6)",
+    "04d_prior": "13/13"
+   },
+   "groups": {
+    "chat_event_log": 202,
+    "state::transcript": 9,
+    "tool_execution": 43,
+    "application_backup": 27,
+    "state::sqlite": 7,
+    "restore_validation": 4,
+    "executor": 25,
+    "chat_resources": 20
+   },
+   "tauri": {
+    "gui_check": "exit 0 172s",
+    "tauri_lib_panels": "30 passed"
+   },
+   "frontend": {
+    "vitest_07d": "54/54 targeted; 310 regression; 36 endpoints; full vitest same 4 pre-existing failures",
+    "tsc/eslint/prettier/build": "pass"
+   },
+   "not_run": [
+    "V05/V07/V09-V14 full matrix",
+    "all-features",
+    "performance",
+    "real GUI"
+   ]
+  },
+  "w09": {
+   "card": "06d",
+   "builds": {
+    "build1": "exit 101: E0599 Agent trait missing in state/shutdown.rs",
+    "build2": "exit 0 after adding use echo_agent::agent::Agent"
+   },
+   "new_selectors": "3/3 (compose_installs_scheduler_and_control_capabilities_before_opening_cron_gate, shutdown_order_is_two_phase_and_never_skips_a_later_owner, startup_receipt_requires_both_weak_owners_and_non_failed_global_binding)",
+   "groups": {
+    "runtime::tests": 245,
+    "state": 161,
+    "scheduler": 59,
+    "workspace::runtime": 19,
+    "agent_pool": 85,
+    "tool_assembly": 9,
+    "tasks::task_runtime": 433
+   },
+   "tauri": {
+    "gui_check": "exit 0 150s",
+    "commands_lib": "203 passed 5 ignored 21 filtered"
+   },
+   "notes": "06d switched gate order: install scheduler/control/channel capabilities before cron_runtime.bind; fail-closed receipts; removed backend arg/open_scheduler_store; moved shutdown/agent_control modules; state 161 includes shutdown/agent_control tests.",
+   "not_run": [
+    "V01/V03/V07/V08/V10/V14 full matrix",
+    "feature matrix",
+    "06d acceptance per matrix"
+   ]
+  }
+ },
+ "rerun_required": {
+  "V01–V14": "09a 全部重跑；V15 属 09b；V16 属 09a/09c。",
+  "09a": [
+   "V01",
+   "V02",
+   "V03",
+   "V04",
+   "V05",
+   "V06",
+   "V07",
+   "V08",
+   "V09",
+   "V10",
+   "V11",
+   "V12",
+   "V13",
+   "V14",
+   "V16"
+  ],
+  "09b": [
+   "V12",
+   "V13",
+   "V15"
+  ],
+  "09c": [
+   "V01",
+   "V16"
+  ],
+  "notes": [
+   "W05–W09 的定向证据可复用为「同源通过」，但不能替代 V 场景：V 矩阵要求汇总/统一验收、真实捕获、规模与反例。",
+   "09a 先校验 x2-inputs.json / input-sha256.txt（V01），再串行执行；任何源码变更 → 受影响 V 重跑（并更新清单，不得在原清单上声称通过）。",
+   "V01 还须包含：dirty 路径、锁/特征、生成输入、命令/输出目录、同组双派/重叠拒绝的证据。",
+   "V14 的 sqlite_business_acceptance::fresh_root_production_assembly 与 V05/V12 的 5000 事件、V15 的 sqlite_business_performance 未在 W05–W09 跑；runbook 的 4 条固定命令仍需 09a/09b 执行。"
+  ]
+ },
+ "pre_09a": [
+  "先校验冻结：从 lp-agent 根运行 `shasum -a 256 -c .echo-semantic/local/architecture-work/X2/batch-01/input-sha256.txt`（149/149），并核对 x2-inputs.json 的 heads（47ecbb11 / dade7edf / 0315259d / 04a63b63）。任何改动或新增产品文件 → V01 失败，停止并重定 input。",
+  "不要用本清单替代 V 验收；不要修改当前工作树、Cargo.lock、DDL、生成目录；09a 如需试验，使用隔离新根 / 独立输出目录。",
+  "09a 的命令用 --locked --offline --jobs≤5，独立 CARGO_TARGET_DIR / HOME / TMP / EKO_DATA_DIR / TS_RS_EXPORT_DIR；关调试信息；同机最多五批；磁盘 <5GiB 暂停；串行矩阵/性能。",
+  "全部 V01–V14 + V16 顺序执行；先编译门（channels,test-utils 与 --no-default-features）再逐项；V 矩阵每项记录命令、exit、结果、证据路径、未测边界。",
+  "必须重跑：--list 核对选择器命中，不能 0 命中；已有定向结果只作参考；修复后回受影响 V。",
+  "确定需要真实 GUI/Tauri IPC/capture 的 V09/V11/V12：使用 scripts/capture-current-wire.py 的原流程；无法取得即记录「未验」，不得以 vitest mock 签通过。",
+  "记录 G01/G02/G03/G04/G05/G08/G13 等缺口的 09a 判定（partial/未验），不得签「C06 同事务完全满足」「C09 字面完全满足」「V08 平台级已验证」「V13 清理通过」。",
+  "V14 / 备份恢复前先确认无其他读者，使用隔离新根；不得触碰用户数据库、真实账号、GUI、SDK 远端。",
+  "结束时保留原失败与重跑；只清理自有 target（记录前后 df、读者为零）。",
+  "09a 前若对缺口做任何实现修复：该变更不在 R01-X2-1 清单内，需重新冻结并更新/新建清单，不得沿用本冻结。"
+ ],
+ "unverified": [
+  "V01–V16 统一验收（09a/09b/09c）全部未跑；本清单只收定向证据。",
+  "feature matrix / all-features / examples(demo) / full vitest（4 个既有环境失败）/ clippy / 全量 rustfmt 未跑。",
+  "sqlite_business_acceptance::fresh_root_production_assembly（ignored，需显式驱动）、five_thousand_native_events_survive_completed_cold_restarts_once、real_http_backlog_keeps_5000_events_and_next_execution_alive、sqlite_business_performance::representative_business_history_matrix 未跑。",
+  "真实 Tauri IPC / GUI / 语音/账号/手机/Provider / SDK Host / 外发投递 / 真实渠道回执未做。",
+  "V03 动态刷新、模型切换真实请求、插件 reload/MCP 刷新后重测；V04 完整资源上限；V05 1k/10k/100k；V10 HITL 超时/用户撤销/尾包/无终态 EOF；V12 10000 片/工具大参数/16384 B 边界；V13 检索与清理；V14 备份还原全矩阵 未统跑。",
+  "C06 同事务绑定（G02）、C09 evidence 事务内重核（G01）、C01 全入口 capture_scope（G03）、C07 F2 回执（G04）、C10 清理端到端（G05）、06d workspace catch-up fail-closed（G06）等已知缺口。",
+  "文档/官网镜像（G13）与 08d external_dependencies/Q1 acceptance（G19）未收口。"
+ ],
+ "superseded_by": {
+  "freeze_id": "R01-X2-2",
+  "state": "draft-interim; 09a 未通过/未签",
+  "recorded_at": "2026-12-19T21:04:04+08:00",
+  "note": "R01-X2-1 在 20:18 文档漂移后失效；R01-X2-2 draft 173 文件 20:42 冻结后 chat_event_log 165/37/2 失败；21:03 未稳定，R01-X2-3 未建。详见 refreeze 与 validation/09a-acceptance.md。"
+ },
+ "refreeze": {
+  "schema": "r01.x2-2-addendum/v1",
+  "freeze_id": "R01-X2-2",
+  "supersedes": "R01-X2-1",
+  "status": "draft-interim-not-passed",
+  "recorded_at": "2026-12-19T21:04:04+08:00",
+  "author": "Q@q-09a (authorized by lead)",
+  "manifest": {
+   "manifest_text": ".echo-semantic/local/architecture-work/coordination/w10-check-01/r01-x2-2/input-sha256.txt",
+   "manifest_json": ".echo-semantic/local/architecture-work/coordination/w10-check-01/r01-x2-2/manifest.json",
+   "count": 173,
+   "bytes": 10505696,
+   "sha256": "a90ac852cae93aba745b00889afff19aeb012c52c7d852eb03addaa83c31c391",
+   "written_at": "2026-12-19T20:42:17+08:00",
+   "categories": {
+    "x2_1_unchanged": 144,
+    "x2_1_changed": 5,
+    "new": 24
+   },
+   "files": [
+    {
+     "path": "echo-agent-cli/docs/doc-parity-manifest.json",
+     "sha256": "d545ad8e455125558bdca2acaddf1de0d8143bfdac9aef41514f7183ffcb49c7",
+     "bytes": 23353,
+     "origin": "R01-X2-2-new"
+    },
+    {
+     "path": "echo-agent-cli/docs/zh/README.md",
+     "sha256": "17fe4d970961a6db67c236fbfdc4531eba4a32e3ce42cd6b614c8b02d5a3043f",
+     "bytes": 3454,
+     "origin": "R01-X2-2-new"
+    },
+    {
+     "path": "echo-agent-cli/docs/zh/adr/0082-architecture-boundaries.md",
+     "sha256": "f2e076405df7be92e1ff265d527025fb978f5f4eaec907e6414f1034b2954589",
+     "bytes": 7682,
+     "origin": "R01-X2-2-new"
+    },
+    {
+     "path": "echo-agent-cli/docs/zh/architecture/overview.md",
+     "sha256": "81fd5e43805e43b1a87718c94ece24a6a266c646e0e149e0ff17d3c523aefed5",
+     "bytes": 37177,
+     "origin": "R01-X2-2-new"
+    },
+    {
+     "path": "echo-agent-cli/docs/zh/architecture/runtime.md",
+     "sha256": "60a646b46b4dab61850ed2f8b09ada86f95344f395a19b4af91e962d8c08f233",
+     "bytes": 63666,
+     "origin": "R01-X2-2-new"
+    },
+    {
+     "path": "echo-agent-cli/docs/zh/architecture/sqlite-tables.md",
+     "sha256": "c838ba87d2fe1e3ffa12c30d333eb5523b211ac6fac7cd369052db364025164c",
+     "bytes": 94709,
+     "origin": "R01-X2-2-new"
+    },
+    {
+     "path": "echo-agent-cli/docs/zh/configuration.md",
+     "sha256": "e14effe249d795db666770dd2eb79bec10b336cd37f6905e378e7fe692d1dd9c",
+     "bytes": 33600,
+     "origin": "R01-X2-2-new"
+    },
+    {
+     "path": "echo-agent-cli/docs/zh/features.md",
+     "sha256": "63902d9d30a5cf8ebf6d02e020c7cb2e02163de792935f9b4a7d4e2c0d6cb986",
+     "bytes": 30652,
+     "origin": "R01-X2-2-new"
+    },
+    {
+     "path": "echo-agent-cli/docs/zh/guides/scheduled-agent-tasks.md",
+     "sha256": "60800e5e9d5cf4b5dcc491f5e3b00c8bba722ead65428941b371566defba306d",
+     "bytes": 8493,
+     "origin": "R01-X2-2-new"
+    },
+    {
+     "path": "echo-agent-cli/echo-agent-app-core/src/agent_pool/pool.rs",
+     "sha256": "82383392389ace0249248cdb34a3920b0f2b11923f9bbc36f578d961c74abb05",
+     "bytes": 116481,
+     "origin": "R01-X2-1"
+    },
+    {
+     "path": "echo-agent-cli/echo-agent-app-core/src/agent_pool/tests.rs",
+     "sha256": "3305428351a4cbac5b4786b74ce95eef37aac40828ec5653647500a5a7e6537e",
+     "bytes": 208980,
+     "origin": "R01-X2-1"
+    },
+    {
+     "path": "echo-agent-cli/echo-agent-app-core/src/application_backup.rs",
+     "sha256": "552dd3a0e879e6d045b6b7e9f1e945f657c10bf4c8c1d022db86371bc68af9cf",
+     "bytes": 223099,
+     "origin": "R01-X2-1"
+    },
+    {
+     "path": "echo-agent-cli/echo-agent-app-core/src/channel_runtime.rs",
+     "sha256": "868e2499fcab2623d9da4d799c637cc5d0f6b17ae370aecb245109a67db5b8fc",
+     "bytes": 24708,
+     "origin": "R01-X2-1"
+    },
+    {
+     "path": "echo-agent-cli/echo-agent-app-core/src/channel_runtime/commands.rs",
+     "sha256": "037f47eec2e9fc3bee4410dcde57d3b164adc7892736eee423bf023695b4fa04",
+     "bytes": 143425,
+     "origin": "R01-X2-1"
+    },
+    {
+     "path": "echo-agent-cli/echo-agent-app-core/src/channel_runtime/execution.rs",
+     "sha256": "8da0e12aaba9b6476bca535a79a476c7d402ec24b779edd8541cdf10c6f9282a",
+     "bytes": 154651,
+     "origin": "R01-X2-1"
+    },
+    {
+     "path": "echo-agent-cli/echo-agent-app-core/src/channel_runtime/ingress.rs",
+     "sha256": "32085ddee59651a2fb61c5154979d976e073385d09be91e2c93aff5c9c665f7e",
+     "bytes": 31355,
+     "origin": "R01-X2-1"
+    },
+    {
+     "path": "echo-agent-cli/echo-agent-app-core/src/channel_runtime/lifecycle.rs",
+     "sha256": "3c765f0434d862d573041bb5b67f6d35d4297e6ca292a94302e3fce7566a140c",
+     "bytes": 36252,
+     "origin": "R01-X2-1"
+    },
+    {
+     "path": "echo-agent-cli/echo-agent-app-core/src/channel_runtime/management.rs",
+     "sha256": "4998cc144d1c9cef13f82e569f3d28e7f3ac2e2426685a0576dd726281c27027",
+     "bytes": 144812,
+     "origin": "R01-X2-1"
+    },
+    {
+     "path": "echo-agent-cli/echo-agent-app-core/src/channel_runtime/management/weixin_auth.rs",
+     "sha256": "7317886fe4b8c1779011a9daa9a798336d2e4feabada5cf090d15ac39ff8e323",
+     "bytes": 94957,
+     "origin": "R01-X2-1"
+    },
+    {
+     "path": "echo-agent-cli/echo-agent-app-core/src/channel_runtime/original_composition_tests.rs",
+     "sha256": "1698b59ebf775b7d76ea3c1f6daecded78a6991b2ae97b5bf1cabb673a6c3a38",
+     "bytes": 7654,
+     "origin": "R01-X2-1"
+    },
+    {
+     "path": "echo-agent-cli/echo-agent-app-core/src/channel_runtime/recovery.rs",
+     "sha256": "8d442ed44cb3249b8fe1e50cacb129c3a92b4f8e632b0c5cb6c0d92f23569551",
+     "bytes": 16978,
+     "origin": "R01-X2-1"
+    },
+    {
+     "path": "echo-agent-cli/echo-agent-app-core/src/channel_runtime/reflection_adapter_tests.rs",
+     "sha256": "4ac4a7e2a31beb8bff7de8f517c3e0e81a51dcf1768a1bce470131301dc98668",
+     "bytes": 588,
+     "origin": "R01-X2-1"
+    },
+    {
+     "path": "echo-agent-cli/echo-agent-app-core/src/channel_runtime/session.rs",
+     "sha256": "7ef7758856d2281de36e37effbf78daaf0773f21f1223c8955de0c170c719e12",
+     "bytes": 51158,
+     "origin": "R01-X2-1"
+    },
+    {
+     "path": "echo-agent-cli/echo-agent-app-core/src/channel_runtime/tests.rs",
+     "sha256": "0c1d5c557cdb6571adcf3d8c945cfe3722e82719934430a5e4541cc371a07ad1",
+     "bytes": 308947,
+     "origin": "R01-X2-1"
+    },
+    {
+     "path": "echo-agent-cli/echo-agent-app-core/src/channel_runtime/weixin_control.rs",
+     "sha256": "9a5218e5d2bc92814023e0d19eb568bfe8938fdc0e9611064a081ce0c54344de",
+     "bytes": 55742,
+     "origin": "R01-X2-1"
+    },
+    {
+     "path": "echo-agent-cli/echo-agent-app-core/src/chat_driver.rs",
+     "sha256": "5f00b13368520f2f0b91e5d0e3ab4f839c2d2f70dabaa69de99114c7cd46a3cd",
+     "bytes": 286538,
+     "origin": "R01-X2-1"
+    },
+    {
+     "path": "echo-agent-cli/echo-agent-app-core/src/chat_driver/preparation.rs",
+     "sha256": "aa455fb5eac1cb9dcbcc1f71530841cff119956c2735b10713cc22cf1ad16149",
+     "bytes": 42851,
+     "origin": "R01-X2-1"
+    },
+    {
+     "path": "echo-agent-cli/echo-agent-app-core/src/chat_driver/settlement.rs",
+     "sha256": "30171a6d38dbc885d465f0efc77ed3844f4b80777a28376878d6f380f7a0c26a",
+     "bytes": 21507,
+     "origin": "R01-X2-1"
+    },
+    {
+     "path": "echo-agent-cli/echo-agent-app-core/src/chat_event_log/chat_event_store.rs",
+     "sha256": "2bafc4c81019df12b644ae00b6af589981d646ac62ddacf053e4427f164887fb",
+     "bytes": 141388,
+     "origin": "R01-X2-2-changed"
+    },
+    {
+     "path": "echo-agent-cli/echo-agent-app-core/src/chat_event_log/event.rs",
+     "sha256": "8d0cf94512c3a49ca319e2dd97e3930a6d2878ba4c2fe4f8286e808b5946753d",
+     "bytes": 34839,
+     "origin": "R01-X2-2-new"
+    },
+    {
+     "path": "echo-agent-cli/echo-agent-app-core/src/chat_event_log/journal.rs",
+     "sha256": "eb3d6f65cd61cd63b5f185de6810f0ac01fe541e28f9e890838bf3856d9b6d93",
+     "bytes": 175251,
+     "origin": "R01-X2-2-changed"
+    },
+    {
+     "path": "echo-agent-cli/echo-agent-app-core/src/chat_event_log/mod.rs",
+     "sha256": "d0e4b7b4cb868370b46c052fe4e3b66b78e0157dcd726aabf198b544255e5af9",
+     "bytes": 3185,
+     "origin": "R01-X2-1"
+    },
+    {
+     "path": "echo-agent-cli/echo-agent-app-core/src/chat_event_log/native_anchor_refs.rs",
+     "sha256": "a317636e66e92037c5e1d63fba65676e01201b6e1f05690ea0d90198b803e025",
+     "bytes": 18518,
+     "origin": "R01-X2-2-new"
+    },
+    {
+     "path": "echo-agent-cli/echo-agent-app-core/src/chat_event_log/native_display.rs",
+     "sha256": "e83979d768c6c8596d502bca6f672f99d41b63217ffd6882f71500ddba693ba8",
+     "bytes": 74126,
+     "origin": "R01-X2-2-new"
+    },
+    {
+     "path": "echo-agent-cli/echo-agent-app-core/src/chat_event_log/presentation_tests.rs",
+     "sha256": "abaec68b270488386b6652d59aa717bfc52a88e462fc3df2286e3f688be603cb",
+     "bytes": 49627,
+     "origin": "R01-X2-2-new"
+    },
+    {
+     "path": "echo-agent-cli/echo-agent-app-core/src/chat_event_log/projection.rs",
+     "sha256": "db3b78968b0691d2d28ec1af28d25fc8d5af065e4d67ce3bc2ae32fe3159e7e0",
+     "bytes": 132809,
+     "origin": "R01-X2-2-changed"
+    },
+    {
+     "path": "echo-agent-cli/echo-agent-app-core/src/chat_event_log/retention.rs",
+     "sha256": "8e93f4080e3b0db27d9a23d33d0d4ba2d673eef159d7148a9e3d4b0c5fc0c5d6",
+     "bytes": 34195,
+     "origin": "R01-X2-1"
+    },
+    {
+     "path": "echo-agent-cli/echo-agent-app-core/src/chat_event_log/tests.rs",
+     "sha256": "5812fa85b123ce98e0993fd4ad19cba7908c66195f4c725126ccfb649c93a6d6",
+     "bytes": 197733,
+     "origin": "R01-X2-2-new"
+    },
+    {
+     "path": "echo-agent-cli/echo-agent-app-core/src/chat_preview.rs",
+     "sha256": "54986c1cc2d2a61e81cc47aaa8baea70529948cbcd33d43c0d2bffe8b8f0cadf",
+     "bytes": 38099,
+     "origin": "R01-X2-2-new"
+    },
+    {
+     "path": "echo-agent-cli/echo-agent-app-core/src/chat_resources.rs",
+     "sha256": "9c55d7c1f9e60641d2c97aeab37c8655bcc970cc7dc4873eec677d418e7b2500",
+     "bytes": 127039,
+     "origin": "R01-X2-1"
+    },
+    {
+     "path": "echo-agent-cli/echo-agent-app-core/src/conversation_deletion.rs",
+     "sha256": "1ab25b841274345765bd788391b034d20f62afcd284408d47fd287af8af15bea",
+     "bytes": 129902,
+     "origin": "R01-X2-1"
+    },
+    {
+     "path": "echo-agent-cli/echo-agent-app-core/src/delegation_scope.rs",
+     "sha256": "9d0f57614a829cbf2d04b88255922ddf8e9fcecf9bd76db2ed28b964449c7903",
+     "bytes": 55625,
+     "origin": "R01-X2-1"
+    },
+    {
+     "path": "echo-agent-cli/echo-agent-app-core/src/evolution/background_review_owner.rs",
+     "sha256": "f4f2e12a263039109654810c113015602b44f2e7ee65b349b18509522145a245",
+     "bytes": 52091,
+     "origin": "R01-X2-1"
+    },
+    {
+     "path": "echo-agent-cli/echo-agent-app-core/src/evolution/managed_memory.rs",
+     "sha256": "6e029dfa67e3277ae7defbf9412bd9045d2f6e28a3e821afa47c2aa0f0ea4a75",
+     "bytes": 19105,
+     "origin": "R01-X2-1"
+    },
+    {
+     "path": "echo-agent-cli/echo-agent-app-core/src/evolution/mod.rs",
+     "sha256": "99a08f5fd8fc43d1306c11a0a7a013a93b75ce87b15f062ddc73f76983a0863b",
+     "bytes": 2164,
+     "origin": "R01-X2-1"
+    },
+    {
+     "path": "echo-agent-cli/echo-agent-app-core/src/evolution/projection.rs",
+     "sha256": "a651f5d2c1d553b77fd1561924af25f96323a9c910d79dacc25b3b9458e595cf",
+     "bytes": 29452,
+     "origin": "R01-X2-1"
+    },
+    {
+     "path": "echo-agent-cli/echo-agent-app-core/src/evolution/recovery.rs",
+     "sha256": "24ebf7007643272c0371f68674dc94de332e8598f99391f98b662b46d8f483bf",
+     "bytes": 8526,
+     "origin": "R01-X2-1"
+    },
+    {
+     "path": "echo-agent-cli/echo-agent-app-core/src/evolution/review_integration.rs",
+     "sha256": "3edfd6ab2c34970e1d4f2441a4bb5781defa1084962c2a85db32ff9a47f1e8c2",
+     "bytes": 200555,
+     "origin": "R01-X2-1"
+    },
+    {
+     "path": "echo-agent-cli/echo-agent-app-core/src/evolution/rule_promoter.rs",
+     "sha256": "cc58e913aa70f13d3c4ed4ce16108d4faca045ce6aa0c5d90d6327d9eed4d122",
+     "bytes": 79861,
+     "origin": "R01-X2-1"
+    },
+    {
+     "path": "echo-agent-cli/echo-agent-app-core/src/evolution/skill_lifecycle.rs",
+     "sha256": "90cd24fd830b720f2b36228b3cfff604068bfaf75d8497fe6eb38ad790eaaba0",
+     "bytes": 61992,
+     "origin": "R01-X2-1"
+    },
+    {
+     "path": "echo-agent-cli/echo-agent-app-core/src/extension_control/policy.rs",
+     "sha256": "5d4d1955d8d60706508347ab6f6360739b24bc36f7e276af46df0205ee15389e",
+     "bytes": 4064,
+     "origin": "R01-X2-1"
+    },
+    {
+     "path": "echo-agent-cli/echo-agent-app-core/src/extension_control/service.rs",
+     "sha256": "464ebca854e3ed13d3aa7f3d2390e22eab27c53354067cf518a353b31aeaa530",
+     "bytes": 68377,
+     "origin": "R01-X2-1"
+    },
+    {
+     "path": "echo-agent-cli/echo-agent-app-core/src/extension_control/types.rs",
+     "sha256": "2907eb0c1b2aa56ace3db3487730cbab84baf1542af1895ec39549f4fb483e1d",
+     "bytes": 10533,
+     "origin": "R01-X2-1"
+    },
+    {
+     "path": "echo-agent-cli/echo-agent-app-core/src/infra/llm.rs",
+     "sha256": "ba0e5c772be25e96d2a0c974845b84f7e67a61a559b365f7f0e3d68f53cd69b7",
+     "bytes": 18623,
+     "origin": "R01-X2-1"
+    },
+    {
+     "path": "echo-agent-cli/echo-agent-app-core/src/infra/tests.rs",
+     "sha256": "400b9963eb3be3ad2482e0426ae0d8873584dfdb34e808a751433d1143d7332b",
+     "bytes": 130177,
+     "origin": "R01-X2-1"
+    },
+    {
+     "path": "echo-agent-cli/echo-agent-app-core/src/lib.rs",
+     "sha256": "da8877a95ac6fe1b3ce2e02ff95bf7b9b57e70ae4e3bfad1ab52b49fd8424d5d",
+     "bytes": 4788,
+     "origin": "R01-X2-1"
+    },
+    {
+     "path": "echo-agent-cli/echo-agent-app-core/src/notifications/delivery.rs",
+     "sha256": "e4541874543f2e46010c47b7e8b24a730a19f2c6e760ffe29bf09efb8aecb601",
+     "bytes": 14643,
+     "origin": "R01-X2-1"
+    },
+    {
+     "path": "echo-agent-cli/echo-agent-app-core/src/notifications/destination.rs",
+     "sha256": "2d6b1524e20e698162ac45080108b8ad97baa8a08a4f9d81250e13f6fc577005",
+     "bytes": 26023,
+     "origin": "R01-X2-1"
+    },
+    {
+     "path": "echo-agent-cli/echo-agent-app-core/src/notifications/mod.rs",
+     "sha256": "c94b463553639e6841df589edd8f45e2d08c57af6e9d22a9db1d6066f130a3d5",
+     "bytes": 306,
+     "origin": "R01-X2-1"
+    },
+    {
+     "path": "echo-agent-cli/echo-agent-app-core/src/plugin_runtime/publication.rs",
+     "sha256": "e048f3ec3046a4761c5fdd10cc3989df65c6397f6816bcc015a408e3c45bc5d3",
+     "bytes": 18676,
+     "origin": "R01-X2-1"
+    },
+    {
+     "path": "echo-agent-cli/echo-agent-app-core/src/plugin_runtime/runtime.rs",
+     "sha256": "31229305f1b0c8fcc670a00cc92a571c544166abd7b179b337b38de04ba2183a",
+     "bytes": 130619,
+     "origin": "R01-X2-1"
+    },
+    {
+     "path": "echo-agent-cli/echo-agent-app-core/src/run_driver.rs",
+     "sha256": "f6e8dace52ed74fc29612e4420dac02791e752df153a98058297bb9e3a4b7a56",
+     "bytes": 23076,
+     "origin": "R01-X2-1"
+    },
+    {
+     "path": "echo-agent-cli/echo-agent-app-core/src/runtime.rs",
+     "sha256": "acdbf54c31f51db556c87bf50f50c6f23eb5bb7a4d82c30d8d562e01462e17cc",
+     "bytes": 195565,
+     "origin": "R01-X2-1"
+    },
+    {
+     "path": "echo-agent-cli/echo-agent-app-core/src/scheduler/binding.rs",
+     "sha256": "f9b5d87d9d50a0484216ccf65f806d997cd03c8c750c8a042c199bfc404a965c",
+     "bytes": 19140,
+     "origin": "R01-X2-1"
+    },
+    {
+     "path": "echo-agent-cli/echo-agent-app-core/src/scheduler/management.rs",
+     "sha256": "e992949ec3b53827211451623f9e9a93138d4b51824942f4b76252d5ad65949c",
+     "bytes": 20653,
+     "origin": "R01-X2-1"
+    },
+    {
+     "path": "echo-agent-cli/echo-agent-app-core/src/scheduler/mod.rs",
+     "sha256": "cec1cc9519c9b254071c314431fadfede05525088641fbf037092d3a120fe038",
+     "bytes": 5939,
+     "origin": "R01-X2-1"
+    },
+    {
+     "path": "echo-agent-cli/echo-agent-app-core/src/scheduler/notifications.rs",
+     "sha256": "18336adccb64d9b9e41fd6bdb3f6bc544ab0662952fa054ecb3222e6d62a6f9a",
+     "bytes": 13153,
+     "origin": "R01-X2-1"
+    },
+    {
+     "path": "echo-agent-cli/echo-agent-app-core/src/scheduler/runner.rs",
+     "sha256": "aba8845fa0315dd92f8ae167e30c82853d3986ff053de4a1a1837835b16fd701",
+     "bytes": 141097,
+     "origin": "R01-X2-1"
+    },
+    {
+     "path": "echo-agent-cli/echo-agent-app-core/src/scheduler/runtime_binding.rs",
+     "sha256": "9e59717cb34e9ec7cb0b72e5b2f1bfcd39e9cca3d8a3135e103e323983c58247",
+     "bytes": 3785,
+     "origin": "R01-X2-1"
+    },
+    {
+     "path": "echo-agent-cli/echo-agent-app-core/src/scheduler/service.rs",
+     "sha256": "f86cbef3da45f5e186b7bb266f4ce03695fa8f82ba5734c7c675f5d4dc4523ca",
+     "bytes": 51817,
+     "origin": "R01-X2-1"
+    },
+    {
+     "path": "echo-agent-cli/echo-agent-app-core/src/scheduler/service_tests.rs",
+     "sha256": "51e40ddf0fa37e2d8913c4f07ef25337b1f85bcfe1bbda85062d98309750282c",
+     "bytes": 20811,
+     "origin": "R01-X2-1"
+    },
+    {
+     "path": "echo-agent-cli/echo-agent-app-core/src/scheduler/tools.rs",
+     "sha256": "93c9b4c948513409c3d88014e3c5b231ea9ff78a0056a429df71007f66b5f8d0",
+     "bytes": 45416,
+     "origin": "R01-X2-1"
+    },
+    {
+     "path": "echo-agent-cli/echo-agent-app-core/src/scheduler/tools/schema.rs",
+     "sha256": "b1a51910545d0c87d5e226fa7826c964618c9e901948c5307d87cd0cda2375ce",
+     "bytes": 15348,
+     "origin": "R01-X2-1"
+    },
+    {
+     "path": "echo-agent-cli/echo-agent-app-core/src/scheduler/tools/selection.rs",
+     "sha256": "70f7354eb5626c6c66e4a35e0115936afdcd2a7d55a9b8de86fa171c4bc75ffc",
+     "bytes": 8843,
+     "origin": "R01-X2-1"
+    },
+    {
+     "path": "echo-agent-cli/echo-agent-app-core/src/state/agent_control.rs",
+     "sha256": "bc7fcc4aa7dea193c8f9fb61500e6637bab845d86d49dfc05da815e38918ad53",
+     "bytes": 9061,
+     "origin": "R01-X2-1"
+    },
+    {
+     "path": "echo-agent-cli/echo-agent-app-core/src/state/app_state.rs",
+     "sha256": "3d456f7a64701fad5c39be58091d18768a0ff4340db8f6d1b6487976e58c392a",
+     "bytes": 313560,
+     "origin": "R01-X2-1"
+    },
+    {
+     "path": "echo-agent-cli/echo-agent-app-core/src/state/composition.rs",
+     "sha256": "792bc3dd747cc4a1269b875b3b89950e759a2f4cd3a692518d3f952ac91fe441",
+     "bytes": 17468,
+     "origin": "R01-X2-1"
+    },
+    {
+     "path": "echo-agent-cli/echo-agent-app-core/src/state/content_inventory.rs",
+     "sha256": "eb1ff1c9cb032361d14f919eecac6a4535f2fdf1e1b688a40fd5407dfdef8a17",
+     "bytes": 79407,
+     "origin": "R01-X2-1"
+    },
+    {
+     "path": "echo-agent-cli/echo-agent-app-core/src/state/content_inventory_tests.rs",
+     "sha256": "32b17c9e317fc2e4c0c54968471b14d7747e6bd1b7b7f2192ae98970f16679ce",
+     "bytes": 28456,
+     "origin": "R01-X2-1"
+    },
+    {
+     "path": "echo-agent-cli/echo-agent-app-core/src/state/mod.rs",
+     "sha256": "72b831d20fc35105bf2a42c9acb5eaebdfe0c1ed8abc3a436b21d3dae5583294",
+     "bytes": 802,
+     "origin": "R01-X2-1"
+    },
+    {
+     "path": "echo-agent-cli/echo-agent-app-core/src/state/shutdown.rs",
+     "sha256": "68eeff761c7cf88d643df0e02b0a2e2c1bda12053f561f40b8bb9fd81e65b5f6",
+     "bytes": 18238,
+     "origin": "R01-X2-1"
+    },
+    {
+     "path": "echo-agent-cli/echo-agent-app-core/src/state/tests.rs",
+     "sha256": "1248d444281dde8af19f98b6ac0b1946659de0b90b4d67d9239fbdc3f1894ced",
+     "bytes": 398707,
+     "origin": "R01-X2-1"
+    },
+    {
+     "path": "echo-agent-cli/echo-agent-app-core/src/state/transcript/conversation.rs",
+     "sha256": "6a1eba4e864c22d3993a39c0cffdd1dace4fe9049f6a41c5337c88c278406ab4",
+     "bytes": 63897,
+     "origin": "R01-X2-1"
+    },
+    {
+     "path": "echo-agent-cli/echo-agent-app-core/src/state/workspace_service.rs",
+     "sha256": "fc4dcd06cefeac73e289fa2ca520df63466261900f2e5c2edf9f8f7b2cbd02ba",
+     "bytes": 39146,
+     "origin": "R01-X2-1"
+    },
+    {
+     "path": "echo-agent-cli/echo-agent-app-core/src/stream_storage_tests.rs",
+     "sha256": "2279b12b6a419dedfdfd4fc611509aaef1cd256cbd86df8c6fbdcd4c7bc77dd0",
+     "bytes": 45219,
+     "origin": "R01-X2-1"
+    },
+    {
+     "path": "echo-agent-cli/echo-agent-app-core/src/tasks/service.rs",
+     "sha256": "6758e1112f5f8de728eb32ae70258328eefccc9d6ade9ad5d56dfee8ca7af0a0",
+     "bytes": 48200,
+     "origin": "R01-X2-1"
+    },
+    {
+     "path": "echo-agent-cli/echo-agent-app-core/src/tasks/task_runtime/agent_invocation_store.rs",
+     "sha256": "d82923911fa49d4cde244178c7688dce7bc075d35d6c6ed230ac0e31ffe15c87",
+     "bytes": 138047,
+     "origin": "R01-X2-1"
+    },
+    {
+     "path": "echo-agent-cli/echo-agent-app-core/src/tasks/task_runtime/business_tables/authority.rs",
+     "sha256": "5a22899892a29fe3ff6aae09e0b707ed155330faeafeca6639babc31a70a07e1",
+     "bytes": 20040,
+     "origin": "R01-X2-1"
+    },
+    {
+     "path": "echo-agent-cli/echo-agent-app-core/src/tasks/task_runtime/business_tables/mod.rs",
+     "sha256": "eea2174e495722b89659b3b9b018eccc55d644d96fc9fce5b7caeb3774909238",
+     "bytes": 8172,
+     "origin": "R01-X2-1"
+    },
+    {
+     "path": "echo-agent-cli/echo-agent-app-core/src/tasks/task_runtime/business_tables/result_notice.rs",
+     "sha256": "ed8691e90a8a189eecbb03ace94dea732528aaea2b24d435013740651923f098",
+     "bytes": 26806,
+     "origin": "R01-X2-1"
+    },
+    {
+     "path": "echo-agent-cli/echo-agent-app-core/src/tasks/task_runtime/business_tables/shadow.rs",
+     "sha256": "5f38389e1b43b863c8c74589726ccac48d5f99b9da23a2f450ef98a6b9d4b766",
+     "bytes": 28983,
+     "origin": "R01-X2-1"
+    },
+    {
+     "path": "echo-agent-cli/echo-agent-app-core/src/tasks/task_runtime/business_tables/state.rs",
+     "sha256": "fe6220ce763ff21eca47d3a4017d29deeec2ddf9fa087adf74ef83de55ef6d76",
+     "bytes": 6909,
+     "origin": "R01-X2-1"
+    },
+    {
+     "path": "echo-agent-cli/echo-agent-app-core/src/tasks/task_runtime/business_tables/store.rs",
+     "sha256": "6cb8d54be61040a415b204ab960834a132853cf1819a9e6b687e467c38af1128",
+     "bytes": 104444,
+     "origin": "R01-X2-1"
+    },
+    {
+     "path": "echo-agent-cli/echo-agent-app-core/src/tasks/task_runtime/business_tables/tests.rs",
+     "sha256": "3e100d1e0a0ce4180cdc642938300ed09b38aaf6d3d1cf7cfb383312a6326f7e",
+     "bytes": 50824,
+     "origin": "R01-X2-1"
+    },
+    {
+     "path": "echo-agent-cli/echo-agent-app-core/src/tasks/task_runtime/event_rebuild.rs",
+     "sha256": "b208baef6d54fce50ba8cc9eb58109cbade44f77111182d0f8adbacc1ef262d9",
+     "bytes": 68922,
+     "origin": "R01-X2-1"
+    },
+    {
+     "path": "echo-agent-cli/echo-agent-app-core/src/tasks/task_runtime/executor/dispatch.rs",
+     "sha256": "fe303b96a95916cf9fafe292d5e16eac7f2394ab823140e577efae2466c5dbeb",
+     "bytes": 49182,
+     "origin": "R01-X2-1"
+    },
+    {
+     "path": "echo-agent-cli/echo-agent-app-core/src/tasks/task_runtime/executor/events.rs",
+     "sha256": "01185832b14cbbefbb61c2ca2713cd095a14b20c437eff9ff19ffd31a4b3f81f",
+     "bytes": 35648,
+     "origin": "R01-X2-1"
+    },
+    {
+     "path": "echo-agent-cli/echo-agent-app-core/src/tasks/task_runtime/executor/limits.rs",
+     "sha256": "713bec1bdc2690bcea7d561788ffa1ec19123f0d45fa5158c883809bdb3e0d72",
+     "bytes": 19406,
+     "origin": "R01-X2-1"
+    },
+    {
+     "path": "echo-agent-cli/echo-agent-app-core/src/tasks/task_runtime/executor/run_contract_tests.rs",
+     "sha256": "f10ea6b5461a59bc2ce379cdabc2f19d598ce484bde14030b2dd05d7e145157e",
+     "bytes": 90994,
+     "origin": "R01-X2-1"
+    },
+    {
+     "path": "echo-agent-cli/echo-agent-app-core/src/tasks/task_runtime/file_store.rs",
+     "sha256": "29535ec497effb0f6c03eb69c72efd8a4a39eec54330de6107a1bc3e3399b574",
+     "bytes": 17119,
+     "origin": "R01-X2-1"
+    },
+    {
+     "path": "echo-agent-cli/echo-agent-app-core/src/tasks/task_runtime/register.rs",
+     "sha256": "d80604b69056782eaf8f9e74f7d3e239b654097232363b50c108556c53b2cdbf",
+     "bytes": 6722,
+     "origin": "R01-X2-1"
+    },
+    {
+     "path": "echo-agent-cli/echo-agent-app-core/src/tasks/task_runtime/restore_validation.rs",
+     "sha256": "e8f5253a36853cd087490217ce1e35481c1fcb1aa66b812f0a13871f1df3d5fb",
+     "bytes": 12217,
+     "origin": "R01-X2-1"
+    },
+    {
+     "path": "echo-agent-cli/echo-agent-app-core/src/tasks/task_runtime/restore_validation_tests.rs",
+     "sha256": "0e6fee913072fd86d053ac28094d9e07ba1028fe5d9ed2b204f817f765296322",
+     "bytes": 15146,
+     "origin": "R01-X2-1"
+    },
+    {
+     "path": "echo-agent-cli/echo-agent-app-core/src/tasks/task_runtime/store/runtime.rs",
+     "sha256": "6a28db29ecde555398d1fa62602a045cec26ef47587a5c2f1041060e608554e7",
+     "bytes": 284469,
+     "origin": "R01-X2-1"
+    },
+    {
+     "path": "echo-agent-cli/echo-agent-app-core/src/tasks/task_runtime/turn_lifecycle.rs",
+     "sha256": "1350a484a6a6ed2a5ef4ba7693d9b8cadfc72b56aaf4d23abc9a2234fedb08c8",
+     "bytes": 16172,
+     "origin": "R01-X2-1"
+    },
+    {
+     "path": "echo-agent-cli/echo-agent-app-core/src/tasks/task_runtime/weixin_delivery.rs",
+     "sha256": "318f16d5cf4770b452baffcb281b7f8c9cd6fed348035763d8535d233f30404f",
+     "bytes": 121862,
+     "origin": "R01-X2-1"
+    },
+    {
+     "path": "echo-agent-cli/echo-agent-app-core/src/tool_assembly.rs",
+     "sha256": "077c2377c6e90b07f2a3b4dbe5bae5d824569f57dac3e73f180e4a2c614e1727",
+     "bytes": 45620,
+     "origin": "R01-X2-2-changed"
+    },
+    {
+     "path": "echo-agent-cli/echo-agent-app-core/src/tool_execution.rs",
+     "sha256": "6476883104796511a41af0fc33a5639c1f6b73981116c56cb19b1edad1aad50f",
+     "bytes": 252600,
+     "origin": "R01-X2-1"
+    },
+    {
+     "path": "echo-agent-cli/echo-agent-app-core/src/weixin_cron.rs",
+     "sha256": "453cb2c7837ce6e6d36f69afe3a202398081fd689522702b03d27a30a3ea4513",
+     "bytes": 46524,
+     "origin": "R01-X2-1"
+    },
+    {
+     "path": "echo-agent-cli/echo-agent-app-core/tests/architecture_contracts.rs",
+     "sha256": "9231cc20c57fda73e3c8e9d6e2fe0e874aab26b19c4f2649fc0f18fe86b9926a",
+     "bytes": 49471,
+     "origin": "R01-X2-1"
+    },
+    {
+     "path": "echo-agent-cli/echo-agent-app-core/tests/architecture_queries.rs",
+     "sha256": "12953d0b6c712cef358e26683e572c0d9536ef55c6d59e715ee0f501e2215545",
+     "bytes": 16549,
+     "origin": "R01-X2-1"
+    },
+    {
+     "path": "echo-agent-cli/echo-agent-app-core/tests/support/architecture_fixtures.rs",
+     "sha256": "cc7ec3dea5e6714ceb727c234563219e7925e86a6b2dd5b264f50a247438fbdd",
+     "bytes": 21767,
+     "origin": "R01-X2-1"
+    },
+    {
+     "path": "echo-agent-cli/src/tauri/commands/channels.rs",
+     "sha256": "86d2012577a9a6cf131af3aa4da4d8f7d20d944b9edaad3d256089792042a0ae",
+     "bytes": 16876,
+     "origin": "R01-X2-1"
+    },
+    {
+     "path": "echo-agent-cli/src/tauri/commands/chat.rs",
+     "sha256": "a57e23ee79fea6d8750d79f97a232125864f1a2f250e72ddc2a4e852c864d6bc",
+     "bytes": 184763,
+     "origin": "R01-X2-2-new"
+    },
+    {
+     "path": "echo-agent-cli/src/tauri/commands/panels.rs",
+     "sha256": "2f20365a31a977e4a1ff84d89d7316f24a1bcf5fb97dede213438770c2e5b5ec",
+     "bytes": 147713,
+     "origin": "R01-X2-1"
+    },
+    {
+     "path": "echo-agent-cli/src/tauri/commands/scheduler.rs",
+     "sha256": "067673a2831dd559f9db7cdee80a146b5b401b3e8d010f58de85e01eea00cd51",
+     "bytes": 41553,
+     "origin": "R01-X2-1"
+    },
+    {
+     "path": "echo-agent-cli/src/tauri/mod.rs",
+     "sha256": "8ec71a5ae9b360b9f4da91d80ebe6d7bb9eeceaf1fcfd5f568126f97c382ffc8",
+     "bytes": 24050,
+     "origin": "R01-X2-1"
+    },
+    {
+     "path": "echo-agent-cli/web-frontend/src/api/endpoints.ts",
+     "sha256": "be8c1e92e0002e1cdc05a4424d2bd7fdcaacd69fd1fedcd0dc34aea9ea6ca115",
+     "bytes": 136155,
+     "origin": "R01-X2-1"
+    },
+    {
+     "path": "echo-agent-cli/web-frontend/src/api/evolution-invoke-contract.test.ts",
+     "sha256": "1cff6c348b0c6d95b59c84f4cf599e1f92e46ec3a19f8d069308df08900dee37",
+     "bytes": 10486,
+     "origin": "R01-X2-1"
+    },
+    {
+     "path": "echo-agent-cli/web-frontend/src/api/scheduler-invoke-contract.test.ts",
+     "sha256": "8641384c96000adeb34c11d63fae7c25d80a1129c789a2515b21777c48555814",
+     "bytes": 14279,
+     "origin": "R01-X2-1"
+    },
+    {
+     "path": "echo-agent-cli/web-frontend/src/api/weixin-invoke-contract.test.ts",
+     "sha256": "d8014c8b3aaeb69aa16dfaa49d8e4b7f38f3a498c30a464306ad9205c5d8dcb0",
+     "bytes": 14810,
+     "origin": "R01-X2-1"
+    },
+    {
+     "path": "echo-agent-cli/web-frontend/src/components/evolution/EvolutionPanel.test.tsx",
+     "sha256": "6cbca85eca9c8899fb91d8f6c1b8aba8aa743285a2255ffc63b0e322c97251a6",
+     "bytes": 40081,
+     "origin": "R01-X2-1"
+    },
+    {
+     "path": "echo-agent-cli/web-frontend/src/components/evolution/EvolutionPanel.tsx",
+     "sha256": "07516c07eb0acdf6c32b0bbe28580cadef0a78b5252302ad5ee0dae1a13a4a8f",
+     "bytes": 50146,
+     "origin": "R01-X2-1"
+    },
+    {
+     "path": "echo-agent-cli/web-frontend/src/components/evolution/ManagedMemorySection.test.tsx",
+     "sha256": "bfab5f4b08b61350691c7468b3eb1501b6d0f3bf12c9a2f7d5cca297083a867c",
+     "bytes": 12792,
+     "origin": "R01-X2-1"
+    },
+    {
+     "path": "echo-agent-cli/web-frontend/src/components/evolution/ManagedMemorySection.tsx",
+     "sha256": "d9118e6991082ad6cbb4b9565410b6208633dcf517a00fc3458fddaedc077f02",
+     "bytes": 17001,
+     "origin": "R01-X2-1"
+    },
+    {
+     "path": "echo-agent-cli/web-frontend/src/components/evolution/RuleSuggestions.tsx",
+     "sha256": "12708dc75e7221c2af4004a2cff0cc0268f86a5711f46143f5a25f96a36edeef",
+     "bytes": 5346,
+     "origin": "R01-X2-1"
+    },
+    {
+     "path": "echo-agent-cli/web-frontend/src/components/evolution/SkillSuggestions.tsx",
+     "sha256": "6bf28e651f26768245f129805ca9410982961cf9466e39c90687596e54551a69",
+     "bytes": 7948,
+     "origin": "R01-X2-1"
+    },
+    {
+     "path": "echo-agent-cli/web-frontend/src/components/scheduler/NotificationReceipt.tsx",
+     "sha256": "9460e930e921edc194e75dab3f3520f61fff66e889b44428cfec6855d753e99e",
+     "bytes": 5114,
+     "origin": "R01-X2-1"
+    },
+    {
+     "path": "echo-agent-cli/web-frontend/src/components/scheduler/SchedulerHistory.test.tsx",
+     "sha256": "8ac9149e01a88eff04bffa3867cad5927d3a18aae2e014fe090ddbdb3befdeff",
+     "bytes": 19461,
+     "origin": "R01-X2-1"
+    },
+    {
+     "path": "echo-agent-cli/web-frontend/src/components/scheduler/SchedulerHistory.tsx",
+     "sha256": "ad3f234fe3a2de41319a219c2c231d20f089344ff5591e05b98c8322615db1f7",
+     "bytes": 9110,
+     "origin": "R01-X2-1"
+    },
+    {
+     "path": "echo-agent-cli/web-frontend/src/components/scheduler/SchedulerPanel.test.tsx",
+     "sha256": "9e674e3a7b2fd0e19718d0fb216d18e8c960dd649452c13f7576712c9c0134a6",
+     "bytes": 25259,
+     "origin": "R01-X2-1"
+    },
+    {
+     "path": "echo-agent-cli/web-frontend/src/components/scheduler/SchedulerPanel.tsx",
+     "sha256": "4a9779321ba22b1ccb8e8f9fc8554876edc27a4f45be17f5bce071139bdc0d25",
+     "bytes": 39951,
+     "origin": "R01-X2-1"
+    },
+    {
+     "path": "echo-agent-cli/web-frontend/src/components/scheduler/WeixinNotification.test.tsx",
+     "sha256": "b2dd557afd53c46763f2af88d980e3589592933fcf388b8936bd2aee8bd47d7d",
+     "bytes": 24514,
+     "origin": "R01-X2-1"
+    },
+    {
+     "path": "echo-agent-cli/web-frontend/src/components/scheduler/WeixinNotification.tsx",
+     "sha256": "eb56cc317ce4f0f4de29793919042712eb7dda135acf66bfcf761f59c65ab1f5",
+     "bytes": 12498,
+     "origin": "R01-X2-1"
+    },
+    {
+     "path": "echo-agent-cli/web-frontend/src/hooks/chatEventSequencer.test.ts",
+     "sha256": "dc57587b1e7a4177c4c48aec8a9397e6fdb4c3857ecc935ac06c4e37bf5c7259",
+     "bytes": 9975,
+     "origin": "R01-X2-2-new"
+    },
+    {
+     "path": "echo-agent-cli/web-frontend/src/hooks/chatEventSequencer.ts",
+     "sha256": "c327e92cea89afdd9754296d326475b56b90a75340b34a8aae4cbd7851b440cd",
+     "bytes": 6813,
+     "origin": "R01-X2-2-new"
+    },
+    {
+     "path": "echo-agent-cli/web-frontend/src/hooks/useTauriChat.ts",
+     "sha256": "c32c12f68c94f8f5fa5da61d32189444e49825520d8bd841ffefa70a49620c6e",
+     "bytes": 85420,
+     "origin": "R01-X2-2-new"
+    },
+    {
+     "path": "echo-agent-cli/web-frontend/src/stores/conversationStore.ts",
+     "sha256": "d1aba674342bf0adbb5882ddb186acd70ab00b27c6ba9534da69bb3816c53e09",
+     "bytes": 128259,
+     "origin": "R01-X2-2-new"
+    },
+    {
+     "path": "echo-agent-cli/web-frontend/src/types/api.ts",
+     "sha256": "3ff61675a9feac346368333d26a3f4849b18465b60ab58ea71c1fe172eedfa21",
+     "bytes": 53356,
+     "origin": "R01-X2-2-changed"
+    },
+    {
+     "path": "echo-agent/docs/adr/0123-scheduler-contract.md",
+     "sha256": "15ad021f3b1f8b9ae8b3cfd07f77998c708ce12deac1edb7409d795989477d96",
+     "bytes": 8369,
+     "origin": "R01-X2-1"
+    },
+    {
+     "path": "echo-agent/docs/adr/0124-notification-outcomes.md",
+     "sha256": "0df9dd811636d5b23db8347a36cb3021eec2ebe9f092549c225de749b8743ab3",
+     "bytes": 6613,
+     "origin": "R01-X2-1"
+    },
+    {
+     "path": "echo-agent/docs/adr/0125-content-pool-inventory.md",
+     "sha256": "4d89f004ea434b4f96b21454e193e4010ddf5a0bf5f26551fd3eda830790972f",
+     "bytes": 7124,
+     "origin": "R01-X2-1"
+    },
+    {
+     "path": "echo-agent/docs/zh/15-im-channels.md",
+     "sha256": "3690dd06d66e0cfad400c651624852725b0d4619b7b3f3bfd35d430b73ce9721",
+     "bytes": 40083,
+     "origin": "R01-X2-1"
+    },
+    {
+     "path": "echo-agent/docs/zh/29-long-running-tasks.md",
+     "sha256": "ba0bcb3a2b11d1e468b376c8b3a40c14bf96bddac99c9774a17262ca38ac40f3",
+     "bytes": 18948,
+     "origin": "R01-X2-1"
+    },
+    {
+     "path": "echo-agent/echo-agent-learning/examples/demo38_im_channels.rs",
+     "sha256": "2a0df39dd842e28385fa9679c175723ba00ad878260b8b4092bd3ecea046a844",
+     "bytes": 4952,
+     "origin": "R01-X2-1"
+    },
+    {
+     "path": "echo-agent/echo-agent-learning/examples/demo70_scheduler.rs",
+     "sha256": "774268e373a6e2260b4b9fc031cb058faca124c13758d152e6814aeb28663662",
+     "bytes": 7639,
+     "origin": "R01-X2-1"
+    },
+    {
+     "path": "echo-agent/echo-core/src/tools/mod.rs",
+     "sha256": "457e3ff7fa2c24063ef6daa3ad6614d4ad8949caf3167028d3dd8c93c32ee27f",
+     "bytes": 98654,
+     "origin": "R01-X2-1"
+    },
+    {
+     "path": "echo-agent/echo-execution/src/tools.rs",
+     "sha256": "02d97f07827294e4740d89ca16f6b2329ec90b750e4501bb371f55fe181a5cc4",
+     "bytes": 224685,
+     "origin": "R01-X2-1"
+    },
+    {
+     "path": "echo-agent/echo-integration/src/channels/channels/dingtalk/notification.rs",
+     "sha256": "eaa5635170ce8b7bcae50085761d4d92ef6972ee38b6016eb340508b6699bbc9",
+     "bytes": 15160,
+     "origin": "R01-X2-1"
+    },
+    {
+     "path": "echo-agent/echo-integration/src/channels/channels/feishu/channel.rs",
+     "sha256": "9554e835d9c22e842b4372a70dfad72484a51cf8d441e708c5e9b231a08070b9",
+     "bytes": 36510,
+     "origin": "R01-X2-1"
+    },
+    {
+     "path": "echo-agent/echo-integration/src/channels/channels/mod.rs",
+     "sha256": "9eba7ac11536e7c3c585d9e0cd294b72e956db791ca8477bb582c4cac664792a",
+     "bytes": 33324,
+     "origin": "R01-X2-1"
+    },
+    {
+     "path": "echo-agent/echo-integration/src/channels/channels/qq/channel.rs",
+     "sha256": "3a3bf86161d85c2777e547d8f611cbe645462d01cc29df085160e2de59b0c8f5",
+     "bytes": 23397,
+     "origin": "R01-X2-1"
+    },
+    {
+     "path": "echo-agent/echo-integration/src/channels/channels/wecom/mod.rs",
+     "sha256": "8b247401500f33e9a18f65ef037948cc92309023aa1a139d4efe637a8f18dba8",
+     "bytes": 17088,
+     "origin": "R01-X2-1"
+    },
+    {
+     "path": "echo-agent/echo-integration/src/channels/channels/weixin/channel.rs",
+     "sha256": "03dadfcc5aedc0005a54f8f589a432af4e01d0ef2b651b982efd490ac6c88117",
+     "bytes": 114969,
+     "origin": "R01-X2-1"
+    },
+    {
+     "path": "echo-agent/echo-integration/src/channels/manager.rs",
+     "sha256": "b73fb1d0ee489ac1bfc2a55afa87062b50546cfc73b5edde3470f54758776914",
+     "bytes": 115529,
+     "origin": "R01-X2-1"
+    },
+    {
+     "path": "echo-agent/echo-integration/src/channels/types.rs",
+     "sha256": "d3e7ecbb7fb195eea353bcd5bfc22db1a395c9455fb6c7895b47485dd26cc313",
+     "bytes": 34348,
+     "origin": "R01-X2-1"
+    },
+    {
+     "path": "echo-agent/echo-orchestration/src/scheduler/cron_task.rs",
+     "sha256": "3f417a4461f6cb16c1594f4d428593b474b2b5be61b3195356ff176c73f8e430",
+     "bytes": 73801,
+     "origin": "R01-X2-1"
+    },
+    {
+     "path": "echo-agent/echo-orchestration/src/scheduler/definition_sqlite.rs",
+     "sha256": "e88d9f4f9590e3694a903fae89fe9af4e7d13a9aeafcf62ea85c126e42393280",
+     "bytes": 59653,
+     "origin": "R01-X2-1"
+    },
+    {
+     "path": "echo-agent/echo-orchestration/src/scheduler/mod.rs",
+     "sha256": "f0bdfe989f3af66c6349b6354fa0902f915244e10dcff8d66b9be6154c0f89bf",
+     "bytes": 3169,
+     "origin": "R01-X2-1"
+    },
+    {
+     "path": "echo-agent/echo-orchestration/src/scheduler/runner.rs",
+     "sha256": "e1f2b79fb2a3f63e486905e4acbff8f4719169591fca4d544bc5bac194ec51c8",
+     "bytes": 203899,
+     "origin": "R01-X2-1"
+    },
+    {
+     "path": "echo-agent/echo-orchestration/src/scheduler/schedule_sqlite.rs",
+     "sha256": "567954e79dabc209ae7928ddaacc14ad2b502dec576fb8e24fec4272208b4cae",
+     "bytes": 70164,
+     "origin": "R01-X2-1"
+    },
+    {
+     "path": "echo-agent/echo-orchestration/src/scheduler/schedule_store.rs",
+     "sha256": "7d234833ce62ae2b0602e46aea4aca27676c1f50d6b7d4db352c13d1ad8ae357",
+     "bytes": 50469,
+     "origin": "R01-X2-1"
+    },
+    {
+     "path": "echo-agent/echo-orchestration/src/scheduler/timezone.rs",
+     "sha256": "a2e8a034635a3c6a883e682c39f5161ae25b149cec47def75483c76a8211dc4a",
+     "bytes": 31537,
+     "origin": "R01-X2-1"
+    },
+    {
+     "path": "echo-agent/echo-state/src/memory/sqlite_store.rs",
+     "sha256": "f0eb38ee351e4057fdad55b2f3f6d172b9240bea84129ad0fe48bfa9c5f63f28",
+     "bytes": 201199,
+     "origin": "R01-X2-1"
+    },
+    {
+     "path": "echo-agent/echo-state/src/sqlite/content_inventory.rs",
+     "sha256": "0b7828e3ba191900b82e8226930e6a7c08acd09349747142617db02db1723ea2",
+     "bytes": 124484,
+     "origin": "R01-X2-1"
+    },
+    {
+     "path": "echo-agent/echo-state/src/sqlite/mod.rs",
+     "sha256": "59868247abbd6be4a5a27c90e75e48195d7654667f4e0618abf29c536ed4f3ab",
+     "bytes": 2397,
+     "origin": "R01-X2-1"
+    },
+    {
+     "path": "echo-agent/tests/channel_receipt_contract.rs",
+     "sha256": "ca97cea38c34263d7fe27527d9efbee22a278896fb24d00553cf05abcc3b8a1d",
+     "bytes": 5755,
+     "origin": "R01-X2-1"
+    },
+    {
+     "path": "echo-agent/tests/scheduler_contract.rs",
+     "sha256": "035bb938fb2c17f2b4bab8280e1855c2da522eeacc1dc773a915875131ad57bc",
+     "bytes": 6065,
+     "origin": "R01-X2-1"
+    },
+    {
+     "path": "echo-agent/tests/scheduler_sqlite_facade.rs",
+     "sha256": "483477fe892bfff2ce07ca88310a4ebf2e5c6fc36a335f1a2f188c288eab65b1",
+     "bytes": 6800,
+     "origin": "R01-X2-1"
+    },
+    {
+     "path": "echo-website/docs-sync-manifest.json",
+     "sha256": "510f50bc4f1cb7f2ca285ee1a58055e1f41d1c0e0bf2b020472ffa262ab0f81a",
+     "bytes": 125208,
+     "origin": "R01-X2-2-new"
+    },
+    {
+     "path": "echo-website/src/docs/content/eko/en/capabilities.md",
+     "sha256": "a7cd2830bf3cc6251e044804730665e58bbf3b53997987fb05f23ec680d6df5d",
+     "bytes": 11783,
+     "origin": "R01-X2-2-new"
+    },
+    {
+     "path": "echo-website/src/docs/content/eko/zh/capabilities.md",
+     "sha256": "357d15a86e4b72b56e3e43bd52a00646325f7fe43c0030c9bb2de9199922490e",
+     "bytes": 19041,
+     "origin": "R01-X2-2-new"
+    },
+    {
+     "path": "echo-website/src/docs/content/eko/zh/getting-started.md",
+     "sha256": "ea0316b4fa759cfe2de496baf10a983a95116dae4f8714c181143caca7e5ddf4",
+     "bytes": 11352,
+     "origin": "R01-X2-2-new"
+    }
+   ]
+  },
+  "delta_from_r01_x2_1": {
+   "changed": [
+    "echo-agent-cli/echo-agent-app-core/src/chat_event_log/chat_event_store.rs",
+    "echo-agent-cli/echo-agent-app-core/src/chat_event_log/journal.rs",
+    "echo-agent-cli/echo-agent-app-core/src/chat_event_log/projection.rs",
+    "echo-agent-cli/echo-agent-app-core/src/tool_assembly.rs",
+    "echo-agent-cli/web-frontend/src/types/api.ts"
+   ],
+   "added": [
+    "echo-agent-cli/docs/doc-parity-manifest.json",
+    "echo-agent-cli/docs/zh/README.md",
+    "echo-agent-cli/docs/zh/adr/0082-architecture-boundaries.md",
+    "echo-agent-cli/docs/zh/architecture/overview.md",
+    "echo-agent-cli/docs/zh/architecture/runtime.md",
+    "echo-agent-cli/docs/zh/architecture/sqlite-tables.md",
+    "echo-agent-cli/docs/zh/configuration.md",
+    "echo-agent-cli/docs/zh/features.md",
+    "echo-agent-cli/docs/zh/guides/scheduled-agent-tasks.md",
+    "echo-agent-cli/echo-agent-app-core/src/chat_event_log/event.rs",
+    "echo-agent-cli/echo-agent-app-core/src/chat_event_log/native_anchor_refs.rs",
+    "echo-agent-cli/echo-agent-app-core/src/chat_event_log/native_display.rs",
+    "echo-agent-cli/echo-agent-app-core/src/chat_event_log/presentation_tests.rs",
+    "echo-agent-cli/echo-agent-app-core/src/chat_event_log/tests.rs",
+    "echo-agent-cli/echo-agent-app-core/src/chat_preview.rs",
+    "echo-agent-cli/src/tauri/commands/chat.rs",
+    "echo-agent-cli/web-frontend/src/hooks/chatEventSequencer.test.ts",
+    "echo-agent-cli/web-frontend/src/hooks/chatEventSequencer.ts",
+    "echo-agent-cli/web-frontend/src/hooks/useTauriChat.ts",
+    "echo-agent-cli/web-frontend/src/stores/conversationStore.ts",
+    "echo-website/docs-sync-manifest.json",
+    "echo-website/src/docs/content/eko/en/capabilities.md",
+    "echo-website/src/docs/content/eko/zh/capabilities.md",
+    "echo-website/src/docs/content/eko/zh/getting-started.md"
+   ],
+   "removed": []
+  },
+  "drift_record": {
+   "20:18-20:23_docs": {
+    "extras": 13,
+    "source_changed": 0,
+    "inputs_verify_post_exit": 1
+   },
+   "20:27-20:42_source_and_docs": {
+    "changed_manifest_files": 5,
+    "new_files": 24,
+    "r01_x2_2_draft_at": "2026-12-19T20:42:17+08:00"
+   },
+   "20:43-20:59_continued": {
+    "changed_vs_x2_2": 14,
+    "new_since_x2_2": 19,
+    "git_status_paths": 192,
+    "latest_mtime": "20:59:16",
+    "cargo_check_active": true
+   },
+   "cutoff": "2026-12-19T21:03:16+08:00",
+   "r01_x2_3": "not created"
+  },
+  "verification": {
+   "verify_refreeze_exit": 0,
+   "shasum_exit": 0,
+   "shasum_ok": 173,
+   "verify_inputs_exit": 0,
+   "mismatch_vs_manifest_at_2042": 0,
+   "heads_unchanged": true,
+   "cargo_toml_lock_clean": true
+  },
+  "post_freeze_tests": {
+   "compile_no_run_exit": 0,
+   "compile_no_run_seconds": 553,
+   "chat_event_log": {
+    "exit": 101,
+    "passed": 165,
+    "failed": 37,
+    "ignored": 2,
+    "log": ".echo-semantic/local/architecture-work/coordination/w10-check-01/x2-2-chat-event-log.log",
+    "failure_classes": {
+     "native_source_digest": 32,
+     "hitl_current_missing_journal_generation": 4,
+     "session_missing_journal_generation": 1
+    }
+   },
+   "delegated_tool_assembly": "11 passed",
+   "delegated_frontend_chat": "138 passed",
+   "delegated_frontend_tsc": "exit 0"
+  },
+  "outcome": {
+   "signed": false,
+   "verdict": "09a 未通过/未签（interim）",
+   "reason": "外部并发漂移 + chat_event_log 165/37/2 失败；21:03 未稳，R01-X2-3 未建",
+   "next": "待外部 remediation 停止 → 重冻 R01-X2-3 → 重跑 chat_event_log:: 与受影响组 → 再判"
+  }
+ }
+}

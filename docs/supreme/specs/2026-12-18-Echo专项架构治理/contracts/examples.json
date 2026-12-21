@@ -1,0 +1,413 @@
+{
+  "version": "v1-proposed",
+  "usage": "接口语义样例。每条为独立初态，标识均为虚构的测试值，不是线上请求。",
+  "cases": [
+    {
+      "id": "C01-ok",
+      "contract": "C01",
+      "test": "V03",
+      "input": {
+        "workspace_id": "A",
+        "database_id": "db-a",
+        "product_data_generation": "g1",
+        "observed": "g1"
+      },
+      "expected": {
+        "status": "bound",
+        "workspace_id": "A"
+      }
+    },
+    {
+      "id": "C01-guard",
+      "contract": "C01",
+      "test": "V03",
+      "input": {
+        "workspace_id": "A",
+        "database_id": "db-a",
+        "product_data_generation": "g1",
+        "observed": "g2"
+      },
+      "expected": {
+        "status": "scope_mismatch",
+        "effects": 0
+      }
+    },
+    {
+      "id": "C02-ok",
+      "contract": "C02",
+      "test": "V03",
+      "input": {
+        "manager": "project-a",
+        "role": "primary",
+        "allowed": true,
+        "requested": "schedule_create"
+      },
+      "expected": {
+        "available": true,
+        "registered_count": 1
+      }
+    },
+    {
+      "id": "C02-guard",
+      "contract": "C02",
+      "test": "V03",
+      "input": {
+        "manager": "project-a",
+        "role": "readonly_child",
+        "allowed": false,
+        "requested": "schedule_create"
+      },
+      "expected": {
+        "available": false,
+        "registered_count": 0
+      }
+    },
+    {
+      "id": "C03-ok",
+      "contract": "C03",
+      "test": "V05",
+      "input": {
+        "workspace": "A",
+        "conversation": "cron:task:slot",
+        "matching_runs": 1
+      },
+      "expected": {
+        "lookup": "found",
+        "read_rows": 1
+      }
+    },
+    {
+      "id": "C03-guard",
+      "contract": "C03",
+      "test": "V05",
+      "input": {
+        "workspace": "A",
+        "conversation": "cron:task:slot",
+        "matching_runs": 3
+      },
+      "expected": {
+        "lookup": "ambiguous",
+        "read_rows": 2
+      }
+    },
+    {
+      "id": "C04-ok",
+      "contract": "C04",
+      "test": "V05",
+      "input": {
+        "execution_id": "exe-1",
+        "session_id": "child-A",
+        "parent_run_id": "run-1",
+        "owner": null
+      },
+      "expected": {
+        "status": "accepted",
+        "starts": 1
+      }
+    },
+    {
+      "id": "C04-guard",
+      "contract": "C04",
+      "test": "V05",
+      "input": {
+        "execution_id": "exe-1",
+        "session_id": "child-A",
+        "parent_run_id": "run-1",
+        "owner": "another-run"
+      },
+      "expected": {
+        "status": "duplicate",
+        "starts": 0
+      }
+    },
+    {
+      "id": "C05-ok",
+      "contract": "C05",
+      "test": "V06",
+      "input": {
+        "cron_expr": "0 9 * * 1",
+        "timezone": "+08:00",
+        "now_utc": "2026-12-18T00:00:00Z"
+      },
+      "expected": {
+        "next_utc": "2026-12-21T01:00:00Z",
+        "next_local": "2026-12-21T09:00:00+08:00"
+      }
+    },
+    {
+      "id": "C05-guard",
+      "contract": "C05",
+      "test": "V06",
+      "input": {
+        "cron_expr": "0 9 * * 1",
+        "timezone": "+08:00",
+        "now_utc": "2026-12-18T00:00:00Z",
+        "every_minutes": 30
+      },
+      "expected": {
+        "status": "invalid",
+        "reason": "mutually_exclusive"
+      }
+    },
+    {
+      "id": "C06-ok",
+      "contract": "C06",
+      "test": "V07",
+      "input": {
+        "task_id": "task-1",
+        "definition_id": "def-a",
+        "control_revision": "9007199254740993",
+        "binding_revision": "8",
+        "observed_binding_revision": "8",
+        "action": "replace",
+        "draft": "new-text",
+        "new_recipient": "verified-target-B"
+      },
+      "expected": {
+        "status": "applied",
+        "binding_revision": "9",
+        "routes": [
+          "B"
+        ]
+      }
+    },
+    {
+      "id": "C06-guard",
+      "contract": "C06",
+      "test": "V07",
+      "input": {
+        "task_id": "task-1",
+        "definition_id": "def-a",
+        "control_revision": "9007199254740993",
+        "binding_revision": "8",
+        "observed_binding_revision": "9",
+        "action": "replace",
+        "draft": "new-text",
+        "new_recipient": "verified-target-B"
+      },
+      "expected": {
+        "status": "conflict",
+        "new_text_to_old_recipient": false
+      }
+    },
+    {
+      "id": "C07-ok",
+      "contract": "C07",
+      "test": "V08",
+      "input": {
+        "delivery_id": "delivery-1",
+        "attempt_id": "attempt-1",
+        "effect_started": true,
+        "platform_receipt": "accepted"
+      },
+      "expected": {
+        "outcome": "Accepted",
+        "user_received": null,
+        "retry": false
+      }
+    },
+    {
+      "id": "C07-guard",
+      "contract": "C07",
+      "test": "V08",
+      "input": {
+        "delivery_id": "delivery-1",
+        "attempt_id": "attempt-1",
+        "effect_started": true,
+        "platform_receipt": null
+      },
+      "expected": {
+        "outcome": "Unknown",
+        "user_received": null,
+        "retry": false
+      }
+    },
+    {
+      "id": "C08-ok",
+      "contract": "C08",
+      "test": "V12",
+      "input": {
+        "epoch": 2,
+        "observed_epoch": 2,
+        "window_revision": "13",
+        "messages": [
+          "m1",
+          "m2"
+        ],
+        "raw_order": [
+          0,
+          1
+        ],
+        "approved_order": [
+          1
+        ]
+      },
+      "expected": {
+        "status": "applied",
+        "window_revision": "14",
+        "approved_order": [
+          1
+        ]
+      }
+    },
+    {
+      "id": "C08-guard",
+      "contract": "C08",
+      "test": "V12",
+      "input": {
+        "epoch": 2,
+        "observed_epoch": 3,
+        "window_revision": "13",
+        "messages": [
+          "m1",
+          "m2"
+        ],
+        "raw_order": [
+          0,
+          1
+        ],
+        "approved_order": [
+          1
+        ]
+      },
+      "expected": {
+        "status": "stale",
+        "appended": 0
+      }
+    },
+    {
+      "id": "C09-ok",
+      "contract": "C09",
+      "test": "V11",
+      "input": {
+        "scope": "A/g1",
+        "memory_key": "rule-x",
+        "expected_revision": "7",
+        "observed_revision": "7",
+        "action": "promote"
+      },
+      "expected": {
+        "mutation_state": "applied",
+        "projection_state": "pending",
+        "can_reapply": false
+      }
+    },
+    {
+      "id": "C09-guard",
+      "contract": "C09",
+      "test": "V11",
+      "input": {
+        "scope": "A/g1",
+        "memory_key": "rule-x",
+        "expected_revision": "7",
+        "observed_revision": "8",
+        "action": "promote"
+      },
+      "expected": {
+        "mutation_state": "conflict",
+        "writes": 0
+      }
+    },
+    {
+      "id": "C10-ok",
+      "contract": "C10",
+      "test": "V13",
+      "input": {
+        "scope": "db-a",
+        "mode": "dry_run",
+        "unresolved": 0,
+        "logical_only": [
+          "ref1"
+        ],
+        "unreachable": [
+          "ref2"
+        ]
+      },
+      "expected": {
+        "candidate": [
+          "ref2"
+        ],
+        "deleted": 0
+      }
+    },
+    {
+      "id": "C10-guard",
+      "contract": "C10",
+      "test": "V13",
+      "input": {
+        "scope": "db-a",
+        "mode": "dry_run",
+        "unresolved": 1,
+        "logical_only": [
+          "ref1"
+        ],
+        "unreachable": [
+          "ref2"
+        ]
+      },
+      "expected": {
+        "status": "blocked",
+        "deleted": 0
+      }
+    },
+    {
+      "id": "C11-ok",
+      "contract": "C11",
+      "test": "V02",
+      "input": {
+        "format": 11,
+        "expected_database": "db-a",
+        "actual_database": "db-a",
+        "initialized": true
+      },
+      "expected": {
+        "status": "recognized"
+      }
+    },
+    {
+      "id": "C11-guard",
+      "contract": "C11",
+      "test": "V02",
+      "input": {
+        "format": 11,
+        "expected_database": "db-a",
+        "actual_database": "db-b",
+        "initialized": true
+      },
+      "expected": {
+        "status": "unsupported",
+        "writes": 0
+      }
+    },
+    {
+      "id": "C12-ok",
+      "contract": "C12",
+      "test": "V10",
+      "input": {
+        "resource": "shell",
+        "execution": "cmd-1",
+        "cancel_requested": true,
+        "physical_eof": true,
+        "settled": true
+      },
+      "expected": {
+        "permit_released": true
+      }
+    },
+    {
+      "id": "C12-guard",
+      "contract": "C12",
+      "test": "V10",
+      "input": {
+        "resource": "shell",
+        "execution": "cmd-1",
+        "cancel_requested": true,
+        "physical_eof": false,
+        "settled": false
+      },
+      "expected": {
+        "permit_released": false
+      }
+    }
+  ]
+}

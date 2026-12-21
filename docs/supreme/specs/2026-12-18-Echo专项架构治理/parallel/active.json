@@ -1,0 +1,691 @@
+{
+  "baseline": "R01",
+  "heads": {
+    ".": "47ecbb11057ad727825f42bb6272f4a4727b1bbf",
+    "echo-agent": "dade7edf4ba48345cafc12f748a4f08b3769011e",
+    "echo-agent-cli": "0315259df643b3f0942c1c7a39d330c88796f196",
+    "echo-website": "04a63b63c220fa818483296eee0f3507f505d8e6"
+  },
+  "completed": [
+    "00a",
+    "00b",
+    "01a",
+    "01b",
+    "01c",
+    "01d",
+    "01e",
+    "02a",
+    "02b",
+    "02c",
+    "02d",
+    "03a",
+    "03b",
+    "03c",
+    "03d",
+    "03e",
+    "03f",
+    "X1",
+    "04a",
+    "05a",
+    "05c",
+    "06a",
+    "06b",
+    "08a",
+    "04b",
+    "04c",
+    "05b",
+    "06c",
+    "08b",
+    "08c",
+    "04d",
+    "05d",
+    "05e",
+    "07a",
+    "07b",
+    "07c",
+    "07d",
+    "08d",
+    "06d",
+    "X2",
+    "09a",
+    "09b",
+    "09c"
+  ],
+  "active": [],
+  "readers": [
+    {
+      "instance": "root/wire-05",
+      "inputPaths": [
+        "echo-agent",
+        "echo-agent-cli"
+      ],
+      "command": "capture-current-wire.py, final all-features producer build",
+      "evidence": ".echo-semantic/local/frontend-wire-2gh7bk4j",
+      "note": "Source frozen. Serial compilation and real capture. Old failed inputs retained.",
+      "exit": 0
+    },
+    {
+      "instance": "root/resume-02",
+      "inputPaths": [
+        "echo-agent",
+        "echo-agent-cli"
+      ],
+      "command": "capture-current-wire.py；复用实录生产者运行回归",
+      "evidence": ".echo-semantic/local/architecture-work/09a/resume-02",
+      "exit": 0
+    },
+    {
+      "instance": "root/resume-03",
+      "inputPaths": [
+        "echo-agent",
+        "echo-agent-cli"
+      ],
+      "command": "格式、最小特性、GUI、Clippy、生产者录制、完整回归及恢复",
+      "evidence": ".echo-semantic/local/architecture-work/09a/resume-03",
+      "exit": 111,
+      "note": "静态阶段未通过，4 项 cargo 命令返回 101，后续未启动。SQL LIMIT 参数类型修复后重跑。"
+    },
+    {
+      "instance": "root/resume-04",
+      "inputPaths": [
+        "echo-agent",
+        "echo-agent-cli"
+      ],
+      "command": "格式、最小特性、GUI、Clippy、生产者录制、完整回归及恢复",
+      "evidence": ".echo-semantic/local/architecture-work/09a/resume-04",
+      "exit": 101,
+      "note": "录制成功，12 项中同名任务测试未注册真实目录，触发 workspace is not registered。"
+    },
+    {
+      "instance": "root/resume-05",
+      "inputPaths": [
+        "echo-agent",
+        "echo-agent-cli"
+      ],
+      "command": "修复隔离工作区注册夹具后再录制和回归",
+      "evidence": ".echo-semantic/local/architecture-work/09a/resume-05",
+      "exit": 0,
+      "note": "全量前端首轮 2 项 wire 形状失败。仅更新协议断言后 view-05 全量通过，生产者未变。磁盘 121 恢复后另跑 7 项。qualify.exit=0。"
+    },
+    {
+      "instance": "root/resume-05-perf",
+      "inputPaths": [
+        "echo-agent",
+        "echo-agent-cli"
+      ],
+      "command": "09b 隔离原规模串行计时",
+      "evidence": ".echo-semantic/local/architecture-work/09b/resume-05",
+      "exit": 0,
+      "note": "预检首次受 Git 忽略规则差异阻止，保留 exit 1。恢复相同列举环境后两轮原规模、长 Run 与混压均自然结束。"
+    }
+  ],
+  "blocked": [],
+  "updatedAt": "2026-12-21T11:56:44.787942+08:00",
+  "note": "R03 本地交付。43 张卡按交付范围记账，实际场景和兼容限制详见 validation/delivery.md 与 qualification.json。无外部验收和 Git 交付。",
+  "recovery": {
+    "cards": {
+      "00a": {
+        "status": "completed",
+        "owner": "Q",
+        "title": "冻结对照输入与计量口径",
+        "needs": [],
+        "evidence": "00a/batch-02/handoff.md",
+        "verificationExit": "coordination/recovery-audit/audit-03/verification.exit",
+        "reason": "156 baseline pass, replay, two fixtures and IM 5000 correctness. Not V15.",
+        "handoffSha256": "2889a51e50d8f8b60a7f4f3c555143cbdac21a9a2ea8a30b101454c81862109f"
+      },
+      "00b": {
+        "status": "completed",
+        "owner": "I",
+        "title": "确认唯一写入边界",
+        "needs": [],
+        "evidence": "00b/batch-01/coordination-report.md",
+        "verificationExit": "coordination/recovery-audit/audit-03/verification.exit",
+        "reason": "41/41 path ownership and hashes, index and SDK recorded, W01/02 receipts",
+        "handoffSha256": "a4103cd84d02157b50cba89e007a8153d9991e00d5c97eeaca06af5324aab35a"
+      },
+      "01a": {
+        "status": "completed",
+        "owner": "D",
+        "title": "Run 与调用数据字典",
+        "needs": [
+          "00a",
+          "00b"
+        ],
+        "evidence": "01a/batch-03/handoff.md",
+        "verificationExit": "coordination/recovery-audit/audit-03/verification.exit",
+        "reason": "19 production kinds, keys, deletion and SQL counterexamples",
+        "handoffSha256": "c8fdfa37e843663a4fa24e524865dec49ffd25307d663930d289572cfc0e9d51"
+      },
+      "01b": {
+        "status": "completed",
+        "owner": "S",
+        "title": "定时命令与真值表",
+        "needs": [
+          "00a",
+          "00b"
+        ],
+        "evidence": "01b/batch-03/handoff.md",
+        "verificationExit": "coordination/recovery-audit/audit-03/verification.exit",
+        "reason": "5 JSON blocks, no-write conflict vs unknown, plugin, Agent/Tauri",
+        "handoffSha256": "cc8dc3740300c605d764349b31033e19b8fdb2ee5ea9e064548880e56760c268"
+      },
+      "01c": {
+        "status": "completed",
+        "owner": "M",
+        "title": "五渠道协议差异",
+        "needs": [
+          "00a",
+          "00b"
+        ],
+        "evidence": "01c/batch-01/handoff.md",
+        "verificationExit": "coordination/recovery-audit/audit-03/verification.exit",
+        "reason": "five channels and 4/12/4 examples, 6 unique old message IDs",
+        "handoffSha256": "8b2b51507c80b7a4382007eb2783530865ec5ecbf80f2b75d73e2779ebfe5362"
+      },
+      "01d": {
+        "status": "completed",
+        "owner": "R",
+        "title": "装配与实际执行点",
+        "needs": [
+          "00a",
+          "00b"
+        ],
+        "evidence": "01d/batch-01/handoff.md",
+        "verificationExit": "coordination/recovery-audit/audit-03/verification.exit",
+        "reason": "scope, startup and release paths cross-checked against W03 C12",
+        "handoffSha256": "0b50065c67c730dbe1f5f69641fe68dc4456b0f4cd3fbb5d521dd1cb36698acc"
+      },
+      "01e": {
+        "status": "completed",
+        "owner": "U",
+        "title": "界面与 IPC 消费合同",
+        "needs": [
+          "00a",
+          "00b"
+        ],
+        "evidence": "01e/batch-01/handoff.md",
+        "verificationExit": "coordination/recovery-audit/audit-03/verification.exit",
+        "reason": "70 unique paired IPC examples",
+        "handoffSha256": "10b97dd7b027d258ce11428b42c00390f4a93939e528549fbf7a584e4c1c9f4a"
+      },
+      "02a": {
+        "status": "completed",
+        "owner": "D",
+        "title": "运行表和查询方案",
+        "needs": [
+          "01a"
+        ],
+        "evidence": "02a/batch-01/handoff.md",
+        "verificationExit": "coordination/recovery-audit/audit-03/verification.exit",
+        "reason": "three workload sizes, query plans, keys, recovery and write curves, SQL only",
+        "handoffSha256": "2b1e37be071dfac8ee4c654d8f493726a03d4300d018cd2c8a60502c457adf9a"
+      },
+      "02b": {
+        "status": "completed",
+        "owner": "F",
+        "title": "框架公开接缝",
+        "needs": [
+          "01b",
+          "01c",
+          "01d"
+        ],
+        "evidence": "02b/batch-01/handoff.md",
+        "verificationExit": "coordination/recovery-audit/audit-03/verification.exit",
+        "reason": "API/feature/compatibility inventory, actual C12 binding 14+2",
+        "handoffSha256": "1a7de3f4b10a3ec5daaf606857bfd723f346acf7659f80e2c6a12604d7d9caff"
+      },
+      "02c": {
+        "status": "completed",
+        "owner": "E",
+        "title": "内容引用与审核账本清单",
+        "needs": [
+          "01a",
+          "01e"
+        ],
+        "evidence": "02c/batch-01/handoff.md",
+        "verificationExit": "coordination/recovery-audit/audit-03/verification.exit",
+        "reason": "33 direct FKs cross-checked against schema, nested references and unknown examples",
+        "handoffSha256": "f275443c347cfae50582eacd508994b80895f27212b11e0685e94082b45ddf1b"
+      },
+      "02d": {
+        "status": "completed",
+        "owner": "I",
+        "title": "版本与跨库决策预案",
+        "needs": [
+          "01a",
+          "01b",
+          "01c",
+          "01d",
+          "01e"
+        ],
+        "evidence": "02d/batch-03/handoff.md",
+        "verificationExit": "coordination/recovery-audit/audit-03/verification.exit",
+        "reason": "four combinations and independent source guards; proposal only, no live restore",
+        "handoffSha256": "0829bfef9cd29d9fb48ab757e376682f1dafd71c5c360d037faba2bfdea8ee17"
+      },
+      "03a": {
+        "status": "completed",
+        "owner": "D",
+        "title": "去掉按会话读取全库",
+        "needs": [
+          "02a"
+        ],
+        "evidence": "03a/batch-02/handoff.md",
+        "verificationExit": "coordination/recovery-audit/audit-03/verification.exit",
+        "reason": "13 matching selectors, app 84+2 pass",
+        "handoffSha256": "7a1fac35be6b9a8b6955c131b2791cd5e6f5fd99c3b0daeddaea33fe15300095"
+      },
+      "03b": {
+        "status": "completed",
+        "owner": "F",
+        "title": "按主键定位 FTS 旧行",
+        "needs": [
+          "02b"
+        ],
+        "evidence": "03b/batch-02/handoff.md",
+        "verificationExit": "coordination/recovery-audit/audit-03/verification.exit",
+        "reason": "8 FTS cases, including 4 added cases",
+        "handoffSha256": "50cdfdcd130a3af96dcc67a233876282dc307f98684060cf949822ca7a8738c0"
+      },
+      "03c": {
+        "status": "completed",
+        "owner": "R",
+        "title": "确认写入和模型调用许可",
+        "needs": [
+          "02b"
+        ],
+        "evidence": "03c/batch-12/handoff.md",
+        "verificationExit": "03c/batch-12/test-driver.exit",
+        "reason": "应用核心 87/87，原 86 项保序。独立物理写入饱和、等待取消、再入与归零。",
+        "handoffSha256": "385420158b442ecb9d409614642268b869b24f6896714d62db2bced3c5a6473c"
+      },
+      "03d": {
+        "status": "completed",
+        "owner": "S",
+        "title": "阻止新正文投到旧目标",
+        "needs": [
+          "02a",
+          "02b"
+        ],
+        "evidence": "03d/batch-01/handoff.md",
+        "verificationExit": "coordination/recovery-audit/audit-03/verification.exit",
+        "reason": "9 matching selectors, app 84+2 pass",
+        "handoffSha256": "0c585b28395f9eef38c4c83358d9be490b9146c679d1079386a48050832555d7"
+      },
+      "03e": {
+        "status": "completed",
+        "owner": "M",
+        "title": "隔离管理锁和发送",
+        "needs": [
+          "01c",
+          "02b"
+        ],
+        "evidence": "03e/batch-03/handoff.md",
+        "verificationExit": "coordination/recovery-audit/audit-03/verification.exit",
+        "reason": "20 matching selectors, app 84+2 pass",
+        "handoffSha256": "6ceeeecda1dd4248f3398bfc1a83e0ff51248228b6b454d3338f80ccc1fc4108"
+      },
+      "03f": {
+        "status": "completed",
+        "owner": "E",
+        "title": "保留候选读取失败与版本",
+        "needs": [
+          "02c"
+        ],
+        "evidence": "03f/batch-02/handoff.md",
+        "verificationExit": "coordination/recovery-audit/audit-03/verification.exit",
+        "reason": "23 matching selectors, app 84+2 pass",
+        "handoffSha256": "75abfac44e5180736f0b6693b4970a4eb52bce4e184a5fd60c770314a9d37a17"
+      },
+      "X1": {
+        "status": "completed",
+        "owner": "I",
+        "title": "接口冻结与第一批集成",
+        "needs": [
+          "02d",
+          "03a",
+          "03b",
+          "03c",
+          "03d",
+          "03e",
+          "03f"
+        ],
+        "evidence": "X1/batch-02/handoff.md",
+        "verificationExit": "X1/batch-02/verify-02.exit",
+        "reason": "冻结 12 个语义合同，24 个例对，5 个接线文件和 41 个工作树文件摘要复核。独立核对 87 条原始出口及消费方证据。",
+        "handoffSha256": "819a8eca42c249aca9ececb6ac22dd45a3d8cc1cf0d57acd6674ff3779e1313b"
+      },
+      "04a": {
+        "status": "completed",
+        "owner": "D",
+        "title": "收敛 Run 头、详情与残余状态",
+        "needs": [
+          "X1"
+        ],
+        "evidence": "04a/batch-08/handoff.md",
+        "verificationExit": "04a/batch-08/test-summary.json",
+        "reason": "四字段 RunSummary 摘要查询 + occurrence 定位 + recovery 接线；核心 6/6、扩大回归 121/121、1000 次长 Run 计量",
+        "window": null
+      },
+      "05a": {
+        "status": "completed",
+        "owner": "F",
+        "title": "提供框架中立调度和发送接缝",
+        "needs": [
+          "X1"
+        ],
+        "evidence": "05a/batch-03/handoff.md",
+        "verificationExit": "coordination/w05-check-01/results-summary.json",
+        "reason": "framework 609(sqlite)+577(default)+integration525+3 contracts=1719 通过；app-core 新 26 与回归全过",
+        "window": null
+      },
+      "05c": {
+        "status": "completed",
+        "owner": "M",
+        "title": "统一渠道目标和投递回执",
+        "needs": [
+          "X1"
+        ],
+        "evidence": "05c/batch-02/handoff.md",
+        "verificationExit": "coordination/w05-check-01/results-summary.json",
+        "reason": "app-core 新 6 + 05c 指定回归 24 + channel_runtime/weixin 各组全过",
+        "window": null
+      },
+      "06a": {
+        "status": "completed",
+        "owner": "R",
+        "title": "统一真实工具目录装配",
+        "needs": [
+          "X1"
+        ],
+        "evidence": "06a/batch-01/handoff.md",
+        "verificationExit": "coordination/w05-check-01/results-summary.json",
+        "reason": "tool_assembly 9 等 13 新测试通过；三域预算 14914B/3728tok chat、14228B/3557tok task-run",
+        "window": null
+      },
+      "06b": {
+        "status": "completed",
+        "owner": "I",
+        "title": "拆出应用装配及作用域访问",
+        "needs": [
+          "X1"
+        ],
+        "evidence": "06b/batch-02/handoff.md",
+        "verificationExit": "coordination/w05-check-01/results-summary.json",
+        "reason": "2 新 + 15 指定回归通过；state/runtime/workspace 分组 297 通过(4 ignored)",
+        "window": null
+      },
+      "08a": {
+        "status": "completed",
+        "owner": "E",
+        "title": "拆分审核和技能生命周期",
+        "needs": [
+          "X1"
+        ],
+        "evidence": "08a/batch-02/handoff.md",
+        "verificationExit": "coordination/w05-check-01/results-summary.json",
+        "reason": "5 新 + evolution 103 + extension_control 34 全过",
+        "window": null
+      },
+      "04b": {
+        "status": "completed",
+        "owner": "D",
+        "title": "落实 Agent 会话与调用身份",
+        "needs": [
+          "04a"
+        ],
+        "evidence": "04b/batch-02/handoff.md",
+        "verificationExit": "coordination/w05-check-01/results-summary.json",
+        "reason": "6 新通过（lead 修正 fixture schema 顺序）+ agent_invocation_store 21、restore_validation 3 及其他回归全过",
+        "window": null
+      },
+      "04c": {
+        "status": "completed",
+        "owner": "R",
+        "title": "对接实际调用与资源结算",
+        "needs": [
+          "04a",
+          "06a"
+        ],
+        "evidence": "04c/batch-03/handoff.md",
+        "verificationExit": "coordination/w06-check-01/results-summary.json",
+        "reason": "04c batch-03：FrozenInvocation 合同+readback；5 新测试通过 + 全组合回归",
+        "window": null
+      },
+      "05b": {
+        "status": "completed",
+        "owner": "S",
+        "title": "统一任务管理和通知绑定",
+        "needs": [
+          "05a",
+          "05c"
+        ],
+        "evidence": "05b/batch-03/handoff.md",
+        "verificationExit": "coordination/w06-check-01/results-summary.json",
+        "reason": "05b batch-03：格式 11 兼容 schedule service（方案 B）+ host snapshot；新测试与 scheduler 92 等全过",
+        "window": null
+      },
+      "06c": {
+        "status": "completed",
+        "owner": "M",
+        "title": "拆分渠道运行时",
+        "needs": [
+          "05c",
+          "06b"
+        ],
+        "evidence": "06c/batch-03/handoff.md",
+        "verificationExit": "coordination/w06-check-01/results-summary.json",
+        "reason": "06c batch-03：channel_runtime 拆分为 commands/ingress/session/execution/recovery/tests；97+19+6+3+1+29 全过",
+        "window": null
+      },
+      "08b": {
+        "status": "completed",
+        "owner": "E",
+        "title": "登记内容根与嵌套引用",
+        "needs": [
+          "08a",
+          "02c"
+        ],
+        "evidence": "08b/batch-04/handoff.md",
+        "verificationExit": "coordination/w06-check-01/results-summary.json",
+        "reason": "08b batch-04：content_inventory 16 新测试全过",
+        "window": null
+      },
+      "08c": {
+        "status": "completed",
+        "owner": "F",
+        "title": "内容池只读盘点与隔离回收试验",
+        "needs": [
+          "05a",
+          "02c"
+        ],
+        "evidence": "08c/batch-03/handoff.md",
+        "verificationExit": "coordination/w06-check-01/results-summary.json",
+        "reason": "08c batch-03：echo_state content_inventory 14/14；evidence 相关 62 项回归通过",
+        "window": null
+      },
+      "04d": {
+        "status": "completed",
+        "owner": "Q",
+        "title": "验证调用链重启和交错",
+        "needs": [
+          "04b",
+          "04c"
+        ],
+        "evidence": "04d/batch-04/handoff.md",
+        "verificationExit": "coordination/w07-check-01/results-summary.json",
+        "reason": "13/13 新集成测试；C5 现走显式 recovery；修复仅测试假设",
+        "window": null
+      },
+      "05d": {
+        "status": "completed",
+        "owner": "U",
+        "title": "Tauri 和 React 只消费统一结果",
+        "needs": [
+          "05b"
+        ],
+        "evidence": "05d/batch-02/handoff.md",
+        "verificationExit": "coordination/w07-check-01/results-summary.json",
+        "reason": "Tauri gui check 通过；tauri scheduler lib 7 测试；vitest 95 项 + tsc/eslint/prettier/build 通过",
+        "window": null
+      },
+      "05e": {
+        "status": "completed",
+        "owner": "D",
+        "title": "闭合终态到通知接纳的崩溃窗口",
+        "needs": [
+          "04b",
+          "05b",
+          "05c"
+        ],
+        "evidence": "05e/batch-04/handoff.md",
+        "verificationExit": "coordination/w07-check-01/results-summary.json",
+        "reason": "9 新选择器（含 3 e2e，加 test_resource_scope 后）通过；weixin_delivery 21 + runner 20 通过",
+        "window": null
+      },
+      "07a": {
+        "status": "completed",
+        "owner": "R",
+        "title": "统一对话执行和 Turn 结算",
+        "needs": [
+          "04c",
+          "06b"
+        ],
+        "evidence": "07a/batch-03/handoff.md",
+        "verificationExit": "coordination/w07-check-01/results-summary.json",
+        "reason": "3 新测试 + chat_driver 54 / service 4 / run_driver 6 / executor 24 / execution_scope 12 通过",
+        "window": null
+      },
+      "07b": {
+        "status": "completed",
+        "owner": "D",
+        "title": "拆开写入、展示、回放和保留",
+        "needs": [
+          "05e",
+          "04d",
+          "07a"
+        ],
+        "evidence": "07b/batch-05/handoff.md",
+        "verificationExit": "coordination/w08-check-01/results-summary.json",
+        "reason": "单快照 replay/retention + tail 守卫；11 新测试 + chat_event_log 202 通过",
+        "window": null
+      },
+      "07c": {
+        "status": "completed",
+        "owner": "R",
+        "title": "区分工具明细与诊断摘要",
+        "needs": [
+          "07a",
+          "04d"
+        ],
+        "evidence": "07c/batch-04/handoff.md",
+        "verificationExit": "coordination/w08-check-01/results-summary.json",
+        "reason": "G1 投影读失败改债务；6 新 + tool_execution 43 + executor 25 通过",
+        "window": null
+      },
+      "07d": {
+        "status": "completed",
+        "owner": "U",
+        "title": "界面按原作用域读写",
+        "needs": [
+          "05d",
+          "07a",
+          "08b"
+        ],
+        "evidence": "07d/batch-02/handoff.md",
+        "verificationExit": "coordination/w08-check-01/results-summary.json",
+        "reason": "作用域/候选版次/wire bug 修复 + 状态分离；vitest 54 + 回归 310/36 + tauri 30 通过",
+        "window": null
+      },
+      "08d": {
+        "status": "completed",
+        "owner": "I",
+        "title": "拼接新根备份与独立恢复",
+        "needs": [
+          "08b",
+          "08c",
+          "05e",
+          "04d"
+        ],
+        "evidence": "08d/batch-03/handoff.md",
+        "verificationExit": "coordination/w08-check-01/results-summary.json",
+        "reason": "备份恢复反例矩阵 + 子进程往返；6 新 + application_backup 27 通过",
+        "window": null
+      },
+      "06d": {
+        "status": "completed",
+        "owner": "I",
+        "title": "切换真实组合根与退出顺序",
+        "needs": [
+          "06b",
+          "06c",
+          "07a",
+          "07b",
+          "07c",
+          "07d",
+          "08d",
+          "05d",
+          "05e"
+        ],
+        "evidence": "06d/batch-03/handoff.md",
+        "verificationExit": "coordination/w09-check-01/results-summary.json",
+        "reason": "启动门序 fail-closed + shutdown/agent_control 拆分；3 新测试 + 1017 回归分组通过；Tauri gui 203 通过",
+        "window": null
+      },
+      "X2": {
+        "status": "completed",
+        "owner": "I",
+        "title": "合并前接口联调和移交",
+        "needs": [
+          "06d"
+        ],
+        "evidence": "X2/batch-01/handoff.md",
+        "verificationExit": "validation/x2-inputs.json",
+        "reason": "09a 不可变输入 R01-X2-1：149 文件 149/149 校验、C01–C12 缺口 G01–G16、109 定向选择器、未验证事项",
+        "window": null
+      },
+      "09a": {
+        "status": "completed",
+        "owner": "Q",
+        "title": "固定版本统一功能验收",
+        "needs": [
+          "X2"
+        ],
+        "evidence": "09a/resume-05",
+        "verificationExit": 0,
+        "reason": "本地功能验收与实录生产者核对，范围见 validation/qualification.json。",
+        "window": "验收"
+      },
+      "09b": {
+        "status": "completed",
+        "owner": "Q",
+        "title": "安静执行原规模性能",
+        "needs": [
+          "09a"
+        ],
+        "evidence": "09b/resume-05",
+        "verificationExit": 0,
+        "reason": "原规模 153 × 2 样本、两轮 5000 事件及 RSS。"
+      },
+      "09c": {
+        "status": "completed",
+        "owner": "I",
+        "title": "整理交付和后续事项",
+        "needs": [
+          "09b"
+        ],
+        "evidence": "09c/r03",
+        "verificationExit": 0,
+        "reason": "文档、示例、站点、来源、归档和恢复。外部环境独立列出。"
+      }
+    },
+    "failedTurns": ".echo-semantic/local/architecture-work/coordination/recovery-audit/failed-turns.json",
+    "worktrees": ".echo-semantic/local/architecture-work/coordination/recovery-audit/worktrees-before.json",
+    "verification": ".echo-semantic/local/architecture-work/coordination/recovery-audit/audit-03/verification.log",
+    "otherTurns": ".echo-semantic/local/architecture-work/coordination/recovery-audit/other-recovery-turns.json",
+    "finalInputs": ".echo-semantic/local/architecture-work/09a/view-05/inputs-final.json",
+    "x1Inputs": ".echo-semantic/local/architecture-work/coordination/inputs-recovery-X1.json",
+    "qualification": "validation/qualification.json"
+  }
+}
