@@ -1,0 +1,257 @@
+{
+  "location": ".worktrees/r04-20261222",
+  "validation_commands": 263,
+  "natural_exits": {
+    "101": 19,
+    "0": 236,
+    "1": 8
+  },
+  "known_invalid_zero_hits": [
+    "regression01-app-logical"
+  ],
+  "supplemental": {
+    "docs-cli01": {
+      "exit": 0,
+      "artifacts": {
+        "docs-cli01.exit": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa",
+        "docs-cli01.log": "d15430ec742c4ac6c6bf23c386fa4b964b5458575d391f76522855d00812f772"
+      }
+    },
+    "parity-update2": {
+      "exit": 0,
+      "artifacts": {
+        "parity-update2.exit": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa",
+        "parity-update2.log": "696fad5a4a7772c52688cdc2a3ac6764ede5f4cf18e0f818069692f6f09d0a90"
+      }
+    },
+    "retire01": {
+      "exit": 0,
+      "artifacts": {
+        "retire01.exit": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa",
+        "retire01.log": "eeac66b95d266c905d7c654b80941081bd6200ac4b68227204cc0f7ba7ee2910"
+      }
+    },
+    "site-source01": {
+      "exit": 0,
+      "artifacts": {
+        "site-source01.exit": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa",
+        "site-source01.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    },
+    "site-sync01": {
+      "exit": 0,
+      "artifacts": {
+        "site-sync01.exit": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa",
+        "site-sync01.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    },
+    "site-sync2": {
+      "exit": 0,
+      "artifacts": {
+        "site-sync2.exit": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa",
+        "site-sync2.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    }
+  },
+  "cleanup": {
+    "dev": {
+      "exit": 0,
+      "readers": 0,
+      "kib_before": 45422448,
+      "target_kib": 4675600,
+      "kib_after": 50058444,
+      "result": "Removed 6773 files, 4.4GiB total",
+      "disk_log_sha256": "9855e173f6c627902de44400840d058c43f2412d6cc2a0595dde5743f5f140f7"
+    },
+    "fw": {
+      "exit": 0,
+      "readers": 0,
+      "kib_before": 51897076,
+      "target_kib": 1785400,
+      "kib_after": 53661436,
+      "result": "Removed 4649 files, 1.7GiB total",
+      "disk_log_sha256": "0510cdf163d912799867eb9770f2877cc006c937058ec55286b946ca8e717894"
+    },
+    "check": {
+      "exit": 0,
+      "readers": 0,
+      "kib_before": 50058432,
+      "target_kib": 726488,
+      "kib_after": 50747044,
+      "result": "Removed 4095 files, 696.7MiB total",
+      "disk_log_sha256": "15e6a1fe6ecbec0bb99c22fdd58212e7ad71b7eb0ba570fe10ce1621f756b9cd"
+    },
+    "gui": {
+      "exit": 0,
+      "readers": 0,
+      "kib_before": 50747028,
+      "target_kib": 1308912,
+      "kib_after": 51897092,
+      "result": "Removed 5896 files, 1.2GiB total",
+      "disk_log_sha256": "9954ea4f66e1334486f31209b4ea5403935b91030d3671feba7838a330190562"
+    },
+    "framework": {
+      "exit": 0,
+      "readers": 0,
+      "kib_before": 14272024,
+      "target_kib": 9183136,
+      "kib_after": 23374388,
+      "result": "Removed 17084 files, 8.7GiB total",
+      "disk_log_sha256": "21bb0032ec223e43103e58a6b0b50b37906ce2b29a20309803825b1a890cbc36"
+    },
+    "application": {
+      "exit": 0,
+      "readers": 0,
+      "kib_before": 22200668,
+      "target_kib": 16403060,
+      "kib_after": 37842764,
+      "result": "Removed 13043 files, 15.6GiB total",
+      "disk_log_sha256": "d03a7b5489f0591ee63344429bbeab8450e6827d967829707a008f4952931157"
+    },
+    "panel": {
+      "exit": 0,
+      "readers": 0,
+      "kib_before": 37842752,
+      "target_kib": 2205164,
+      "kib_after": 40009044,
+      "result": "Removed 5175 files, 2.1GiB total",
+      "disk_log_sha256": "52c37b2e046b3ff5bbd3fbb504101288e59685696e22f4444d407a802818e263"
+    }
+  },
+  "acceptance": {
+    "pre06": {
+      "application_programs": {
+        "echo_agent_app_core-1db0248cd6d34322": "be089bb7f46b1dd15819c1af145f6459c5a884c997dc35ec9f999fb8f3c0cc54"
+      },
+      "isolation_count": 43,
+      "isolated_sha256": "d942db9287b920fba7f11a79b1acc34ac4179017a2c26feb18de6eeb6fcc815f",
+      "capture_env": ".echo-semantic/local/frontend-wire-0_2r7_t7/frontend.env",
+      "capture_programs": {
+        "build": {
+          "exit": 0,
+          "sha256": "7e09e856480066cf17020fb0af0d2c4e97bf5fb0e6b9e3e1db20d26782012a8e",
+          "output_sha256": "86941f126b7721d23295ae70466e4d9d8bebdbc53ea576ba88d670b8e4a62123"
+        },
+        "echo_agent_app_core-1db0248cd6d34322-tests": {
+          "exit": 0,
+          "sha256": "ad9335a1a32108568e97b8dc7cff7037001856bb36c9527b6ee9f59c7886d7a7",
+          "output_sha256": "659ebc00a4d67144f9f849b946c0e3e94b2e2256571c489e2d44f3056ecb766f"
+        },
+        "echo_agent_cli-38b0c883becf68d5-tests": {
+          "exit": 0,
+          "sha256": "ab26fc76bebc56420a8f6324aecf1573df8c7d4d2915dc105345377426b744ef",
+          "output_sha256": "ad4427c308e36cc3268e479de16756691445af37f8255eb9ad751686cfe2cced"
+        },
+        "export_history_ipc_wire_fixture": {
+          "exit": 0,
+          "sha256": "1d135d799620022e7e71e3c7bf9a2dc87c8a46b4d89b96ad4ceb79ff2c1cdb54",
+          "output_sha256": "9f04ec82db363177f223c25a217e55cff536a4fa98f4f08ee71773b1d9a6e90f"
+        },
+        "native_unknown_actual_backend_replay_capture": {
+          "exit": 0,
+          "sha256": "4a75b8c5bc7c88580c9be98ecc45d1aacd50ab5516a0dfa224a15691b9e812bd",
+          "output_sha256": "f0e072def6454f99ef36013032176dc3c597238b7433e7052867a881d7ade55a"
+        },
+        "public_driver_coordinator_completes_ordinary_todo_without_dag": {
+          "exit": 0,
+          "sha256": "ac5e1e17139c7d825aa2c97609ce045d6c8ddbcd1c29ec384f2adf464ffb8673",
+          "output_sha256": "1c0fc26500853afe3d7b5063a4ac12c6e6b3df7010cb7e56c00b28072af12727"
+        },
+        "public_driver_one_todo_multiple_calls_and_same_child_session_without_dag": {
+          "exit": 0,
+          "sha256": "080dd7f6777b1bb5c938bab724017978bb66b6ff91318f81bc7e95c40b0ca854",
+          "output_sha256": "367c6cb23838f799d0c3b6964d15c1cc5c59827a2e5e62e830e889af6eef7e22"
+        },
+        "real_provider_preview_reaches_tauri_before_eof_and_critic": {
+          "exit": 0,
+          "sha256": "2999db3f6f1df32939a8692a374d3297eca11f1c0dec36dcd6b5ff0ad40ae978",
+          "output_sha256": "e7f9f591ffde499d33497a10f9612ca4de03617c1775a67992e570efe08ea044"
+        },
+        "real_workspace_provider_preview_reaches_tauri_before_eof_and_critic": {
+          "exit": 0,
+          "sha256": "dfb8ddd2fb1cffbe397f11d662324af457592f7c3b23357595a8b681bdacac75",
+          "output_sha256": "b113d171010bc321c5107bca8b869cc581e39335c91171b04a45e0794dc4a0e9"
+        }
+      },
+      "website": {
+        "unit": 66,
+        "chromium": 15,
+        "desktop_skip_mobile_only": 1,
+        "language_anchor": 10
+      },
+      "web_frontend": {
+        "vitest": 1715,
+        "conditional_panel": 4,
+        "build": 0
+      },
+      "schema_binding_sha256": "fc418621aff60c264aca3bc41cbdac9d44180a11eb01cc77890f2cda83309b5e"
+    },
+    "post04": {
+      "application_programs": {
+        "echo_agent_app_core-1db0248cd6d34322": "4305bdca7a365da82df40dd15cb95f9537559d8680f175a9c544cdb0f243a42e"
+      },
+      "isolation_count": 43,
+      "isolated_sha256": "94f46879e9b99baf8fabb0bd0bd07be562510b0bb642cbe9aa837642435b62ab",
+      "capture_env": ".echo-semantic/local/frontend-wire-ci_i4uts/frontend.env",
+      "capture_programs": {
+        "build": {
+          "exit": 0,
+          "sha256": "19cf0a5786dc3117e49b5fa5b61db1b8fe69f2b0ae30ccadf84472388618ff14",
+          "output_sha256": "d827b857bcbfeb0b9d78dc17822fef21566bcdbc48b844072c9383a21e064cf6"
+        },
+        "echo_agent_app_core-1db0248cd6d34322-tests": {
+          "exit": 0,
+          "sha256": "da677fb2d0094aec77d425a5eb0fda4b35cccc2c6c00fa2e379dde9b1824e267",
+          "output_sha256": "11ecab62b906864b56117808d8f3e07e51f78b547e64c343b102971f5a9dae49"
+        },
+        "echo_agent_cli-38b0c883becf68d5-tests": {
+          "exit": 0,
+          "sha256": "1795ade047afc29e58e902edf74358ff54354a555de00c7e512b509adc49ad4b",
+          "output_sha256": "ad4427c308e36cc3268e479de16756691445af37f8255eb9ad751686cfe2cced"
+        },
+        "export_history_ipc_wire_fixture": {
+          "exit": 0,
+          "sha256": "c4a09224a356fc18363a2ef49b2e909d3da90792e5b20a3a3cf32ec659bec58f",
+          "output_sha256": "bf5e557acd072456e78f917dcad4c20ad9d84395612ef872a95aa9ff8676a245"
+        },
+        "native_unknown_actual_backend_replay_capture": {
+          "exit": 0,
+          "sha256": "30e76485b914427e4f6636978041c7a037b8601668141cbef7e4602ddb39c3c7",
+          "output_sha256": "1eb7bffb8fc653499167451a3a420848669311d8e95d75f872f876065bf943d1"
+        },
+        "public_driver_coordinator_completes_ordinary_todo_without_dag": {
+          "exit": 0,
+          "sha256": "ec8815f6c80d00d14148dc1f710de17efa5102ca2c0302c2d36eac7a82245ce6",
+          "output_sha256": "d8e1ccd02033f2ed8db57343a3cb8f437f66d5f3c6779eaeb778fdc6e1efe7bd"
+        },
+        "public_driver_one_todo_multiple_calls_and_same_child_session_without_dag": {
+          "exit": 0,
+          "sha256": "5e71343fd7dfa30e9dd0cbbfaee257531b297358b11c1bf5523fdc745ab2a08f",
+          "output_sha256": "48c9bbe3f9c341e8d4b38a2852c41251967488f7a2a3f32b06fb262bb3aafe0e"
+        },
+        "real_provider_preview_reaches_tauri_before_eof_and_critic": {
+          "exit": 0,
+          "sha256": "2c367ab7ce42acd6bf68ed4a813c1106180e770f84988dd9c85e91d8b6464b26",
+          "output_sha256": "9f7470ab3be241bccae6919447707a10eb34729fe2b33ef41a2d6231bb4459c0"
+        },
+        "real_workspace_provider_preview_reaches_tauri_before_eof_and_critic": {
+          "exit": 0,
+          "sha256": "ed51e63ebbe22eb18940805557bec4e09f706936f86d4738527028c087e6c5f5",
+          "output_sha256": "1856ea9178a760cbade38caa7bb7a35166873a76ed82d53ccf92b30cde25930a"
+        }
+      },
+      "website": {
+        "unit": 66,
+        "chromium": 15,
+        "desktop_skip_mobile_only": 1,
+        "language_anchor": 10
+      },
+      "web_frontend": {
+        "vitest": 1715,
+        "conditional_panel": 4,
+        "build": 0
+      },
+      "schema_binding_sha256": "6b575a9cbe05845e20d825b3ec9585f2d3fb899377f357f8d65ec17dbb60e073"
+    }
+  }
+}

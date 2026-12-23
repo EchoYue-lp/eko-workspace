@@ -1,0 +1,777 @@
+[
+  {
+    "source": "echo-agent-cli/echo-agent-app-core/src/scheduler/runner.rs",
+    "target": "echo-agent-cli/echo-agent-app-core/src/scheduler/runner/tests.rs",
+    "module": "tests",
+    "cases": [
+      "cron_main_chat_history_has_one_reply_after_duplicate_fire",
+      "sqlite_schedule_occurrence_and_delivery_settle_once_across_restart",
+      "cron_observation_round_trip_keeps_exact_identity_and_ordinary_error_context",
+      "occurrence_fire_fn_routes_non_plan_cron_to_supervised_run",
+      "occurrence_fire_fn_preserves_plan_marker_as_prompt_text",
+      "cron_stream_failure_is_persisted_and_returned_as_error",
+      "scheduler_cancellation_reaches_the_cron_task_run",
+      "scheduler_reservation_is_boot_resumable_during_runtime_shutdown",
+      "duplicate_occurrence_delivery_executes_exactly_once",
+      "duplicate_occurrence_delivery_never_restarts_a_nonterminal_run",
+      "interrupted_occurrence_is_not_refired_as_a_new_cron_attempt",
+      "cron_completion_delivers_full_original_answer_once_across_duplicate_occurrence",
+      "notification_remains_unsent_for_non_notifiable_task_runs",
+      "completed_framework_occurrence_recovers_original_notification_debt_after_restart",
+      "gui_runner_definition_is_stable_per_revision_across_fire_edit_and_reopen",
+      "empty_or_mismatched_frozen_definition_refuses_model_run_and_notification",
+      "one_definition_two_slots_keep_original_target_and_each_slot_sends_once",
+      "edited_definition_reopens_without_retargeting_original_occurrence_receipt",
+      "native_cron_notification_waits_for_original_physical_send_and_never_replays",
+      "failed_cron_run_recovers_its_original_notification_after_terminal_commit_crash"
+    ],
+    "transferred": []
+  },
+  {
+    "source": "echo-agent-cli/echo-agent-app-core/src/scheduler/tools.rs",
+    "target": "echo-agent-cli/echo-agent-app-core/src/scheduler/tools/tests.rs",
+    "module": "tests",
+    "cases": [
+      "one_off_and_interval_cron_use_standard_inputs",
+      "notify_choices_and_xor_schedule_are_validated",
+      "missing_channel_asks_then_binds_exact_wecom_group_once",
+      "explicit_channel_skips_channel_prompt_and_named_peer_skips_both",
+      "manual_or_inconclusive_choices_never_use_a_default_or_enable",
+      "implicit_im_does_not_auto_send_but_explicit_source_keeps_identity",
+      "missing_verified_peer_and_cancelled_turn_do_not_bind",
+      "editing_schedule_preserves_binding_and_deferred_retarget_keeps_original",
+      "create_binds_notification_before_enabling_and_tools_manage_real_tasks",
+      "create_without_notification_leaves_task_disabled",
+      "tools_do_not_list_or_mutate_another_workspace",
+      "plugin_monitor_tasks_are_hidden_from_model_schedule_tools",
+      "legacy_compound_update_rejected_before_writing_either_owner",
+      "cancellation_during_verification_does_not_commit_definition",
+      "monitor_with_colons_cannot_be_selected_by_name_or_id",
+      "binding_guards_stale_configuration_and_concurrent_resume"
+    ],
+    "transferred": []
+  },
+  {
+    "source": "echo-agent-cli/echo-agent-app-core/src/scheduler/management.rs",
+    "target": "echo-agent-cli/echo-agent-app-core/src/scheduler/management/tests.rs",
+    "module": "tests",
+    "cases": [
+      "preview_uses_standard_weekday_and_explicit_timezone",
+      "manual_projection_keeps_unknown_commit_and_opaque_callback_result",
+      "settlement_view_keeps_store_identity_attempt_and_status",
+      "history_cursor_retains_u64_identity_without_javascript_rounding",
+      "occurrence_candidates_preserve_lookup_and_original_conversation"
+    ],
+    "transferred": []
+  },
+  {
+    "source": "echo-agent-cli/echo-agent-app-core/src/chat_event_log/journal.rs",
+    "target": "echo-agent-cli/echo-agent-app-core/src/chat_event_log/journal/weixin_control_tests.rs",
+    "module": "weixin_control_tests",
+    "cases": [
+      "original_control_is_not_executed_twice_while_active_or_after_completion",
+      "original_no_admission_proof_survives_restart_and_retries_only_same_payload",
+      "original_unknown_result_is_durable_before_recovery_observation",
+      "rejected_control_stays_rejected_on_provider_replay",
+      "dropped_effect_owner_requires_durable_recovery_without_replay",
+      "mixed_data_prefix_and_control_roots_keep_the_same_physical_authority",
+      "same_root_chat_event_never_becomes_or_blocks_a_control_fact"
+    ],
+    "transferred": []
+  },
+  {
+    "source": "echo-agent-cli/echo-agent-app-core/src/chat_event_log/journal.rs",
+    "target": "echo-agent-cli/echo-agent-app-core/src/chat_event_log/journal/channel_recovery_tests.rs",
+    "module": "channel_recovery_tests",
+    "cases": [
+      "native_cursor_metadata_refresh_does_not_hide_new_current_inputs",
+      "pruning_change_history_keeps_live_input_dispatchable",
+      "shared_owner_logs_refresh_input_queue_and_started_attempts",
+      "stream_removed_after_discovery_is_not_a_complete_negative_lookup",
+      "clean_original_persisted_input_reopens_and_claims_once",
+      "live_original_deferred_retry_is_distinct_from_lost_route_recovery",
+      "deferred_after_actual_claim_is_not_never_started_on_reopen",
+      "stale_boot_observation_does_not_overwrite_a_new_live_claim",
+      "cancelled_service_cannot_acquire_original_atomic_claim"
+    ],
+    "transferred": []
+  },
+  {
+    "source": "echo-agent-cli/echo-agent-app-core/src/chat_event_log/journal.rs",
+    "target": "echo-agent-cli/echo-agent-app-core/src/chat_event_log/journal/read_generation_tests.rs",
+    "module": "read_generation_tests",
+    "cases": [
+      "read_only_authority_open_does_not_create_a_missing_scope_generation"
+    ],
+    "transferred": []
+  },
+  {
+    "source": "echo-agent-cli/echo-agent-app-core/src/chat_event_log/chat_event_store.rs",
+    "target": "echo-agent-cli/echo-agent-app-core/src/chat_event_log/chat_event_store/range_snapshot_tests.rs",
+    "module": "range_snapshot_tests",
+    "cases": [
+      "replay_window_reports_frozen_head_and_uses_it_as_upper_bound",
+      "change_snapshot_matches_head_floor_and_generation_after_prune",
+      "bounded_change_read_never_crosses_through_position",
+      "replay_cursor_does_not_bind_generation_after_delete_recreate",
+      "replay_rejects_change_rows_beyond_the_authoritative_head"
+    ],
+    "transferred": []
+  },
+  {
+    "source": "echo-agent-cli/echo-agent-app-core/src/chat_event_log/retention.rs",
+    "target": "echo-agent-cli/echo-agent-app-core/src/chat_event_log/retention/retention_tests.rs",
+    "module": "retention_tests",
+    "cases": [
+      "prune_conversation_retention_is_one_transaction_and_returns_floor",
+      "retention_prune_failure_rolls_back_changes_and_usage_together",
+      "retention_prune_keeps_publication_control_and_turn_rows"
+    ],
+    "transferred": []
+  },
+  {
+    "source": "echo-agent-cli/echo-agent-app-core/src/chat_event_log/channel_delivery.rs",
+    "target": "echo-agent-cli/echo-agent-app-core/src/chat_event_log/channel_delivery/channel_input_point_tests.rs",
+    "module": "channel_input_point_tests",
+    "cases": [
+      "point_input_reads_one_original_row_after_prune_and_cold_with_100k_unrelated_terminals",
+      "point_input_keeps_attempt_target_and_rejects_foreign_identity_digest_and_headers"
+    ],
+    "transferred": []
+  },
+  {
+    "source": "echo-agent-cli/echo-agent-app-core/src/chat_event_log/channel_delivery.rs",
+    "target": "echo-agent-cli/echo-agent-app-core/src/chat_event_log/channel_delivery/channel_delivery_tests.rs",
+    "module": "channel_delivery_tests",
+    "cases": [
+      "current_channel_request_survives_prune_and_unknown_never_replays",
+      "live_and_cold_admission_preserve_original_fifo_and_hitl_class_through_started",
+      "reopen_keeps_started_unknown_and_never_skips_earlier_body_for_hitl",
+      "prepared_identity_is_exact_and_backend_facts_cannot_bypass_owner"
+    ],
+    "transferred": []
+  },
+  {
+    "source": "echo-agent-cli/echo-agent-app-core/src/chat_event_log/channel_delivery.rs",
+    "target": "echo-agent-cli/echo-agent-app-core/src/chat_event_log/channel_delivery/channel_delivery_boundary_tests.rs",
+    "module": "channel_delivery_boundary_tests",
+    "cases": [
+      "durable_order_survives_missing_ram_owner_and_hitl_preempts_unstarted_body",
+      "deleted_origin_cannot_recreate_or_write_a_replacement_namespace",
+      "explicit_stop_seals_projection_and_preserves_started_uncertainty_and_raw_facts",
+      "steer_receipt_with_same_root_cannot_borrow_the_parent_output_context"
+    ],
+    "transferred": []
+  },
+  {
+    "source": "echo-agent-cli/echo-agent-app-core/src/chat_event_log/channel_delivery.rs",
+    "target": "echo-agent-cli/echo-agent-app-core/src/chat_event_log/channel_delivery/channel_projected_retention_recovery_tests.rs",
+    "module": "channel_projected_retention_recovery_tests",
+    "cases": [
+      "projected_pending_body_recovers_after_unrelated_old_prefix_was_pruned"
+    ],
+    "transferred": []
+  },
+  {
+    "source": "echo-agent-cli/echo-agent-app-core/src/chat_event_log/channel_delivery.rs",
+    "target": "echo-agent-cli/echo-agent-app-core/src/chat_event_log/channel_delivery/channel_namespace_recovery_tests.rs",
+    "module": "channel_namespace_recovery_tests",
+    "cases": [
+      "old_credential_output_never_blocks_or_borrows_the_new_namespace",
+      "late_output_recovery_cannot_reopen_a_settled_business_input"
+    ],
+    "transferred": []
+  },
+  {
+    "source": "echo-agent-cli/echo-agent-app-core/src/chat_event_log/channel_reader.rs",
+    "target": "echo-agent-cli/echo-agent-app-core/src/chat_event_log/channel_reader/continuous_channel_read_tests.rs",
+    "module": "continuous_channel_read_tests",
+    "cases": [
+      "pinned_prefix_defers_retention_projection_until_pruning_is_possible",
+      "cross_log_reader_and_origin_keep_prefix_through_lru_eviction",
+      "cross_log_delete_recreate_same_head_retires_original_reader_and_origin",
+      "recovered_snapshot_does_not_chase_new_turns_or_its_own_output"
+    ],
+    "transferred": []
+  },
+  {
+    "source": "echo-agent-cli/echo-agent-app-core/src/chat_event_log/channel_reader.rs",
+    "target": "echo-agent-cli/echo-agent-app-core/src/chat_event_log/channel_reader/channel_body_origin_tests.rs",
+    "module": "channel_body_origin_tests",
+    "cases": [
+      "origin_qualifies_only_original_public_body_and_keeps_zero_sequence"
+    ],
+    "transferred": []
+  },
+  {
+    "source": "echo-agent-cli/echo-agent-app-core/src/chat_event_log/channel_reader.rs",
+    "target": "echo-agent-cli/echo-agent-app-core/src/chat_event_log/channel_reader/channel_publish_head_tests.rs",
+    "module": "channel_publish_head_tests",
+    "cases": [
+      "live_reader_does_not_cross_the_published_callback_head"
+    ],
+    "transferred": []
+  },
+  {
+    "source": "echo-agent-cli/echo-agent-app-core/src/chat_event_log/native_display.rs",
+    "target": "echo-agent-cli/echo-agent-app-core/src/chat_event_log/native_display/prepared_digest_tests.rs",
+    "module": "prepared_digest_tests",
+    "cases": [
+      "prepared_witnesses_preserve_original_event_block_and_opaque_preimages",
+      "prepared_display_digests_reject_equal_or_foreign_event_rebinding"
+    ],
+    "transferred": []
+  },
+  {
+    "source": "echo-agent-cli/echo-agent-app-core/src/runtime.rs",
+    "target": "echo-agent-cli/echo-agent-app-core/src/runtime/tests.rs",
+    "module": "tests",
+    "cases": [
+      "global_research_library_accepts_original_receipt_with_matching_working_dir",
+      "global_research_library_accepts_original_receipt_with_separate_working_dir",
+      "scheduler_uses_sqlite_and_never_reads_retired_file",
+      "scheduler_corrupt_sqlite_fails_without_file_or_memory_fallback",
+      "compose_installs_scheduler_and_control_capabilities_before_opening_cron_gate",
+      "bootstrap_keeps_explicit_project_context_with_workspace_memory_owner",
+      "bootstrap_recovers_workspace_review_before_publishing_runtime",
+      "application_compose_rejects_workspace_primary_with_original_rollback",
+      "bootstrap_recovers_project_review_with_global_identity",
+      "bootstrap_refuses_foreign_workspace_review_without_publishing_runtime",
+      "bootstrap_cwd_recovers_workspace_and_global_review_owners",
+      "bootstrap_workspace_cwd_child",
+      "lifecycle_broadcasts_root_cancel_before_joining_background_tasks",
+      "lifecycle_receipt_aggregates_primary_and_join_failures",
+      "lifecycle_receipt_aggregates_analysis_cleanup_failures",
+      "lifecycle_begin_closes_external_admission_before_join",
+      "lifecycle_joins_extension_settlement_before_specialist_teardown",
+      "aggregate_scheduler_unknown_preserves_original_slot_on_reobservation",
+      "aggregate_no_runtime_observation_keeps_single_flight_until_publication",
+      "aggregate_foreign_join_unwind_retains_explicit_bundle_and_drains_later_owner",
+      "aggregate_analysis_final_publication_resumes_original_root_without_waiter_retry",
+      "typed_shutdown_error_alone_retains_original_root_until_matching_backend_completion",
+      "channel_pending_observation_is_not_a_final_cleanup_failure",
+      "channel_postcommit_finalizes_original_root_without_an_external_wait_kick",
+      "channel_stop_error_keeps_original_dependencies_and_repeated_wait_does_not_retry",
+      "channel_cleanup_unwind_retains_original_slot_without_repolling_the_producer",
+      "final_wait_requires_original_final_evidence_and_preserves_diagnostics",
+      "dropping_join_waiter_does_not_abandon_owned_settlement",
+      "application_shutdown_joins_blocking_operation_after_caller_abort",
+      "application_shutdown_closes_project_pty_before_host_io_teardown",
+      "test_classifier_routes_coding_query",
+      "test_classifier_routes_research_query",
+      "test_classifier_routes_medical_query",
+      "test_classifier_no_match_returns_fallback",
+      "test_classifier_empty_returns_fallback",
+      "test_classifier_word_boundary_no_false_positive"
+    ],
+    "transferred": [
+      "bootstrap_rollback_settles_command_flow_before_product_data_join"
+    ]
+  },
+  {
+    "source": "echo-agent-cli/echo-agent-app-core/src/chat_resources.rs",
+    "target": "echo-agent-cli/echo-agent-app-core/src/chat_resources/tests.rs",
+    "module": "tests",
+    "cases": [
+      "process_write_admission_uses_capabilities_and_does_not_trust_names_or_dry_run",
+      "application_scope_write_admission_reaches_five_request_barrier_and_drains",
+      "real_tool_manager_write_route_holds_process_permit_until_tool_returns",
+      "five_real_writes_use_independent_identities_cancel_waiter_and_reenter",
+      "concurrent_child_results_keep_their_original_session_and_execution_owners",
+      "original_tool_scope_crosses_spawn_and_does_not_leak_outside_tool_poll",
+      "terminal_result_is_saved_by_the_captured_original_database_owner",
+      "original_scope_preserves_verified_empty_artifact_length_and_validates_sha_and_owner",
+      "real_agent_stream_saves_original_channels_and_guarded_results_without_observer_writes",
+      "foreign_tool_identity_is_rejected_before_original_future_is_polled",
+      "current_chat_resources_is_none_outside_scope",
+      "physical_admission_writes_original_start_without_waiting_for_event_consumer",
+      "cancelled_or_rewritten_foreign_call_is_rejected_before_any_admission",
+      "failed_tool_start_is_rejected_before_effects",
+      "permission_callback_rejects_absent_foreign_and_deleted_authority",
+      "permission_callback_preserves_epoch_across_revision_and_new_turn",
+      "permission_callback_distinguishes_captured_child_and_rejects_missing_own_session",
+      "permission_owner_key_mechanism_distinguishes_consistent_database_copy",
+      "frozen_authority_rejects_tool_access_and_visibility_widening_before_effect",
+      "original_scope_saves_failed_terminal_and_error_chunk_without_faking_success"
+    ],
+    "transferred": []
+  },
+  {
+    "source": "echo-agent-cli/echo-agent-app-core/src/application_backup.rs",
+    "target": "echo-agent-cli/echo-agent-app-core/src/application_backup/tests.rs",
+    "module": "tests",
+    "cases": [
+      "shell_approval_and_denial_history_distinguish_copied_and_restored_owners",
+      "verified_manifest_resolves_managed_files_after_original_path_is_unavailable",
+      "damaged_package_file_is_rejected_and_restore_does_not_overwrite_target",
+      "old_database_format_is_rejected_without_changing_the_source_package",
+      "compact_transcript_requires_its_managed_output_in_the_restore_package",
+      "compact_checkpoint_requires_its_managed_output_in_the_restore_package",
+      "backup_rejects_ambiguous_managed_file_aliases",
+      "restore_reports_unavailable_external_dependencies",
+      "memory_snapshot_detects_external_edits_and_file_creation",
+      "backup_memory_v2_restores_current_files_and_rejects_damage",
+      "startup_age_cleanup_preserves_referenced_input_and_output",
+      "startup_age_cleanup_keeps_checkpoint_only_output_and_refuses_bad_digest",
+      "background_command_outputs_survive_cold_cleanup_and_are_required_in_backups",
+      "snapshot_tool_output_cannot_disappear_from_the_package_inventory",
+      "installed_mapping_survives_normal_message_checkpoint_and_interruption_writes",
+      "installed_capture_defers_historical_blob_and_managed_file_validation_to_reads",
+      "installed_capture_requires_the_original_database_identity_and_safe_manifest_shape",
+      "rebackup_merge_preserves_inherited_aliases_and_live_files_without_old_database_hash",
+      "rebackup_merge_keeps_colliding_aliases_and_rejects_changed_or_occupied_targets",
+      "rebackup_rejects_missing_or_corrupted_inherited_files",
+      "staging_publication_never_replaces_an_existing_directory",
+      "manifest_version_format_and_identity_matrix_rejects_without_writing",
+      "managed_attachment_memory_and_alias_damage_is_rejected_before_publication",
+      "external_dependency_matrix_separates_missing_dependency_from_bad_package",
+      "restore_child_probe",
+      "independent_process_restore_from_unavailable_source_then_rebackup_and_restore",
+      "restore_keeps_pending_invocation_notice_and_tool_records_without_recovery_or_effects",
+      "credential_and_unlisted_scope_files_are_not_packaged_or_restored"
+    ],
+    "transferred": []
+  },
+  {
+    "source": "echo-agent-cli/echo-agent-app-core/src/tasks/task_runtime/agent_invocation_store.rs",
+    "target": "echo-agent-cli/echo-agent-app-core/src/tasks/task_runtime/agent_invocation_store/tests.rs",
+    "module": "tests",
+    "cases": [
+      "effect_source_uses_actual_parent_link_inside_the_original_transaction",
+      "restore_checks_each_original_invocation_reference_without_settling_live_calls",
+      "retained_deleted_owner_is_restore_valid_but_never_effect_admitted",
+      "same_session_continues_across_parent_turns_and_failure_remains_failed",
+      "unstarted_success_late_outcome_and_session_replacement_are_rejected",
+      "result_source_and_source_parent_scope_are_validated_before_commit"
+    ],
+    "transferred": []
+  },
+  {
+    "source": "echo-agent-cli/echo-agent-app-core/src/tasks/task_runtime/agent_invocation_store.rs",
+    "target": "echo-agent-cli/echo-agent-app-core/src/tasks/task_runtime/agent_invocation_store/identity_scope_tests.rs",
+    "module": "identity_scope_tests",
+    "cases": [
+      "same_ids_are_isolated_by_scope_and_never_rebound",
+      "sql_allows_cross_run_duplicate_session_owner_but_service_and_restore_refuse",
+      "parent_tombstone_blocks_late_result_and_command_advance_but_keeps_original_reads",
+      "continuation_after_parent_tombstone_keeps_original_owner_and_new_parent_link",
+      "owner_tombstone_keeps_original_records_for_restore_but_refuses_new_work"
+    ],
+    "transferred": []
+  },
+  {
+    "source": "echo-agent-cli/echo-agent-app-core/src/tasks/task_runtime/agent_invocation_store.rs",
+    "target": "echo-agent-cli/echo-agent-app-core/src/tasks/task_runtime/agent_invocation_store/session_admission_tests.rs",
+    "module": "session_admission_tests",
+    "cases": [
+      "two_store_handles_share_session_admission_and_failed_settlement_allows_continuation",
+      "competing_session_acceptances_commit_only_one_call",
+      "cold_reopen_does_not_release_accepted_or_unknown_session_and_missing_pointer_is_rejected"
+    ],
+    "transferred": []
+  },
+  {
+    "source": "echo-agent-cli/echo-agent-app-core/src/tasks/task_runtime/agent_invocation_store.rs",
+    "target": "echo-agent-cli/echo-agent-app-core/src/tasks/task_runtime/agent_invocation_store/command_tests.rs",
+    "module": "command_tests",
+    "cases": [
+      "same_command_competing_handles_grant_only_one_original_framework_effect",
+      "command_turn_settlement_preserves_independent_invocation_and_goal_facts",
+      "unknown_command_is_not_reissued_and_only_real_tracking_can_advance_it",
+      "command_persistence_failure_rolls_back_request_and_keeps_previous_actual_receipt"
+    ],
+    "transferred": []
+  },
+  {
+    "source": "echo-agent-cli/echo-agent-app-core/src/tasks/task_runtime/agent_invocation_store.rs",
+    "target": "echo-agent-cli/echo-agent-app-core/src/tasks/task_runtime/agent_invocation_store/cold_owner_recovery_tests.rs",
+    "module": "cold_owner_recovery_tests",
+    "cases": [
+      "live_epoch_same_process_handles_do_not_retire_active_calls_and_parent_links_are_exact",
+      "cold_process_recovery_preserves_real_epochs_and_blocks_unknown_reexecution"
+    ],
+    "transferred": []
+  },
+  {
+    "source": "echo-agent-cli/echo-agent-app-core/src/tasks/task_runtime/agent_invocation_store.rs",
+    "target": "echo-agent-cli/echo-agent-app-core/src/tasks/task_runtime/agent_invocation_store/parent_link_atomicity_tests.rs",
+    "module": "parent_link_atomicity_tests",
+    "cases": [
+      "parent_link_and_original_acceptance_commit_together_and_missing_link_never_hides_a_call"
+    ],
+    "transferred": []
+  },
+  {
+    "source": "echo-agent-cli/echo-agent-app-core/src/tasks/task_runtime/continuation.rs",
+    "target": "echo-agent-cli/echo-agent-app-core/src/tasks/task_runtime/continuation/tests.rs",
+    "module": "tests",
+    "cases": [
+      "channel_foreground_completed_retry_returns_completed_without_erasing_first_failure",
+      "channel_journal_root_survives_real_launcher_provider_retry",
+      "registered_cut_cannot_retire_replacement_renderer",
+      "owned_driver_waits_for_deferred_wake_without_detached_handoff",
+      "generation_cut_preserves_replacement_owned_waiter",
+      "pending_cell_wakeup_requeues_after_deferred_dispatch_exit",
+      "replacement_generation_does_not_inherit_cancelled_dispatch_token",
+      "terminal_dispatch_ignores_stale_pending_wakeup",
+      "concurrent_requests_join_the_same_completion_receipt",
+      "deferred_completion_releases_foreground_renderer_before_receipt",
+      "retry_wait_cancel_wakes_detached_dispatch_with_cancelled_completion",
+      "retry_wait_pause_wakes_detached_dispatch_with_clean_completion",
+      "cancel_completion_waits_for_held_run_driver_release",
+      "pause_completion_waits_for_held_run_driver_release",
+      "deferred_receipt_waits_for_stack_and_registry_renderer_drop",
+      "continuation_model_request_carries_shared_goal_without_proof_gate"
+    ],
+    "transferred": []
+  },
+  {
+    "source": "echo-agent-cli/echo-agent-app-core/src/tasks/task_runtime/boot_reconciler.rs",
+    "target": "echo-agent-cli/echo-agent-app-core/src/tasks/task_runtime/boot_reconciler/tests.rs",
+    "module": "tests",
+    "cases": [
+      "cold_run_is_interrupted_and_new_run_can_continue_same_conversation",
+      "cold_attended_run_is_terminal_without_borrowing_an_interactive_owner",
+      "deliberate_pause_without_unsettled_work_survives_cold_start",
+      "accepted_pending_run_without_an_execution_owner_is_interrupted",
+      "recover_once_is_stable_for_every_adapter",
+      "transient_recovery_failure_is_not_cached",
+      "caller_abort_does_not_cancel_owned_recovery_singleflight"
+    ],
+    "transferred": []
+  },
+  {
+    "source": "echo-agent-cli/echo-agent-app-core/src/tasks/task_runtime/weixin_delivery.rs",
+    "target": "echo-agent-cli/echo-agent-app-core/src/tasks/task_runtime/weixin_delivery/tests.rs",
+    "module": "tests",
+    "cases": [
+      "wecom_scheduled_and_background_receipts_survive_restart",
+      "sql_notification_admission_and_unknown_attempt_survive_event_history_removal",
+      "pending_sql_notification_inventory_ignores_unrelated_completed_payloads",
+      "missing_sql_admission_is_authority_corruption_not_a_history_fallback",
+      "first_admission_freezes_target_and_legacy_none_is_not_backfilled",
+      "same_target_wrong_head_rolls_back_before_effect",
+      "busy_source_defers_only_original_claim_and_lost_receipt_is_not_retried",
+      "started_effect_reopens_as_unknown_without_reclaiming_or_reexecuting",
+      "sqlite_claim_commit_survives_reopen_and_fences_late_starters",
+      "unstarted_claim_recovers_with_same_frozen_payload_and_new_attempt",
+      "accepted_receipt_replays_without_a_second_effect",
+      "a_finished_label_without_durable_result_never_creates_a_notification",
+      "conditional_claim_and_attempt_identity_reject_late_facts",
+      "approved_answer_uses_exact_run_turn_not_an_unrelated_late_result",
+      "sql_full_run_output_keeps_typed_source_after_event_pruning_and_reopen",
+      "later_run_resumes_unstarted_claim_once_before_its_own_notification",
+      "later_run_cannot_settle_or_replay_an_in_flight_head",
+      "local_not_sent_and_ambiguous_send_preserve_distinct_diagnostics_without_replay",
+      "failed_run_notifies_with_bounded_failure_and_enters_recovery_only_after_admission",
+      "failed_result_notice_obligation_recovers_once_after_crash_before_admission",
+      "previously_admitted_failure_recovers_original_delivery_without_backfill",
+      "failed_obligation_recovery_does_not_backfill_legacy_failed_runs"
+    ],
+    "transferred": []
+  },
+  {
+    "source": "echo-agent-cli/echo-agent-app-core/src/tasks/task_runtime/executor/limits.rs",
+    "target": "echo-agent-cli/echo-agent-app-core/src/tasks/task_runtime/executor/limits/exec_event_typescript_contract_tests.rs",
+    "module": "exec_event_typescript_contract_tests",
+    "cases": [
+      "export_exec_event_typescript_contract",
+      "app_owned_exec_event_serializes_absent_framework_metadata_as_null"
+    ],
+    "transferred": []
+  },
+  {
+    "source": "echo-agent-cli/echo-agent-app-core/src/tasks/task_runtime/executor/limits.rs",
+    "target": "echo-agent-cli/echo-agent-app-core/src/tasks/task_runtime/executor/limits/resource_admission_tests.rs",
+    "module": "resource_admission_tests",
+    "cases": [
+      "subagent_admission_shares_five_slots_across_workspace_keys",
+      "write_admission_reaches_capacity_and_returns_to_zero"
+    ],
+    "transferred": []
+  },
+  {
+    "source": "echo-agent-cli/echo-agent-app-core/src/manual_compression.rs",
+    "target": "echo-agent-cli/echo-agent-app-core/src/manual_compression/tests.rs",
+    "module": "tests",
+    "cases": [
+      "manual_compression_errors_preserve_typed_terminal_codes",
+      "every_surface_focus_uses_installed_policy_and_journals_once",
+      "cancelled_compression_keeps_context_and_returns_typed_cancel",
+      "successful_noop_compression_is_still_journaled",
+      "owned_cancel_settles_as_cancelled_on_every_surface",
+      "mismatched_agent_identity_fails_closed_and_releases_admission",
+      "cancellation_after_transform_waits_for_the_journal_safe_point",
+      "caller_drop_keeps_foreground_and_flow_owned_until_safe_point",
+      "append_domain_failure_is_typed_and_reported_as_shutdown_debt"
+    ],
+    "transferred": []
+  },
+  {
+    "source": "echo-agent-cli/echo-agent-app-core/src/tasks/task_runtime/compact_context.rs",
+    "target": "echo-agent-cli/echo-agent-app-core/src/tasks/task_runtime/compact_context/tests.rs",
+    "module": "tests",
+    "cases": [
+      "subagent_context_projection_preserves_assignment_history_and_latest_brief",
+      "capsule_includes_ordinary_work_without_implying_goal_completion",
+      "capsule_marks_unread_work_and_rejects_corrupt_current_rows",
+      "goal_contract_omits_per_step_budget_and_capsule_omits_usage",
+      "budget_projection_is_bounded_only_and_coarsened",
+      "remaining_percent_is_coarsened_to_five_percent_steps",
+      "growing_runtime_requests_preserve_prefix_and_coarsened_budget",
+      "raw_history_source_version_ignores_observed_frontier",
+      "raw_history_source_version_tracks_locator_and_inline_source",
+      "ordinary_chat_run_without_plan_gets_no_capsule",
+      "recorded_user_steer_survives_into_recovery_capsule",
+      "oversized_goal_spills_objective_artifact_and_points_at_it",
+      "invocation_retains_original_projection_token_and_rejects_foreign_store",
+      "overlapping_projector_calls_read_their_registered_run_and_store",
+      "projector_after_registration_drop_invalidates_existing_capsule",
+      "oversized_steer_capsule_fits_real_context_after_cold_reopen",
+      "earliest_steer_after_twelve_inputs_reaches_model_through_original_history",
+      "oversized_steer_reference_reaches_actual_model_and_verified_reader",
+      "user_updated_long_goal_reaches_real_model_via_host_reader_after_cold_reopen",
+      "short_user_goal_and_inline_input_do_not_require_a_reader_in_narrow_scopes",
+      "oversized_steer_missing_or_changed_cache_recovers_only_from_journal",
+      "oversized_steer_materialization_failure_blocks_actual_model",
+      "primary_required_context_failure_pauses_then_real_resume_reads_full_source",
+      "primary_required_source_with_ssh_read_file_only_pauses_without_widening_scope",
+      "goal_and_recorded_constraints_survive_real_compression_and_refresh",
+      "recorded_user_steer_retains_full_original_after_cold_reopen",
+      "projector_keeps_one_stable_goal_contract_across_one_hundred_refreshes",
+      "two_finished_run_turns_keep_one_unchanged_goal_contract",
+      "round_focus_and_steer_never_rewrite_canonical_goal_but_user_update_does",
+      "app_projector_chat_http_retained_append_and_mutable_control_three_requests",
+      "app_projector_responses_http_retained_append_and_mutable_control_three_requests",
+      "app_projector_anthropic_http_retained_append_and_mutable_control_three_requests"
+    ],
+    "transferred": []
+  },
+  {
+    "source": "echo-agent-cli/echo-agent-app-core/src/tasks/task_runtime/memory_bridge.rs",
+    "target": "echo-agent-cli/echo-agent-app-core/src/tasks/task_runtime/memory_bridge/tests.rs",
+    "module": "tests",
+    "cases": [
+      "build_candidates_for_completed_run_uses_verified_result_and_goal_source",
+      "candidate_rejects_a_forged_goal_or_unsettled_run_terminal",
+      "build_candidates_for_cancelled_run_is_a_preference",
+      "write_memory_candidate_is_a_noop_without_generation",
+      "memory_policy_writes_predicate",
+      "dispatch_none_policy_is_a_noop_even_with_no_generation",
+      "dispatch_settled_with_no_generation_returns_without_panic",
+      "completed_run_memory_remains_draft_until_approved"
+    ],
+    "transferred": []
+  },
+  {
+    "source": "echo-agent-cli/echo-agent-app-core/src/tasks/task_runtime/work_arrangement.rs",
+    "target": "echo-agent-cli/echo-agent-app-core/src/tasks/task_runtime/work_arrangement/tests.rs",
+    "module": "tests",
+    "cases": [
+      "main_agent_todo_progress_never_creates_dag_or_completes_run",
+      "todo_is_shared_by_followup_runs_only_within_the_original_database_conversation",
+      "identical_conversation_ids_in_distinct_sqlite_owners_do_not_share_todos",
+      "task_runtime_conversation_cleanup_is_idempotent_and_scope_bound",
+      "concurrent_todo_writers_observe_one_atomic_entity_revision",
+      "todo_rollback_keeps_original_current_fact_and_canonical_swap_is_rejected",
+      "todo_tools_reject_missing_invocation_owner_without_creating_runs"
+    ],
+    "transferred": []
+  },
+  {
+    "source": "echo-agent-cli/echo-agent-app-core/src/tasks/task_runtime/work_arrangement.rs",
+    "target": "echo-agent-cli/echo-agent-app-core/src/tasks/task_runtime/work_arrangement/persistent_generation_tests.rs",
+    "module": "persistent_generation_tests",
+    "cases": [
+      "fresh_receipt_after_cold_reopen_uses_persisted_database_generation_without_rewriting_session"
+    ],
+    "transferred": []
+  },
+  {
+    "source": "echo-agent-cli/echo-agent-app-core/src/tasks/task_runtime/worktree.rs",
+    "target": "echo-agent-cli/echo-agent-app-core/src/tasks/task_runtime/worktree/tests.rs",
+    "module": "tests",
+    "cases": [
+      "merge_abort_checks_target_marker_and_preserves_target_stat_errors",
+      "retained_legacy_merge_and_discard_use_the_same_target_environment",
+      "fork_branch_identity_is_valid_and_stable",
+      "fork_acquire_reuses_unlocked_dirty_worktree",
+      "managed_git_paths_use_the_original_normalizer_without_planner",
+      "ordinary_role_isolation_keeps_actual_project_witnesses_without_auto_integration",
+      "clean_factory_finalize_removes_checkout_and_branch",
+      "dirty_factory_finalize_retains_and_unlocks_checkout",
+      "automatic_cleanup_refuses_new_dirty_content",
+      "automatic_cleanup_retains_new_unique_commit",
+      "cleaned_worktree_integrates_as_no_changes",
+      "disjoint_fork_worktrees_merge_into_main",
+      "conflicting_worktree_fails_without_dirtying_main_index",
+      "local_dirty_owned_path_blocks_integration",
+      "staged_user_change_is_never_captured_by_merge_commit",
+      "committed_subagent_diff_uses_fixed_creation_base",
+      "repeated_explicit_merge_detects_the_original_operation_receipt",
+      "unattended_cleanup_removes_unchanged_worktree_and_orphan_branch",
+      "unattended_cleanup_preserves_changes_and_releases_stale_lock",
+      "unattended_cleanup_skips_active_run",
+      "unattended_merge_commits_untracked_work_before_integration",
+      "unattended_merge_materializes_and_integrates_orphan_branch",
+      "eko_worktree_factory_create_fails_outside_git_repo",
+      "eko_data_workspace_factory_create_and_finalize",
+      "eko_data_workspace_factory_empty_finalize_reports_nothing",
+      "parse_worktree_list_round_trips_sample_output",
+      "parse_worktree_list_handles_detached_head",
+      "parse_worktree_list_empty_input"
+    ],
+    "transferred": []
+  },
+  {
+    "source": "echo-agent-cli/echo-agent-app-core/src/tasks/task_runtime/register.rs",
+    "target": "echo-agent-cli/echo-agent-app-core/src/tasks/task_runtime/register/tests.rs",
+    "module": "tests",
+    "cases": [
+      "registration_removes_framework_graph_defaults_and_keeps_run_work_tools",
+      "registration_removes_builtin_web_search_and_keeps_web_fetch",
+      "repeated_registration_reuses_existing_work_tools_without_duplicates"
+    ],
+    "transferred": []
+  },
+  {
+    "source": "echo-agent-cli/echo-agent-app-core/src/tasks/task_runtime/occurrence.rs",
+    "target": "echo-agent-cli/echo-agent-app-core/src/tasks/task_runtime/occurrence/tests.rs",
+    "module": "tests",
+    "cases": [
+      "run_id_is_stable_for_one_slot_and_filesystem_safe",
+      "delivery_attempt_fields_do_not_change_the_slot_identity",
+      "different_slots_produce_different_runs",
+      "identity_rejects_blank_slot_fields",
+      "duplicate_delivery_admits_exactly_one_run",
+      "re_delivery_does_not_mutate_status_or_resume",
+      "immutable_identity_mismatch_is_rejected"
+    ],
+    "transferred": []
+  },
+  {
+    "source": "echo-agent-cli/echo-agent-app-core/src/tasks/task_runtime/root_authority.rs",
+    "target": "echo-agent-cli/echo-agent-app-core/src/tasks/task_runtime/root_authority/tests.rs",
+    "module": "tests",
+    "cases": [
+      "cold_maintenance_panic_releases_the_lease_and_opening_slot",
+      "original_sql_producer_root_reuses_its_lease_and_keeps_held_registry_slot",
+      "original_producer_reopen_waits_for_last_physical_lease_close"
+    ],
+    "transferred": []
+  },
+  {
+    "source": "echo-agent-cli/echo-agent-app-core/src/tasks/task_runtime/event_rebuild.rs",
+    "target": "echo-agent-cli/echo-agent-app-core/src/tasks/task_runtime/event_rebuild/residual_tests.rs",
+    "module": "residual_tests",
+    "cases": [
+      "residual_borrow_preserves_all_fields_and_active_state_bytes",
+      "restored_residual_preserves_early_usage_compaction_and_boot_finish",
+      "validate_current_preserves_snapshot_error_precedence"
+    ],
+    "transferred": []
+  },
+  {
+    "source": "echo-agent-cli/echo-agent-app-core/src/state/config.rs",
+    "target": "echo-agent-cli/echo-agent-app-core/src/state/config/scheduler_shutdown_tests.rs",
+    "module": "scheduler_shutdown_tests",
+    "cases": [
+      "scheduler_slot_preserves_original_handle_across_unknown_and_cancelled_waits"
+    ],
+    "transferred": []
+  },
+  {
+    "source": "echo-agent-cli/echo-agent-app-core/src/state/shutdown.rs",
+    "target": "echo-agent-cli/echo-agent-app-core/src/state/shutdown/tests.rs",
+    "module": "tests",
+    "cases": [
+      "shutdown_order_is_two_phase_and_never_skips_a_later_owner"
+    ],
+    "transferred": []
+  },
+  {
+    "source": "echo-agent-cli/echo-agent-app-core/src/state/sqlite.rs",
+    "target": "echo-agent-cli/echo-agent-app-core/src/state/sqlite/tests.rs",
+    "module": "tests",
+    "cases": [
+      "old_workspace_format_is_rejected_without_changing_the_file",
+      "partial_application_schema_is_rejected_before_write",
+      "compact_workspace_uses_same_owner_for_discovery_and_validates_retirement",
+      "app_open_rejects_retired_component_before_initializing_product_tables",
+      "sqlite_workspace_owner_survives_project_relink_but_rejects_host_recreation",
+      "app_sqlite_schema_adds_three_workspace_tables_idempotently",
+      "app_sqlite_schema_rejects_user_database_without_adding_tables"
+    ],
+    "transferred": []
+  },
+  {
+    "source": "echo-agent-cli/echo-agent-app-core/src/state/transcript/conversation.rs",
+    "target": "echo-agent-cli/echo-agent-app-core/src/state/transcript/conversation/search_tests.rs",
+    "module": "search_tests",
+    "cases": [
+      "compact_search_orders_real_matches_and_preserves_structured_like_semantics",
+      "compact_search_masks_pending_and_hidden_bodies_in_the_original_epoch"
+    ],
+    "transferred": []
+  },
+  {
+    "source": "echo-agent-cli/echo-agent-app-core/src/state/transcript/conversation.rs",
+    "target": "echo-agent-cli/echo-agent-app-core/src/state/transcript/conversation/slice_tests.rs",
+    "module": "slice_tests",
+    "cases": [
+      "slice_equivalence_keeps_one_body_for_1_100_1000_10000_blocks"
+    ],
+    "transferred": []
+  },
+  {
+    "source": "echo-agent-cli/echo-agent-app-core/src/state/transcript/conversation.rs",
+    "target": "echo-agent-cli/echo-agent-app-core/src/state/transcript/conversation/confirmation_tests.rs",
+    "module": "confirmation_tests",
+    "cases": [
+      "cancelled_turn_does_not_confirm_candidate_body_in_history"
+    ],
+    "transferred": []
+  },
+  {
+    "source": "echo-agent-cli/echo-agent-app-core/src/state/transcript/history.rs",
+    "target": "echo-agent-cli/echo-agent-app-core/src/state/transcript/history/tests.rs",
+    "module": "tests",
+    "cases": [
+      "compact_history_freezes_prefix_and_reads_verified_utf8",
+      "compact_history_internal_delivery_expires_issued_body_reference",
+      "compact_history_checks_visibility_again_for_body_reads"
+    ],
+    "transferred": []
+  },
+  {
+    "source": "echo-agent-cli/echo-agent-app-core/src/state/transcript/history_native.rs",
+    "target": "echo-agent-cli/echo-agent-app-core/src/state/transcript/history_native/tests.rs",
+    "module": "tests",
+    "cases": [
+      "compact_native_history_preserves_message_level_coordinates_and_large_fields",
+      "compact_native_history_preserves_order_scope_and_deferred_fields"
+    ],
+    "transferred": []
+  },
+  {
+    "source": "echo-agent-cli/echo-agent-app-core/src/scheduler/binding.rs",
+    "target": "echo-agent-cli/echo-agent-app-core/src/scheduler/binding/tests.rs",
+    "module": "tests",
+    "cases": [
+      "host_snapshot_for_plugin_is_an_explicit_none",
+      "host_snapshot_without_owner_fails_closed",
+      "host_snapshot_rejects_a_draft_whose_task_identity_differs",
+      "host_snapshot_round_trips_and_rejects_unknown_fields"
+    ],
+    "transferred": []
+  },
+  {
+    "source": "echo-agent-cli/echo-agent-app-core/src/chat_event_log/event.rs",
+    "target": "echo-agent-cli/echo-agent-app-core/src/chat_event_log/event/preview_forwarding_tests.rs",
+    "module": "preview_forwarding_tests",
+    "cases": [
+      "journaled_preview_is_owned_and_never_uses_durable_or_deferred_paths"
+    ],
+    "transferred": []
+  }
+]

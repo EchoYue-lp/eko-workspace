@@ -1,0 +1,867 @@
+[
+  {
+    "name": "task_runtime_store_fallback_records_one_start_and_one_finish",
+    "old": "echo-agent-cli/echo-agent-app-core/src/tasks/task_runtime/command_cells/tests.rs",
+    "new": "echo-agent-cli/echo-agent-app-core/tests/command_cell_contracts.rs",
+    "old_assertions": 8,
+    "new_assertions": 8,
+    "old_budgets": [
+      "from_secs(5)",
+      "from_millis(10)"
+    ],
+    "new_budgets": [
+      "from_secs(5)",
+      "from_millis(10)"
+    ],
+    "passed_selectors_at_migration": {
+      "lib02": [
+        "tasks::task_runtime::command_cells::tests::task_runtime_store_fallback_records_one_start_and_one_finish"
+      ],
+      "contracts04": [
+        "task_runtime_store_fallback_records_one_start_and_one_finish"
+      ]
+    }
+  },
+  {
+    "name": "ordinary_chat_cell_uses_exact_conversation_and_root_message_journal",
+    "old": "echo-agent-cli/echo-agent-app-core/src/tasks/task_runtime/command_cells/tests.rs",
+    "new": "echo-agent-cli/echo-agent-app-core/tests/command_cell_contracts.rs",
+    "old_assertions": 5,
+    "new_assertions": 5,
+    "old_budgets": [
+      "from_secs(5)",
+      "from_millis(10)"
+    ],
+    "new_budgets": [
+      "from_secs(5)",
+      "from_millis(10)"
+    ],
+    "passed_selectors_at_migration": {
+      "lib02": [
+        "tasks::task_runtime::command_cells::tests::ordinary_chat_cell_uses_exact_conversation_and_root_message_journal"
+      ],
+      "contracts04": [
+        "ordinary_chat_cell_uses_exact_conversation_and_root_message_journal"
+      ]
+    }
+  },
+  {
+    "name": "ordinary_chat_rejects_missing_owner_identity_before_process_start",
+    "old": "echo-agent-cli/echo-agent-app-core/src/tasks/task_runtime/command_cells/tests.rs",
+    "new": "echo-agent-cli/echo-agent-app-core/tests/command_cell_contracts.rs",
+    "old_assertions": 2,
+    "new_assertions": 2,
+    "old_budgets": [],
+    "new_budgets": [],
+    "passed_selectors_at_migration": {
+      "lib02": [
+        "tasks::task_runtime::command_cells::tests::ordinary_chat_rejects_missing_owner_identity_before_process_start"
+      ],
+      "contracts04": [
+        "ordinary_chat_rejects_missing_owner_identity_before_process_start"
+      ]
+    }
+  },
+  {
+    "name": "phase_one_cancels_long_cell_before_operation_join",
+    "old": "echo-agent-cli/echo-agent-app-core/src/tasks/task_runtime/command_cells/tests.rs",
+    "new": "echo-agent-cli/echo-agent-app-core/tests/command_cell_contracts.rs",
+    "old_assertions": 1,
+    "new_assertions": 3,
+    "old_budgets": [
+      "from_secs(30)",
+      "from_secs(30)"
+    ],
+    "new_budgets": [
+      "from_secs(30)",
+      "from_secs(30)"
+    ],
+    "passed_selectors_at_migration": {
+      "lib02": [
+        "tasks::task_runtime::command_cells::tests::phase_one_cancels_long_cell_before_operation_join"
+      ],
+      "contracts04": [
+        "phase_one_cancels_long_cell_before_operation_join"
+      ]
+    }
+  },
+  {
+    "name": "concurrent_shutdown_callers_share_one_stable_framework_settlement",
+    "old": "echo-agent-cli/echo-agent-app-core/src/tasks/task_runtime/command_cells/tests.rs",
+    "new": "echo-agent-cli/echo-agent-app-core/tests/command_cell_contracts.rs",
+    "old_assertions": 2,
+    "new_assertions": 2,
+    "old_budgets": [],
+    "new_budgets": [],
+    "passed_selectors_at_migration": {
+      "lib02": [
+        "tasks::task_runtime::command_cells::tests::concurrent_shutdown_callers_share_one_stable_framework_settlement"
+      ],
+      "contracts04": [
+        "concurrent_shutdown_callers_share_one_stable_framework_settlement"
+      ]
+    }
+  },
+  {
+    "name": "duplicate_run_ids_in_two_workspaces_cannot_cross_write",
+    "old": "echo-agent-cli/echo-agent-app-core/src/tasks/task_runtime/command_cells/tests.rs",
+    "new": "echo-agent-cli/echo-agent-app-core/tests/command_cell_contracts.rs",
+    "old_assertions": 5,
+    "new_assertions": 6,
+    "old_budgets": [
+      "from_secs(5)",
+      "from_millis(10)"
+    ],
+    "new_budgets": [
+      "from_secs(5)",
+      "from_millis(10)"
+    ],
+    "passed_selectors_at_migration": {
+      "lib02": [
+        "tasks::task_runtime::command_cells::tests::duplicate_run_ids_in_two_workspaces_cannot_cross_write"
+      ],
+      "contracts04": [
+        "duplicate_run_ids_in_two_workspaces_cannot_cross_write"
+      ]
+    }
+  },
+  {
+    "name": "occupied_product_slot_returns_recoverable_receipts_for_chat_and_run",
+    "old": "echo-agent-cli/echo-agent-app-core/src/tasks/task_runtime/command_cells/tests.rs",
+    "new": "echo-agent-cli/echo-agent-app-core/tests/resource_admission.rs",
+    "old_assertions": 6,
+    "new_assertions": 8,
+    "old_budgets": [
+      "from_secs(2)",
+      "from_secs(10)"
+    ],
+    "new_budgets": [
+      "from_secs(2)"
+    ],
+    "passed_selectors_at_migration": {
+      "lib02": [
+        "tasks::task_runtime::command_cells::tests::occupied_product_slot_returns_recoverable_receipts_for_chat_and_run"
+      ],
+      "contracts04": [
+        "occupied_product_slot_returns_recoverable_receipts_for_chat_and_run"
+      ]
+    },
+    "shared_deadline": "echo-agent-cli/echo-agent-app-core/tests/support/execution_fixture.rs ExecutionFixture::wait_for 10 s"
+  },
+  {
+    "name": "transition_run_appends_status_event_atomically",
+    "old": "echo-agent-cli/echo-agent-app-core/src/tasks/task_runtime/store/tests.rs",
+    "new": "echo-agent-cli/echo-agent-app-core/tests/task_runtime_contracts.rs",
+    "old_assertions": 3,
+    "new_assertions": 3,
+    "old_budgets": [],
+    "new_budgets": [],
+    "passed_selectors_at_migration": {
+      "lib02": [
+        "tasks::task_runtime::store::tests::transition_run_appends_status_event_atomically"
+      ],
+      "contracts04": [
+        "transition_run_appends_status_event_atomically"
+      ]
+    }
+  },
+  {
+    "name": "run_goal_update_rejects_stale_revision_without_an_event",
+    "old": "echo-agent-cli/echo-agent-app-core/src/tasks/task_runtime/store/tests.rs",
+    "new": "echo-agent-cli/echo-agent-app-core/tests/task_runtime_contracts.rs",
+    "old_assertions": 2,
+    "new_assertions": 2,
+    "old_budgets": [],
+    "new_budgets": [],
+    "passed_selectors_at_migration": {
+      "lib02": [
+        "tasks::task_runtime::store::tests::run_goal_update_rejects_stale_revision_without_an_event"
+      ],
+      "contracts04": [
+        "run_goal_update_rejects_stale_revision_without_an_event"
+      ]
+    }
+  },
+  {
+    "name": "competing_user_resumes_have_one_cas_winner",
+    "old": "echo-agent-cli/echo-agent-app-core/src/tasks/task_runtime/store/tests.rs",
+    "new": "echo-agent-cli/echo-agent-app-core/tests/task_runtime_contracts.rs",
+    "old_assertions": 3,
+    "new_assertions": 3,
+    "old_budgets": [],
+    "new_budgets": [],
+    "passed_selectors_at_migration": {
+      "lib02": [
+        "tasks::task_runtime::store::tests::competing_user_resumes_have_one_cas_winner"
+      ],
+      "contracts04": [
+        "competing_user_resumes_have_one_cas_winner"
+      ]
+    }
+  },
+  {
+    "name": "resume_task_run_transitions_paused_to_running",
+    "old": "echo-agent-cli/echo-agent-app-core/src/tasks/task_runtime/store/tests.rs",
+    "new": "echo-agent-cli/echo-agent-app-core/tests/task_runtime_contracts.rs",
+    "old_assertions": 4,
+    "new_assertions": 5,
+    "old_budgets": [],
+    "new_budgets": [],
+    "passed_selectors_at_migration": {
+      "lib02": [
+        "tasks::task_runtime::store::tests::resume_task_run_transitions_paused_to_running"
+      ],
+      "contracts04": [
+        "resume_task_run_transitions_paused_to_running"
+      ]
+    }
+  },
+  {
+    "name": "expected_resume_and_run_turn_claim_commit_in_one_frame",
+    "old": "echo-agent-cli/echo-agent-app-core/src/tasks/task_runtime/store/tests.rs",
+    "new": "echo-agent-cli/echo-agent-app-core/tests/task_runtime_contracts.rs",
+    "old_assertions": 5,
+    "new_assertions": 5,
+    "old_budgets": [],
+    "new_budgets": [],
+    "passed_selectors_at_migration": {
+      "lib02": [
+        "tasks::task_runtime::store::tests::expected_resume_and_run_turn_claim_commit_in_one_frame"
+      ],
+      "contracts04": [
+        "expected_resume_and_run_turn_claim_commit_in_one_frame"
+      ]
+    }
+  },
+  {
+    "name": "idle_long_horizon_run_accepts_pause_resume_and_cancel",
+    "old": "echo-agent-cli/echo-agent-app-core/src/tasks/task_runtime/store/tests.rs",
+    "new": "echo-agent-cli/echo-agent-app-core/tests/task_runtime_contracts.rs",
+    "old_assertions": 9,
+    "new_assertions": 9,
+    "old_budgets": [],
+    "new_budgets": [],
+    "passed_selectors_at_migration": {
+      "lib02": [
+        "tasks::task_runtime::store::tests::idle_long_horizon_run_accepts_pause_resume_and_cancel"
+      ],
+      "contracts04": [
+        "idle_long_horizon_run_accepts_pause_resume_and_cancel"
+      ]
+    }
+  },
+  {
+    "name": "cancelled_registration_drop_only_releases_in_memory_ownership",
+    "old": "echo-agent-cli/echo-agent-app-core/src/tasks/task_runtime/store/tests.rs",
+    "new": "echo-agent-cli/echo-agent-app-core/tests/task_runtime_contracts.rs",
+    "old_assertions": 2,
+    "new_assertions": 2,
+    "old_budgets": [],
+    "new_budgets": [],
+    "passed_selectors_at_migration": {
+      "lib02": [
+        "tasks::task_runtime::store::tests::cancelled_registration_drop_only_releases_in_memory_ownership"
+      ],
+      "contracts04": [
+        "cancelled_registration_drop_only_releases_in_memory_ownership"
+      ]
+    }
+  },
+  {
+    "name": "boot_recovery_settles_planless_conversation_turn_without_deadlock",
+    "old": "echo-agent-cli/echo-agent-app-core/src/tasks/task_runtime/store/tests.rs",
+    "new": "echo-agent-cli/echo-agent-app-core/tests/recovery_contracts.rs",
+    "old_assertions": 5,
+    "new_assertions": 5,
+    "old_budgets": [
+      "from_secs(1)"
+    ],
+    "new_budgets": [
+      "from_secs(1)"
+    ],
+    "passed_selectors_at_migration": {
+      "lib02": [
+        "tasks::task_runtime::store::tests::boot_recovery_settles_planless_conversation_turn_without_deadlock"
+      ],
+      "contracts04": [
+        "boot_recovery_settles_planless_conversation_turn_without_deadlock"
+      ]
+    }
+  },
+  {
+    "name": "cold_ownerless_run_is_interrupted_and_requires_new_run",
+    "old": "echo-agent-cli/echo-agent-app-core/src/tasks/task_runtime/store/tests.rs",
+    "new": "echo-agent-cli/echo-agent-app-core/tests/recovery_contracts.rs",
+    "old_assertions": 4,
+    "new_assertions": 9,
+    "old_budgets": [
+      "from_secs(1)"
+    ],
+    "new_budgets": [
+      "from_secs(1)"
+    ],
+    "passed_selectors_at_migration": {
+      "lib02": [
+        "tasks::task_runtime::store::tests::cold_ownerless_run_is_interrupted_and_requires_new_run"
+      ],
+      "contracts04": [
+        "cold_ownerless_run_is_interrupted_and_requires_new_run"
+      ]
+    }
+  },
+  {
+    "name": "boot_recovery_rejects_finished_metadata_without_original_result",
+    "old": "echo-agent-cli/echo-agent-app-core/src/tasks/task_runtime/store/tests.rs",
+    "new": "echo-agent-cli/echo-agent-app-core/tests/recovery_contracts.rs",
+    "old_assertions": 5,
+    "new_assertions": 5,
+    "old_budgets": [],
+    "new_budgets": [],
+    "passed_selectors_at_migration": {
+      "lib02": [
+        "tasks::task_runtime::store::tests::boot_recovery_rejects_finished_metadata_without_original_result"
+      ],
+      "contracts04": [
+        "boot_recovery_rejects_finished_metadata_without_original_result"
+      ]
+    }
+  },
+  {
+    "name": "detail_binding_rejects_other_database_conversation_and_cross_scope_cursors",
+    "old": "echo-agent-cli/echo-agent-app-core/src/tool_execution/tests.rs",
+    "new": "echo-agent-cli/echo-agent-app-core/tests/tool_execution_contracts.rs",
+    "old_assertions": 5,
+    "new_assertions": 5,
+    "old_budgets": [],
+    "new_budgets": [],
+    "passed_selectors_at_migration": {
+      "lib02": [
+        "tool_execution::tests::detail_binding_rejects_other_database_conversation_and_cross_scope_cursors"
+      ],
+      "contracts04": [
+        "detail_binding_rejects_other_database_conversation_and_cross_scope_cursors"
+      ]
+    }
+  },
+  {
+    "name": "start_commits_complete_parent_and_canonical_invocation_under_immediate_foreign_keys",
+    "old": "echo-agent-cli/echo-agent-app-core/src/tool_execution/tests.rs",
+    "new": "echo-agent-cli/echo-agent-app-core/tests/tool_execution_contracts.rs",
+    "old_assertions": 11,
+    "new_assertions": 11,
+    "old_budgets": [
+      "20_000"
+    ],
+    "new_budgets": [
+      "20_000"
+    ],
+    "passed_selectors_at_migration": {
+      "lib02": [
+        "tool_execution::tests::start_commits_complete_parent_and_canonical_invocation_under_immediate_foreign_keys"
+      ],
+      "contracts04": [
+        "start_commits_complete_parent_and_canonical_invocation_under_immediate_foreign_keys"
+      ]
+    }
+  },
+  {
+    "name": "invocation_chunk_failure_rolls_back_new_head_and_all_parts_before_retry_and_replay",
+    "old": "echo-agent-cli/echo-agent-app-core/src/tool_execution/tests.rs",
+    "new": "echo-agent-cli/echo-agent-app-core/tests/tool_execution_contracts.rs",
+    "old_assertions": 10,
+    "new_assertions": 11,
+    "old_budgets": [
+      "10_000"
+    ],
+    "new_budgets": [
+      "10_000"
+    ],
+    "passed_selectors_at_migration": {
+      "lib02": [
+        "tool_execution::tests::invocation_chunk_failure_rolls_back_new_head_and_all_parts_before_retry_and_replay"
+      ],
+      "contracts04": [
+        "invocation_chunk_failure_rolls_back_new_head_and_all_parts_before_retry_and_replay"
+      ]
+    }
+  },
+  {
+    "name": "display_manifest_defers_large_arguments_and_envelope_without_faking_an_empty_result",
+    "old": "echo-agent-cli/echo-agent-app-core/src/tool_execution/tests.rs",
+    "new": "echo-agent-cli/echo-agent-app-core/tests/tool_execution_contracts.rs",
+    "old_assertions": 16,
+    "new_assertions": 16,
+    "old_budgets": [
+      "100_000",
+      "100_000",
+      "100_000"
+    ],
+    "new_budgets": [
+      "100_000",
+      "100_000",
+      "100_000"
+    ],
+    "passed_selectors_at_migration": {
+      "lib02": [
+        "tool_execution::tests::display_manifest_defers_large_arguments_and_envelope_without_faking_an_empty_result"
+      ],
+      "contracts04": [
+        "display_manifest_defers_large_arguments_and_envelope_without_faking_an_empty_result"
+      ]
+    }
+  },
+  {
+    "name": "failed_terminal_head_update_rolls_back_every_canonical_part_then_retries_once",
+    "old": "echo-agent-cli/echo-agent-app-core/src/tool_execution/tests.rs",
+    "new": "echo-agent-cli/echo-agent-app-core/tests/tool_execution_contracts.rs",
+    "old_assertions": 6,
+    "new_assertions": 8,
+    "old_budgets": [
+      "100_000"
+    ],
+    "new_budgets": [
+      "100_000"
+    ],
+    "passed_selectors_at_migration": {
+      "lib02": [
+        "tool_execution::tests::failed_terminal_head_update_rolls_back_every_canonical_part_then_retries_once"
+      ],
+      "contracts04": [
+        "failed_terminal_head_update_rolls_back_every_canonical_part_then_retries_once"
+      ]
+    }
+  },
+  {
+    "name": "missing_terminal_body_rows_are_errors_instead_of_complete_empty_pages",
+    "old": "echo-agent-cli/echo-agent-app-core/src/tool_execution/tests.rs",
+    "new": "echo-agent-cli/echo-agent-app-core/tests/tool_execution_contracts.rs",
+    "old_assertions": 2,
+    "new_assertions": 2,
+    "old_budgets": [],
+    "new_budgets": [],
+    "passed_selectors_at_migration": {
+      "lib02": [
+        "tool_execution::tests::missing_terminal_body_rows_are_errors_instead_of_complete_empty_pages"
+      ],
+      "contracts04": [
+        "missing_terminal_body_rows_are_errors_instead_of_complete_empty_pages"
+      ]
+    }
+  },
+  {
+    "name": "two_repository_handles_admit_one_identity_and_never_recover_a_live_writer",
+    "old": "echo-agent-cli/echo-agent-app-core/src/tool_execution/tests.rs",
+    "new": "echo-agent-cli/echo-agent-app-core/tests/tool_execution_contracts.rs",
+    "old_assertions": 7,
+    "new_assertions": 7,
+    "old_budgets": [],
+    "new_budgets": [],
+    "passed_selectors_at_migration": {
+      "lib02": [
+        "tool_execution::tests::two_repository_handles_admit_one_identity_and_never_recover_a_live_writer"
+      ],
+      "contracts04": [
+        "two_repository_handles_admit_one_identity_and_never_recover_a_live_writer"
+      ]
+    }
+  },
+  {
+    "name": "ten_megabyte_result_has_one_body_and_bounded_pages_with_unrelated_settled_history",
+    "old": "echo-agent-cli/echo-agent-app-core/src/tool_execution/tests.rs",
+    "new": "echo-agent-cli/echo-agent-app-core/tests/tool_execution_contracts.rs",
+    "old_assertions": 10,
+    "new_assertions": 10,
+    "old_budgets": [
+      "100_000"
+    ],
+    "new_budgets": [
+      "100_000"
+    ],
+    "passed_selectors_at_migration": {
+      "lib02": [
+        "tool_execution::tests::ten_megabyte_result_has_one_body_and_bounded_pages_with_unrelated_settled_history"
+      ],
+      "contracts04": [
+        "ten_megabyte_result_has_one_body_and_bounded_pages_with_unrelated_settled_history"
+      ]
+    }
+  },
+  {
+    "name": "canonical_invocation_and_rich_result_survive_reopen",
+    "old": "echo-agent-cli/echo-agent-app-core/src/tool_execution/tests.rs",
+    "new": "echo-agent-cli/echo-agent-app-core/tests/tool_execution_contracts.rs",
+    "old_assertions": 5,
+    "new_assertions": 5,
+    "old_budgets": [],
+    "new_budgets": [],
+    "passed_selectors_at_migration": {
+      "lib02": [
+        "tool_execution::tests::canonical_invocation_and_rich_result_survive_reopen"
+      ],
+      "contracts04": [
+        "canonical_invocation_and_rich_result_survive_reopen"
+      ]
+    }
+  },
+  {
+    "name": "typed_failure_category_controls_terminal_status",
+    "old": "echo-agent-cli/echo-agent-app-core/src/tool_execution/tests.rs",
+    "new": "echo-agent-cli/echo-agent-app-core/tests/tool_execution_contracts.rs",
+    "old_assertions": 1,
+    "new_assertions": 1,
+    "old_budgets": [],
+    "new_budgets": [],
+    "passed_selectors_at_migration": {
+      "lib02": [
+        "tool_execution::tests::typed_failure_category_controls_terminal_status"
+      ],
+      "contracts04": [
+        "typed_failure_category_controls_terminal_status"
+      ]
+    }
+  },
+  {
+    "name": "replay_is_idempotent_but_identity_conflicts_fail_closed",
+    "old": "echo-agent-cli/echo-agent-app-core/src/tool_execution/tests.rs",
+    "new": "echo-agent-cli/echo-agent-app-core/tests/tool_execution_contracts.rs",
+    "old_assertions": 5,
+    "new_assertions": 5,
+    "old_budgets": [],
+    "new_budgets": [],
+    "passed_selectors_at_migration": {
+      "lib02": [
+        "tool_execution::tests::replay_is_idempotent_but_identity_conflicts_fail_closed"
+      ],
+      "contracts04": [
+        "replay_is_idempotent_but_identity_conflicts_fail_closed"
+      ]
+    }
+  },
+  {
+    "name": "compact_result_pages_preserve_full_text_with_strict_budget",
+    "old": "echo-agent-cli/echo-agent-app-core/src/tool_execution/tests.rs",
+    "new": "echo-agent-cli/echo-agent-app-core/tests/tool_execution_contracts.rs",
+    "old_assertions": 4,
+    "new_assertions": 4,
+    "old_budgets": [],
+    "new_budgets": [],
+    "passed_selectors_at_migration": {
+      "lib02": [
+        "tool_execution::tests::compact_result_pages_preserve_full_text_with_strict_budget"
+      ],
+      "contracts04": [
+        "compact_result_pages_preserve_full_text_with_strict_budget"
+      ]
+    }
+  },
+  {
+    "name": "running_stream_trace_is_paged_without_becoming_a_terminal_result",
+    "old": "echo-agent-cli/echo-agent-app-core/src/tool_execution/tests.rs",
+    "new": "echo-agent-cli/echo-agent-app-core/tests/tool_execution_contracts.rs",
+    "old_assertions": 11,
+    "new_assertions": 11,
+    "old_budgets": [],
+    "new_budgets": [],
+    "passed_selectors_at_migration": {
+      "lib02": [
+        "tool_execution::tests::running_stream_trace_is_paged_without_becoming_a_terminal_result"
+      ],
+      "contracts04": [
+        "running_stream_trace_is_paged_without_becoming_a_terminal_result"
+      ]
+    }
+  },
+  {
+    "name": "duplicate_replays_do_not_duplicate_chunks_or_terminal_rows",
+    "old": "echo-agent-cli/echo-agent-app-core/src/tool_execution/tests.rs",
+    "new": "echo-agent-cli/echo-agent-app-core/tests/tool_execution_contracts.rs",
+    "old_assertions": 9,
+    "new_assertions": 9,
+    "old_budgets": [],
+    "new_budgets": [],
+    "passed_selectors_at_migration": {
+      "lib02": [
+        "tool_execution::tests::duplicate_replays_do_not_duplicate_chunks_or_terminal_rows"
+      ],
+      "contracts04": [
+        "duplicate_replays_do_not_duplicate_chunks_or_terminal_rows"
+      ]
+    }
+  },
+  {
+    "name": "oversized_inline_result_is_chunked_and_never_truncated",
+    "old": "echo-agent-cli/echo-agent-app-core/src/tool_execution/tests.rs",
+    "new": "echo-agent-cli/echo-agent-app-core/tests/tool_execution_contracts.rs",
+    "old_assertions": 7,
+    "new_assertions": 7,
+    "old_budgets": [],
+    "new_budgets": [],
+    "passed_selectors_at_migration": {
+      "lib02": [
+        "tool_execution::tests::oversized_inline_result_is_chunked_and_never_truncated"
+      ],
+      "contracts04": [
+        "oversized_inline_result_is_chunked_and_never_truncated"
+      ]
+    }
+  },
+  {
+    "name": "artifact_reference_keeps_the_body_out_of_the_head_and_pages_it",
+    "old": "echo-agent-cli/echo-agent-app-core/src/tool_execution/tests.rs",
+    "new": "echo-agent-cli/echo-agent-app-core/tests/tool_execution_contracts.rs",
+    "old_assertions": 7,
+    "new_assertions": 8,
+    "old_budgets": [],
+    "new_budgets": [],
+    "passed_selectors_at_migration": {
+      "lib02": [
+        "tool_execution::tests::artifact_reference_keeps_the_body_out_of_the_head_and_pages_it"
+      ],
+      "contracts04": [
+        "artifact_reference_keeps_the_body_out_of_the_head_and_pages_it"
+      ]
+    }
+  },
+  {
+    "name": "page_budget_boundaries_do_not_report_a_remainder_as_complete",
+    "old": "echo-agent-cli/echo-agent-app-core/src/tool_execution/tests.rs",
+    "new": "echo-agent-cli/echo-agent-app-core/tests/tool_execution_contracts.rs",
+    "old_assertions": 8,
+    "new_assertions": 8,
+    "old_budgets": [],
+    "new_budgets": [],
+    "passed_selectors_at_migration": {
+      "lib02": [
+        "tool_execution::tests::page_budget_boundaries_do_not_report_a_remainder_as_complete"
+      ],
+      "contracts04": [
+        "page_budget_boundaries_do_not_report_a_remainder_as_complete"
+      ]
+    }
+  },
+  {
+    "name": "active_conversation_cannot_be_removed",
+    "old": "echo-agent-cli/echo-agent-app-core/src/tool_execution/tests.rs",
+    "new": "echo-agent-cli/echo-agent-app-core/tests/tool_execution_contracts.rs",
+    "old_assertions": 3,
+    "new_assertions": 3,
+    "old_budgets": [],
+    "new_budgets": [],
+    "passed_selectors_at_migration": {
+      "lib02": [
+        "tool_execution::tests::active_conversation_cannot_be_removed"
+      ],
+      "contracts04": [
+        "active_conversation_cannot_be_removed"
+      ]
+    }
+  },
+  {
+    "name": "identical_tool_identity_is_isolated_by_workspace",
+    "old": "echo-agent-cli/echo-agent-app-core/src/tool_execution/tests.rs",
+    "new": "echo-agent-cli/echo-agent-app-core/tests/tool_execution_contracts.rs",
+    "old_assertions": 6,
+    "new_assertions": 6,
+    "old_budgets": [],
+    "new_budgets": [],
+    "passed_selectors_at_migration": {
+      "lib02": [
+        "tool_execution::tests::identical_tool_identity_is_isolated_by_workspace"
+      ],
+      "contracts04": [
+        "identical_tool_identity_is_isolated_by_workspace"
+      ]
+    }
+  },
+  {
+    "name": "workspace_removal_keeps_other_workspace_tool_projection",
+    "old": "echo-agent-cli/echo-agent-app-core/src/tool_execution/tests.rs",
+    "new": "echo-agent-cli/echo-agent-app-core/tests/tool_execution_contracts.rs",
+    "old_assertions": 2,
+    "new_assertions": 2,
+    "old_budgets": [],
+    "new_budgets": [],
+    "passed_selectors_at_migration": {
+      "lib02": [
+        "tool_execution::tests::workspace_removal_keeps_other_workspace_tool_projection"
+      ],
+      "contracts04": [
+        "workspace_removal_keeps_other_workspace_tool_projection"
+      ]
+    }
+  },
+  {
+    "name": "production_database_owner_is_the_only_authority",
+    "old": "echo-agent-cli/echo-agent-app-core/src/tool_execution/tests.rs",
+    "new": "echo-agent-cli/echo-agent-app-core/tests/tool_execution_contracts.rs",
+    "old_assertions": 5,
+    "new_assertions": 9,
+    "old_budgets": [],
+    "new_budgets": [],
+    "passed_selectors_at_migration": {
+      "lib02": [
+        "tool_execution::tests::production_database_owner_is_the_only_authority"
+      ],
+      "contracts04": [
+        "production_database_owner_is_the_only_authority"
+      ]
+    }
+  },
+  {
+    "name": "multibyte_utf8_and_control_bytes_survive_chunk_and_page_boundaries",
+    "old": "echo-agent-cli/echo-agent-app-core/src/tool_execution/tests.rs",
+    "new": "echo-agent-cli/echo-agent-app-core/tests/tool_execution_contracts.rs",
+    "old_assertions": 17,
+    "new_assertions": 18,
+    "old_budgets": [
+      "1_000_000"
+    ],
+    "new_budgets": [
+      "1_000_000"
+    ],
+    "passed_selectors_at_migration": {
+      "lib02": [
+        "tool_execution::tests::multibyte_utf8_and_control_bytes_survive_chunk_and_page_boundaries"
+      ],
+      "contracts04": [
+        "multibyte_utf8_and_control_bytes_survive_chunk_and_page_boundaries"
+      ]
+    }
+  },
+  {
+    "name": "failed_exit_and_unknown_status_are_readable_without_fabricated_success",
+    "old": "echo-agent-cli/echo-agent-app-core/src/tool_execution/tests.rs",
+    "new": "echo-agent-cli/echo-agent-app-core/tests/tool_execution_contracts.rs",
+    "old_assertions": 25,
+    "new_assertions": 31,
+    "old_budgets": [],
+    "new_budgets": [],
+    "passed_selectors_at_migration": {
+      "lib02": [
+        "tool_execution::tests::failed_exit_and_unknown_status_are_readable_without_fabricated_success"
+      ],
+      "contracts04": [
+        "failed_exit_and_unknown_status_are_readable_without_fabricated_success"
+      ]
+    }
+  },
+  {
+    "name": "restart_marks_running_execution_interrupted_and_terminal_replay_corrects_it",
+    "old": "echo-agent-cli/echo-agent-app-core/src/tool_execution/tests.rs",
+    "new": "echo-agent-cli/echo-agent-app-core/tests/recovery_contracts.rs",
+    "old_assertions": 3,
+    "new_assertions": 3,
+    "old_budgets": [],
+    "new_budgets": [],
+    "passed_selectors_at_migration": {
+      "lib02": [
+        "tool_execution::tests::restart_marks_running_execution_interrupted_and_terminal_replay_corrects_it"
+      ],
+      "contracts04": [
+        "restart_marks_running_execution_interrupted_and_terminal_replay_corrects_it"
+      ]
+    }
+  },
+  {
+    "name": "agent_projection_preserves_rewrite_and_rich_failure",
+    "old": "echo-agent-cli/echo-agent-app-core/src/tool_execution_projection/tests.rs",
+    "new": "echo-agent-cli/echo-agent-app-core/tests/tool_execution_contracts.rs",
+    "old_assertions": 7,
+    "new_assertions": 7,
+    "old_budgets": [],
+    "new_budgets": [],
+    "passed_selectors_at_migration": {
+      "lib02": [
+        "tool_execution_projection::tests::agent_projection_preserves_rewrite_and_rich_failure"
+      ],
+      "contracts04": [
+        "projection::agent_projection_preserves_rewrite_and_rich_failure"
+      ]
+    }
+  },
+  {
+    "name": "agent_stream_notifications_do_not_write_tool_body",
+    "old": "echo-agent-cli/echo-agent-app-core/src/tool_execution_projection/tests.rs",
+    "new": "echo-agent-cli/echo-agent-app-core/tests/tool_execution_contracts.rs",
+    "old_assertions": 7,
+    "new_assertions": 7,
+    "old_budgets": [],
+    "new_budgets": [],
+    "passed_selectors_at_migration": {
+      "lib02": [
+        "tool_execution_projection::tests::agent_stream_notifications_do_not_write_tool_body"
+      ],
+      "contracts04": [
+        "projection::agent_stream_notifications_do_not_write_tool_body"
+      ]
+    }
+  },
+  {
+    "name": "runtime_tool_output_notification_preserves_the_saved_owner",
+    "old": "echo-agent-cli/echo-agent-app-core/src/tool_execution_projection/tests.rs",
+    "new": "echo-agent-cli/echo-agent-app-core/tests/tool_execution_contracts.rs",
+    "old_assertions": 5,
+    "new_assertions": 5,
+    "old_budgets": [],
+    "new_budgets": [],
+    "passed_selectors_at_migration": {
+      "lib02": [
+        "tool_execution_projection::tests::runtime_tool_output_notification_preserves_the_saved_owner"
+      ],
+      "contracts04": [
+        "projection::runtime_tool_output_notification_preserves_the_saved_owner"
+      ]
+    }
+  },
+  {
+    "name": "unowned_child_start_notification_does_not_create_a_tool_row",
+    "old": "echo-agent-cli/echo-agent-app-core/src/tool_execution_projection/tests.rs",
+    "new": "echo-agent-cli/echo-agent-app-core/tests/tool_execution_contracts.rs",
+    "old_assertions": 2,
+    "new_assertions": 2,
+    "old_budgets": [],
+    "new_budgets": [],
+    "passed_selectors_at_migration": {
+      "lib02": [
+        "tool_execution_projection::tests::unowned_child_start_notification_does_not_create_a_tool_row"
+      ],
+      "contracts04": [
+        "projection::unowned_child_start_notification_does_not_create_a_tool_row"
+      ]
+    }
+  },
+  {
+    "name": "parent_terminal_notification_cannot_settle_a_physical_tool",
+    "old": "echo-agent-cli/echo-agent-app-core/src/tool_execution_projection/tests.rs",
+    "new": "echo-agent-cli/echo-agent-app-core/tests/tool_execution_contracts.rs",
+    "old_assertions": 2,
+    "new_assertions": 2,
+    "old_budgets": [],
+    "new_budgets": [],
+    "passed_selectors_at_migration": {
+      "lib02": [
+        "tool_execution_projection::tests::parent_terminal_notification_cannot_settle_a_physical_tool"
+      ],
+      "contracts04": [
+        "projection::parent_terminal_notification_cannot_settle_a_physical_tool"
+      ]
+    }
+  },
+  {
+    "name": "duplicate_subagent_observers_do_not_reemit_the_same_projection",
+    "old": "echo-agent-cli/echo-agent-app-core/src/tool_execution_projection/tests.rs",
+    "new": "echo-agent-cli/echo-agent-app-core/tests/tool_execution_contracts.rs",
+    "old_assertions": 4,
+    "new_assertions": 4,
+    "old_budgets": [],
+    "new_budgets": [],
+    "passed_selectors_at_migration": {
+      "lib02": [
+        "tool_execution_projection::tests::duplicate_subagent_observers_do_not_reemit_the_same_projection"
+      ],
+      "contracts04": [
+        "projection::duplicate_subagent_observers_do_not_reemit_the_same_projection"
+      ]
+    }
+  }
+]

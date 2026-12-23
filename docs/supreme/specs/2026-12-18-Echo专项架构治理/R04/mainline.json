@@ -1,0 +1,311 @@
+{
+  "repositories": {
+    "echo-agent": {
+      "main": "41d2706a596ff50e9b9f400e68f53a94811926a0",
+      "tree": "b15e17eb483416000d8a6b9f4b431cdc1789e9f2",
+      "branch_revision": "46575507ae39431f45e94f9db806b9fc4c00e220",
+      "base": "518897705f382adc3025fe4da3ac759e87efbe35",
+      "pull_request": "https://github.com/EchoYue-lp/echo-agent/pull/209",
+      "merged_at": "2026-12-23T06:41:46Z",
+      "ci": {
+        "repo": "EchoYue-lp/echo-agent",
+        "sha": "41d2706a596ff50e9b9f400e68f53a94811926a0",
+        "run_id": 51268347287,
+        "name": "Rust CI",
+        "event": "push",
+        "branch": "main",
+        "attempt": 1,
+        "url": "https://github.com/EchoYue-lp/echo-agent/actions/runs/51268347287",
+        "created": "2026-12-23T06:41:49Z",
+        "ended": "2026-12-23T06:58:04Z",
+        "conclusion": "success",
+        "jobs": [
+          {
+            "name": "windows-check",
+            "id": 158366853285,
+            "url": "https://github.com/EchoYue-lp/echo-agent/actions/runs/51268347287/job/158366853285",
+            "status": "completed",
+            "conclusion": "success"
+          },
+          {
+            "name": "dependency-policy",
+            "id": 158366853772,
+            "url": "https://github.com/EchoYue-lp/echo-agent/actions/runs/51268347287/job/158366853772",
+            "status": "completed",
+            "conclusion": "success"
+          },
+          {
+            "name": "linux-quality",
+            "id": 158366853781,
+            "url": "https://github.com/EchoYue-lp/echo-agent/actions/runs/51268347287/job/158366853781",
+            "status": "completed",
+            "conclusion": "success"
+          },
+          {
+            "name": "linux test (foundations)",
+            "id": 158366853806,
+            "url": "https://github.com/EchoYue-lp/echo-agent/actions/runs/51268347287/job/158366853806",
+            "status": "completed",
+            "conclusion": "success"
+          },
+          {
+            "name": "linux test (tools)",
+            "id": 158366853840,
+            "url": "https://github.com/EchoYue-lp/echo-agent/actions/runs/51268347287/job/158366853840",
+            "status": "completed",
+            "conclusion": "success"
+          },
+          {
+            "name": "linux test (learning)",
+            "id": 158366853850,
+            "url": "https://github.com/EchoYue-lp/echo-agent/actions/runs/51268347287/job/158366853850",
+            "status": "completed",
+            "conclusion": "success"
+          },
+          {
+            "name": "linux test (framework)",
+            "id": 158366853892,
+            "url": "https://github.com/EchoYue-lp/echo-agent/actions/runs/51268347287/job/158366853892",
+            "status": "completed",
+            "conclusion": "success"
+          }
+        ]
+      }
+    },
+    "echo-agent-cli": {
+      "main": "d1fd52558fcfbef0d11b28431e24dde5d7cd01e2",
+      "tree": "839c54fcc9d59b372b578c211865756b576fc07f",
+      "branch_revision": "08793f93196f4dc25d1b85ff5cc5835ffda353c3",
+      "base": "8e52397f99c5374b21d52ceadee6a67e24fdc05c",
+      "pull_request": "https://github.com/EchoYue-lp/echo-agent-cli/pull/22",
+      "merged_at": "2026-12-23T07:00:43Z",
+      "ci": {
+        "repo": "EchoYue-lp/echo-agent-cli",
+        "sha": "d1fd52558fcfbef0d11b28431e24dde5d7cd01e2",
+        "run_id": 51271485990,
+        "name": "Rust CI",
+        "event": "push",
+        "branch": "main",
+        "attempt": 1,
+        "url": "https://github.com/EchoYue-lp/echo-agent-cli/actions/runs/51271485990",
+        "created": "2026-12-23T07:00:46Z",
+        "ended": "2026-12-23T07:30:14Z",
+        "conclusion": "success",
+        "jobs": [
+          {
+            "name": "linux-app-core-tests",
+            "id": 158377101714,
+            "url": "https://github.com/EchoYue-lp/echo-agent-cli/actions/runs/51271485990/job/158377101714",
+            "status": "completed",
+            "conclusion": "success"
+          },
+          {
+            "name": "frontend",
+            "id": 158377102236,
+            "url": "https://github.com/EchoYue-lp/echo-agent-cli/actions/runs/51271485990/job/158377102236",
+            "status": "completed",
+            "conclusion": "success"
+          },
+          {
+            "name": "linux-quality",
+            "id": 158377102252,
+            "url": "https://github.com/EchoYue-lp/echo-agent-cli/actions/runs/51271485990/job/158377102252",
+            "status": "completed",
+            "conclusion": "success"
+          },
+          {
+            "name": "linux-rust",
+            "id": 158393562160,
+            "url": "https://github.com/EchoYue-lp/echo-agent-cli/actions/runs/51271485990/job/158393562160",
+            "status": "completed",
+            "conclusion": "success"
+          }
+        ]
+      }
+    },
+    "echo-website": {
+      "main": "7ce97f75ace69f58c7976335b7e36902affa875f",
+      "tree": "ab2cea4a371426a45fff85abbf39de7854f7bef9",
+      "branch_revision": "7f878c7dd946d36cd3ebd2818853f403dbe1f53e",
+      "base": "ae7f5129023cc793ec7786e58ba2586c1933dc0e",
+      "pull_request": "https://github.com/EchoYue-lp/echo-website/pull/13",
+      "merged_at": "2026-12-23T07:31:14Z",
+      "ci": {
+        "repo": "EchoYue-lp/echo-website",
+        "sha": "7ce97f75ace69f58c7976335b7e36902affa875f",
+        "run_id": 51276725434,
+        "name": "Website CI",
+        "event": "push",
+        "branch": "main",
+        "attempt": 1,
+        "url": "https://github.com/EchoYue-lp/echo-website/actions/runs/51276725434",
+        "created": "2026-12-23T07:31:17Z",
+        "ended": "2026-12-23T07:33:06Z",
+        "conclusion": "success",
+        "jobs": [
+          {
+            "name": "verify",
+            "id": 158394270726,
+            "url": "https://github.com/EchoYue-lp/echo-website/actions/runs/51276725434/job/158394270726",
+            "status": "completed",
+            "conclusion": "success"
+          }
+        ]
+      }
+    }
+  },
+  "sdk_revision_unchanged": "388fb08463bb891883b45454eef8bfeed3c2e4ea",
+  "checks_rust_1_100_0": {
+    "fw100-fmt": {
+      "exit_code": 0,
+      "log_sha256": "ec36c583f4d31e35a33acc2babac42eb68e40680ad082c456162bf0c2a6c7241"
+    },
+    "fw100-clippy": {
+      "exit_code": 0,
+      "log_sha256": "fa967da013cdded706f4ec5299b55c9fedd9b2169a562c063337aeb510d2c470"
+    },
+    "fw100-strict": {
+      "exit_code": 0,
+      "log_sha256": "bc3df2ef14e8c943ec95f68431f29f1593048451b4f0f346949af2da4bdd1841"
+    },
+    "fw100-min": {
+      "exit_code": 0,
+      "log_sha256": "53098e965e1f07dd5cbb8fac066ecaadd42993d4c39607ab1c4ec4548bc4f7a5"
+    },
+    "app100-fmt": {
+      "exit_code": 0,
+      "log_sha256": "8c04fdc7d959d29b2970398ec814e22a74d9bfcee21d8c4877ab20c9ae670d54"
+    },
+    "app100-clippy": {
+      "exit_code": 0,
+      "log_sha256": "c312f750d92bcbf612e31c9a201a86a9fe7b10ccf525ee5c1ee273652614e945"
+    },
+    "app100-strict": {
+      "exit_code": 0,
+      "log_sha256": "1aade9d220c32916519f473ceb85da06e41bdc1a00daa13cd83401a2bce62773"
+    },
+    "app100-min": {
+      "exit_code": 0,
+      "log_sha256": "5abb0f2c4355a094d094a4c1bcef6d3eba9799b48bf8d35bf7984c7bb2808861"
+    },
+    "app100-gui": {
+      "exit_code": 0,
+      "log_sha256": "1e1e2c276d0c6f85c4b1c85b3afc7d041ad9f6eef545a56683d403f1fa3bd1f3"
+    }
+  },
+  "online_dependency_checks": {
+    "framework": {
+      "actual": {
+        "database": {
+          "advisory-count": 1683,
+          "last-commit": "9e00ea569ee88c44f5560687a3992b30158dab0f",
+          "last-updated": "2026-12-23T05:41:54+01:00"
+        },
+        "lockfile": {
+          "dependency-count": 661
+        },
+        "exit": 0,
+        "vulnerabilities": 0,
+        "warnings": 0,
+        "raw_sha256": "8eb9143770eabd9cb31bbef94366bba4a54b1a4e5421e34d08fd5c66dc5c577b"
+      },
+      "origins": {
+        "database": {
+          "advisory-count": 1683,
+          "last-commit": "9e00ea569ee88c44f5560687a3992b30158dab0f",
+          "last-updated": "2026-12-23T05:41:54+01:00"
+        },
+        "lockfile": {
+          "dependency-count": 661
+        },
+        "exit": 0,
+        "vulnerabilities": 0,
+        "warnings": 0,
+        "raw_sha256": "8eb9143770eabd9cb31bbef94366bba4a54b1a4e5421e34d08fd5c66dc5c577b"
+      },
+      "cargo_deny": {
+        "authorization": "ACCEPTED_BY_HUMAN",
+        "groups": 41,
+        "matches_exact_baseline": true,
+        "raw_sha256": "cb9c52a32131fcd1f3402511a3859048d79ca1179262b0e1f40d67c890ddf67f"
+      },
+      "ci_artifact": {
+        "id": 17634444196,
+        "name": "cargo-deny-original-41d2706a596ff50e9b9f400e68f53a94811926a0",
+        "size_in_bytes": 39354,
+        "digest": "sha256:7405d2bc7fcb3d2b55acb32fa29c0aa7fff75121e066f30cbb9575eb2924b359"
+      }
+    },
+    "application": {
+      "actual": {
+        "database": {
+          "advisory-count": 1683,
+          "last-commit": "9e00ea569ee88c44f5560687a3992b30158dab0f",
+          "last-updated": "2026-12-23T05:41:54+01:00"
+        },
+        "lockfile": {
+          "dependency-count": 800
+        },
+        "exit": 1,
+        "vulnerabilities": 0,
+        "accepted": [
+          "RUSTSEC-2024-0370",
+          "RUSTSEC-2024-0429",
+          "RUSTSEC-2026-0370",
+          "RUSTSEC-2026-0371",
+          "RUSTSEC-2026-0372",
+          "RUSTSEC-2026-0543"
+        ],
+        "gate": "passed",
+        "raw_sha256": "69352e52d74519da2f89137714d2ef391fbc3052cb64f1c27e9e28d1cb9fa0aa"
+      },
+      "origins": {
+        "database": {
+          "advisory-count": 1683,
+          "last-commit": "9e00ea569ee88c44f5560687a3992b30158dab0f",
+          "last-updated": "2026-12-23T05:41:54+01:00"
+        },
+        "lockfile": {
+          "dependency-count": 800
+        },
+        "exit": 1,
+        "vulnerabilities": 0,
+        "accepted": [
+          "RUSTSEC-2024-0370",
+          "RUSTSEC-2024-0429",
+          "RUSTSEC-2026-0370",
+          "RUSTSEC-2026-0371",
+          "RUSTSEC-2026-0372",
+          "RUSTSEC-2026-0543"
+        ],
+        "gate": "passed",
+        "raw_sha256": "69352e52d74519da2f89137714d2ef391fbc3052cb64f1c27e9e28d1cb9fa0aa"
+      },
+      "merge_gate": {
+        "gate": "passed",
+        "scans": {
+          "actual": 0,
+          "origin": 0
+        },
+        "consumerSha256": "9e138e4451bd5d0f68fcd74054db128b9782c1d78afdb1920f50b8a77df28045",
+        "exposureSha256": "5371539e7a0aa479ed592d74db91f9b7d04057c513fd56f27e54304a4e38cb3c",
+        "risksSha256": "cf120f0397d4185708f3bb00c355a3d81a8de7c5b5082b0debdb6f4afe55d54d",
+        "lockSha256": "9eb6d30bee2bce1b0b82c64fea98b66fc31f9f3a4e392f51138538394f580d9a",
+        "exposure": "unchanged"
+      },
+      "ci_artifact": {
+        "id": 17637001909,
+        "name": "cli-audit-d1fd52558fcfbef0d11b28431e24dde5d7cd01e2",
+        "size_in_bytes": 57945,
+        "digest": "sha256:8791ed4f37c8e0b18107ced5e3a29cd13d898b9a50c9f7cda14fb7e0c0e968d7"
+      }
+    }
+  },
+  "site_verification": {
+    "source_check_sha256": "b80a38dc2af470d3ed8332af4c4c2ab8dc0c7f1c277a555b6fb44650acc93ba3",
+    "verify_log_sha256": "941a67f92c82034b4fd6fc6c695dcd9aa7967eb44ea195ef6f5a844ee7c740ed",
+    "file_count": 444
+  },
+  "code_snapshot": "5ac657e337c83a64c35a7804c04727b0f9f6ed1c671ac61fe64073c3776c499d",
+  "scope": "子仓主线及其合并提交验证。顶层以 gitlink 和 PR 记录核对。无发布或部署操作。"
+}

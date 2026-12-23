@@ -1,0 +1,696 @@
+{
+  "format": 12,
+  "counts": {
+    "shadow": 5,
+    "table": 44,
+    "virtual": 1
+  },
+  "objects": [
+    {
+      "kind": "table",
+      "name": "echo_agent_database_metadata",
+      "table": "echo_agent_database_metadata",
+      "sql_sha256": "c4c40600006340a9d09f04c503f45ad9a6b39aea24626d6d380f0fdf23ceceb6"
+    },
+    {
+      "kind": "table",
+      "name": "echo_agent_memory_kv_head",
+      "table": "echo_agent_memory_kv_head",
+      "sql_sha256": "98c422d344ea490aefde91c930fc9a2caa989599c4ef27f25455d38f0ddcec2c"
+    },
+    {
+      "kind": "table",
+      "name": "echo_agent_content_blob",
+      "table": "echo_agent_content_blob",
+      "sql_sha256": "a84d9afe7ec610d4a358071c5ec4262141051e9cdde19de67be191897ca9ee56"
+    },
+    {
+      "kind": "index",
+      "name": "idx_content_dedup",
+      "table": "echo_agent_content_blob",
+      "sql_sha256": "4ac8641a7717f6216c769a013355f923ff183b3ffde53d475f5b23ac8b691b92"
+    },
+    {
+      "kind": "table",
+      "name": "echo_agent_content_hash_window",
+      "table": "echo_agent_content_hash_window",
+      "sql_sha256": "e2460e5219d9c1cf33f1fd28a888702a30f0a4ba45690a010828d8fa14ae45cb"
+    },
+    {
+      "kind": "table",
+      "name": "echo_exec_execution",
+      "table": "echo_exec_execution",
+      "sql_sha256": "f1e7ddb8e643cb8db60671faab17e846cdc9da823e12e375d8339e8e6cab4589"
+    },
+    {
+      "kind": "index",
+      "name": "idx_exec_recovery",
+      "table": "echo_exec_execution",
+      "sql_sha256": "8bae1f58735390ec0cc02e3100c692bce3df049a8584ebf40ac448211d155121"
+    },
+    {
+      "kind": "index",
+      "name": "idx_exec_parent",
+      "table": "echo_exec_execution",
+      "sql_sha256": "04b61026b25200941afe1ccac1bc65f334081b53b97dd1711f3340242ce02897"
+    },
+    {
+      "kind": "table",
+      "name": "echo_exec_lease",
+      "table": "echo_exec_lease",
+      "sql_sha256": "94caf37f6f193e1d000368abf08d2eb801ef7c951c176ac86bc92f361e66bdc1"
+    },
+    {
+      "kind": "table",
+      "name": "echo_exec_tool_call",
+      "table": "echo_exec_tool_call",
+      "sql_sha256": "fbf27f6b3467c81a42762910d24fe15b0f0b68d4ce151f3246591f270b9c5fc7"
+    },
+    {
+      "kind": "table",
+      "name": "echo_exec_output_chunk",
+      "table": "echo_exec_output_chunk",
+      "sql_sha256": "05d1c5470216af4c9f0801d5c8a2fbc18bd3abe80f6d33d38a10f9736608f88b"
+    },
+    {
+      "kind": "table",
+      "name": "echo_exec_command_cell",
+      "table": "echo_exec_command_cell",
+      "sql_sha256": "d841769860651fb6672caa3dd020d80c66cea05dcd8f5431de6dc0519ea950a8"
+    },
+    {
+      "kind": "table",
+      "name": "echo_product_conversation",
+      "table": "echo_product_conversation",
+      "sql_sha256": "aa6580491c46380571bd0d4a45b6aa95e6b28dc44fa641c249b337d728865532"
+    },
+    {
+      "kind": "index",
+      "name": "idx_compact_conversation_updated",
+      "table": "echo_product_conversation",
+      "sql_sha256": "24239ea2813734644313b9d60a17658ef572305e76f50ef82c91321401cf09c0"
+    },
+    {
+      "kind": "table",
+      "name": "echo_product_message",
+      "table": "echo_product_message",
+      "sql_sha256": "1b9a4560a587fa574cddc3e6f4a0389587aea984654f906e2899e7873a940f9f"
+    },
+    {
+      "kind": "index",
+      "name": "idx_compact_transcript_generation",
+      "table": "echo_product_message",
+      "sql_sha256": "6e4b4da43675d0d56c1cd872db2ea52687f3f99de9c01228c6c24bdb9e55ffb4"
+    },
+    {
+      "kind": "index",
+      "name": "idx_compact_dialogue",
+      "table": "echo_product_message",
+      "sql_sha256": "37dd0c0491d824bb3acd70f038913430eefce11b1f6096415711cfbcee80d8e4"
+    },
+    {
+      "kind": "index",
+      "name": "idx_compact_candidate",
+      "table": "echo_product_message",
+      "sql_sha256": "d9cf5cd54c27fe86b29d654145a7e77337502271962849ff2625aa6ce1e4ade9"
+    },
+    {
+      "kind": "index",
+      "name": "idx_compact_published_turn",
+      "table": "echo_product_message",
+      "sql_sha256": "e5434b88c798dc8eb05d37774cf3746f8eb4a4a3f2e5c15ebd9bbf5ec79e2843"
+    },
+    {
+      "kind": "index",
+      "name": "idx_compact_activity_bundle",
+      "table": "echo_product_message",
+      "sql_sha256": "f0213f1cebcc53a9e0d0b412a90d8cd1d65233ea220cf1936bd8ddd02096bd34"
+    },
+    {
+      "kind": "table",
+      "name": "echo_product_im_output",
+      "table": "echo_product_im_output",
+      "sql_sha256": "fb457b4b7cc19aded5408063c929a8fc991ab045d51139393d7d9d8a89738635"
+    },
+    {
+      "kind": "index",
+      "name": "idx_compact_im_output_ready",
+      "table": "echo_product_im_output",
+      "sql_sha256": "28e5d2e07d966b2a92a013467889e7c3cbddd651e80b58e6df37e996327063d5"
+    },
+    {
+      "kind": "index",
+      "name": "idx_compact_im_output_pending",
+      "table": "echo_product_im_output",
+      "sql_sha256": "0ae1cc1ca242861a03cb0016942240419823be15a13f2337fe2f50fcb4cf54bf"
+    },
+    {
+      "kind": "trigger",
+      "name": "echo_product_im_output_retire",
+      "table": "echo_product_conversation",
+      "sql_sha256": "01ba0b6440208788ae8538664b609dc3b6b6a56d0de8b2c0518aaa3f9e0f4619"
+    },
+    {
+      "kind": "trigger",
+      "name": "echo_product_im_output_remove",
+      "table": "echo_product_conversation",
+      "sql_sha256": "f98410bcb56bcd65ad948463e38114954d5b5c1722b7e5a3604c078b9af6e620"
+    },
+    {
+      "kind": "table",
+      "name": "echo_product_runtime_scope",
+      "table": "echo_product_runtime_scope",
+      "sql_sha256": "b92689376317b66ca6c78179db34acd2af8c87fc4322929dd17ed5e8050396ef"
+    },
+    {
+      "kind": "table",
+      "name": "echo_product_runtime_checkpoint",
+      "table": "echo_product_runtime_checkpoint",
+      "sql_sha256": "3c45a1a83a1548297ea5a6f690ff5ca067f04a4613fb952fbf8dd32a8faeedad"
+    },
+    {
+      "kind": "index",
+      "name": "idx_echo_runtime_checkpoint_conversation",
+      "table": "echo_product_runtime_checkpoint",
+      "sql_sha256": "fe7e3e7a5903c6efb91497b89395ff48ea8e0d9803b210085e7ee66f115ae3a7"
+    },
+    {
+      "kind": "table",
+      "name": "echo_product_runtime_checkpoint_message",
+      "table": "echo_product_runtime_checkpoint_message",
+      "sql_sha256": "9e9cb743fa3864c5f38653f9802bedd73438f7f32e3e178f23fd9d6c62d73192"
+    },
+    {
+      "kind": "index",
+      "name": "idx_echo_checkpoint_message_target",
+      "table": "echo_product_runtime_checkpoint_message",
+      "sql_sha256": "c694f31ea30a592624776972e5abcf97182a84f0df4dc490b8304786fdcc256e"
+    },
+    {
+      "kind": "table",
+      "name": "echo_product_conversation_visibility",
+      "table": "echo_product_conversation_visibility",
+      "sql_sha256": "9113b89e6f487cecac95d7f7a95b9a28b681110a0baff551d43c7bec4c593356"
+    },
+    {
+      "kind": "index",
+      "name": "idx_visibility_archived",
+      "table": "echo_product_conversation_visibility",
+      "sql_sha256": "c95857741fed1642983829f88a8a80e4cc7be1f03c1cc28f2b6119a28a27140c"
+    },
+    {
+      "kind": "table",
+      "name": "echo_product_internal_turn_receipt",
+      "table": "echo_product_internal_turn_receipt",
+      "sql_sha256": "689ebe533d451c78a76cb15c81f200f56833c933c661a9f77601869d16b603e1"
+    },
+    {
+      "kind": "index",
+      "name": "idx_internal_turn_pending",
+      "table": "echo_product_internal_turn_receipt",
+      "sql_sha256": "1c2f341ada6653c99b4545dd54d52c245f8c30b09df9627095b24aa4973d916f"
+    },
+    {
+      "kind": "table",
+      "name": "echo_product_internal_turn_message",
+      "table": "echo_product_internal_turn_message",
+      "sql_sha256": "f0bf1dc99482ea86773626b99bb782569d2c80483c69886e0306c3665171413c"
+    },
+    {
+      "kind": "index",
+      "name": "idx_internal_turn_page",
+      "table": "echo_product_internal_turn_message",
+      "sql_sha256": "075fdb0a47dcb6b8d4b60dc86b61d7db4fa67f2b0bf5e71aadd543ff29161de0"
+    },
+    {
+      "kind": "table",
+      "name": "echo_product_conversation_handoff",
+      "table": "echo_product_conversation_handoff",
+      "sql_sha256": "ef44071d4b98ef97504237121b4265e31b16ec3d23ef063ee8b590408b79e605"
+    },
+    {
+      "kind": "index",
+      "name": "idx_handoff_pending",
+      "table": "echo_product_conversation_handoff",
+      "sql_sha256": "016c76bdf8db2abffa0c8bb64300f603a68c909dd972b149a9d2235c17b303f3"
+    },
+    {
+      "kind": "index",
+      "name": "idx_handoff_source",
+      "table": "echo_product_conversation_handoff",
+      "sql_sha256": "1822479fa1c8c895dc13379db9d904a55a103dd4b5110e9fa15c03f01fdca077"
+    },
+    {
+      "kind": "index",
+      "name": "idx_handoff_destination",
+      "table": "echo_product_conversation_handoff",
+      "sql_sha256": "303b8ecf4b942acc7e0449a130c0df9620f7e989ed2c64c081a7d0f298d79ebc"
+    },
+    {
+      "kind": "table",
+      "name": "echo_product_task_run",
+      "table": "echo_product_task_run",
+      "sql_sha256": "c26e0e1357baa38a61c987bc9644157be142d7bfd68017c153bd4fdf52b79948"
+    },
+    {
+      "kind": "index",
+      "name": "idx_task_run_list",
+      "table": "echo_product_task_run",
+      "sql_sha256": "dc6a6ebb965e73a7a7332487ddde022850082f19d650efb48224e0da906a07e5"
+    },
+    {
+      "kind": "index",
+      "name": "idx_task_run_status",
+      "table": "echo_product_task_run",
+      "sql_sha256": "7cb81b6aa5e5a5af7cd89ffeb82950e4a2383cd6202c2e9e1079130a49dcb549"
+    },
+    {
+      "kind": "index",
+      "name": "idx_task_run_conversation",
+      "table": "echo_product_task_run",
+      "sql_sha256": "ad6203047669a1251d0fe41e11b98635e58477d97c39ec5d2d7432f7c6c33ca6"
+    },
+    {
+      "kind": "table",
+      "name": "echo_product_task_goal",
+      "table": "echo_product_task_goal",
+      "sql_sha256": "4e2826239c06ca924ace9894611deb5764773b41d0c94224360d4876338151c1"
+    },
+    {
+      "kind": "table",
+      "name": "echo_product_task_record",
+      "table": "echo_product_task_record",
+      "sql_sha256": "e377b3513edd5224216a8b57b640dfd4fc3c3f516c54d1bfd813a47d88c6b5c4"
+    },
+    {
+      "kind": "index",
+      "name": "idx_task_record_page",
+      "table": "echo_product_task_record",
+      "sql_sha256": "d8a730e88f0219356bcf3badc5047db483bfadefd63d5cd553c8fac086f7626f"
+    },
+    {
+      "kind": "index",
+      "name": "idx_task_record_identity",
+      "table": "echo_product_task_record",
+      "sql_sha256": "e2ace0eaf28f095e0fce120a14d419deb0c68586bddf8d3a64df403835dee00b"
+    },
+    {
+      "kind": "index",
+      "name": "idx_task_record_pending",
+      "table": "echo_product_task_record",
+      "sql_sha256": "5abf79c0106827c2935877341ee3f0b37f685dd689fe15bc44771e9e8b8d41f5"
+    },
+    {
+      "kind": "table",
+      "name": "echo_product_task_todo",
+      "table": "echo_product_task_todo",
+      "sql_sha256": "b097252f6d56aad36a63240173ebcb04333423d553636f961a198497ecad6bd4"
+    },
+    {
+      "kind": "table",
+      "name": "echo_product_task_operation_receipt",
+      "table": "echo_product_task_operation_receipt",
+      "sql_sha256": "2d0ce4e3e1e9d0fcd5d58de32528d79ab82f9ff29c1fb3431b0407d1c327ed27"
+    },
+    {
+      "kind": "table",
+      "name": "echo_product_conversation_delete_operation",
+      "table": "echo_product_conversation_delete_operation",
+      "sql_sha256": "68448833e905f3719dce6cc2f93f0fe4f1d790be3222a5079b43b9d8f7a56cb5"
+    },
+    {
+      "kind": "table",
+      "name": "echo_product_agent_inbox_target",
+      "table": "echo_product_agent_inbox_target",
+      "sql_sha256": "c04a3ec5e3348d49013114b028871ab1084a386bf41f5d791d5b707e97e47bda"
+    },
+    {
+      "kind": "table",
+      "name": "echo_product_agent_group",
+      "table": "echo_product_agent_group",
+      "sql_sha256": "ecb318f35a849f65533ef9f264f2e8ebd05466f968b6d406a759864b43cedbf2"
+    },
+    {
+      "kind": "index",
+      "name": "idx_agent_group_name",
+      "table": "echo_product_agent_group",
+      "sql_sha256": "11756589f02642bf43d3d5c5a09676b671aab482a660482964dfb9615f201247"
+    },
+    {
+      "kind": "table",
+      "name": "echo_product_chat_turn",
+      "table": "echo_product_chat_turn",
+      "sql_sha256": "e49166ffeeb3f3646a0f429536f70237cd8b415fec2a7633275ffce5f57c3b95"
+    },
+    {
+      "kind": "index",
+      "name": "idx_chat_turn_conversation",
+      "table": "echo_product_chat_turn",
+      "sql_sha256": "1a3b4f4dddb94a4a3ae837d50254295e75c40dfe19f34b4705963c56a612a8d0"
+    },
+    {
+      "kind": "table",
+      "name": "echo_product_chat_control",
+      "table": "echo_product_chat_control",
+      "sql_sha256": "fef7e4bc5b86558c3714702349005af76e58249672e33a17de0d59cf115dad6c"
+    },
+    {
+      "kind": "index",
+      "name": "idx_chat_control_pending",
+      "table": "echo_product_chat_control",
+      "sql_sha256": "6f07b7bbc27a43d995bcc28fbd42ed18b3fa02303e6c62ad460c45d6f4ae8f1b"
+    },
+    {
+      "kind": "index",
+      "name": "idx_chat_control_active_scope",
+      "table": "echo_product_chat_control",
+      "sql_sha256": "8875ca781912454e0b97811c517e860ed74a3a11a3923438f8951a28e524a756"
+    },
+    {
+      "kind": "table",
+      "name": "echo_product_chat_projection",
+      "table": "echo_product_chat_projection",
+      "sql_sha256": "94f3c16ed0746e3fa1672b4731a00bf7ca64906f94b89da05523ef5c1802b4fa"
+    },
+    {
+      "kind": "table",
+      "name": "echo_product_chat_usage",
+      "table": "echo_product_chat_usage",
+      "sql_sha256": "04fda97578830360ff0e18a85d4cf4858f91d9dca47d41c33b8b7af8f1acc64f"
+    },
+    {
+      "kind": "table",
+      "name": "echo_product_chat_change",
+      "table": "echo_product_chat_change",
+      "sql_sha256": "395d2c3e3c14e7653d7811d2b8503aef2ab55250c792e9a6584a15998a10933e"
+    },
+    {
+      "kind": "table",
+      "name": "echo_agent_mutation_operation",
+      "table": "echo_agent_mutation_operation",
+      "sql_sha256": "1f0f6bd6046d4c13a846322f2208c388eadbfe5f2debc7e563ea5625e1c195f7"
+    },
+    {
+      "kind": "index",
+      "name": "idx_mutation_pending",
+      "table": "echo_agent_mutation_operation",
+      "sql_sha256": "57412b1df5fd847ca13b3593dae961aef10de94887cf0ae78c179071ec129d96"
+    },
+    {
+      "kind": "index",
+      "name": "idx_mutation_kind_target",
+      "table": "echo_agent_mutation_operation",
+      "sql_sha256": "d3377adf1017a1c7bb0271b1ec1191ad604b8de23673ca44e83b267062be6a93"
+    },
+    {
+      "kind": "table",
+      "name": "echo_agent_change_entry",
+      "table": "echo_agent_change_entry",
+      "sql_sha256": "77c48704215ce6ade376eb1bbaa241de9ee9adc33e800cdef88e77c09f38b441"
+    },
+    {
+      "kind": "index",
+      "name": "idx_change_target",
+      "table": "echo_agent_change_entry",
+      "sql_sha256": "ff04f8d5d50aef8790b79c7d1c5a483936278166071cd6284b10b85f35fd4f45"
+    },
+    {
+      "kind": "table",
+      "name": "echo_product_review_candidate",
+      "table": "echo_product_review_candidate",
+      "sql_sha256": "b2445a9909cbb10ca38f415262bbfab6a3673bddd060b0a19a4c5c5770b88a4d"
+    },
+    {
+      "kind": "index",
+      "name": "idx_evidence_inbox",
+      "table": "echo_product_review_candidate",
+      "sql_sha256": "4d6bee1745a6fcd528d2de1526599612d64b2f850be00717863931b9078e3389"
+    },
+    {
+      "kind": "table",
+      "name": "echo_product_review_operation",
+      "table": "echo_product_review_operation",
+      "sql_sha256": "7de48abc5498e67ccf1e19d9fc8e9e62b6c4f24bf76906df53d0d5af754909b1"
+    },
+    {
+      "kind": "index",
+      "name": "idx_review_pending",
+      "table": "echo_product_review_operation",
+      "sql_sha256": "dfbb8fb08bd966d72dadbfc0a3415c598025825fb2ec74e62930003ef122d3db"
+    },
+    {
+      "kind": "table",
+      "name": "echo_agent_memory_kv",
+      "table": "echo_agent_memory_kv",
+      "sql_sha256": "82799392dc012bb17b17a00ce7b61fc450b88ed26b0e70aeef70145e9db3ae42"
+    },
+    {
+      "kind": "table",
+      "name": "echo_agent_memory_kv_fts",
+      "table": "echo_agent_memory_kv_fts",
+      "sql_sha256": "a73e482a83520120267a28c338df7755e3f2d6baa6397e75e7aea91430fe5ed0"
+    },
+    {
+      "kind": "table",
+      "name": "echo_product_tool_execution",
+      "table": "echo_product_tool_execution",
+      "sql_sha256": "eff189dc0b4187dfea6f734eeb97ae8c2e67e084c94ce8732835709bc2b06b43"
+    },
+    {
+      "kind": "index",
+      "name": "idx_tool_execution_identity",
+      "table": "echo_product_tool_execution",
+      "sql_sha256": "5ee3fb509e1bc037dbe7ba035291b9f98c48f99ae4cefc3df98a6612658ed3d5"
+    },
+    {
+      "kind": "index",
+      "name": "idx_tool_execution_running",
+      "table": "echo_product_tool_execution",
+      "sql_sha256": "d41fe3207611075c40a105d99ac30a4baa40d0647292a5c8a3cc8d351d787209"
+    },
+    {
+      "kind": "index",
+      "name": "idx_tool_execution_conversation",
+      "table": "echo_product_tool_execution",
+      "sql_sha256": "f871d195d0bd126e86e976f8b269ffb5d905d12b52692cd907c0c7919f61ccd9"
+    },
+    {
+      "kind": "table",
+      "name": "echo_agent_trace_run",
+      "table": "echo_agent_trace_run",
+      "sql_sha256": "f96bd21dd54092da4ab091aec4cfcceb514be6e807f7f0f87a9d86ab49474b64"
+    },
+    {
+      "kind": "index",
+      "name": "idx_trace_run_page",
+      "table": "echo_agent_trace_run",
+      "sql_sha256": "5890dd6992451ac24284b5782d0438dbfb1b2e8535a8c8b2429f5424031ed833"
+    },
+    {
+      "kind": "index",
+      "name": "idx_trace_run_session",
+      "table": "echo_agent_trace_run",
+      "sql_sha256": "26bed01e373a63379e403520916c75b71496f1083d3f7c726b7554227f163507"
+    },
+    {
+      "kind": "index",
+      "name": "idx_trace_run_parent",
+      "table": "echo_agent_trace_run",
+      "sql_sha256": "fd98560378b94c2303b710e153e3400681a0515a807b5fe2a3f6902648d60e5c"
+    },
+    {
+      "kind": "table",
+      "name": "echo_agent_trace_event",
+      "table": "echo_agent_trace_event",
+      "sql_sha256": "e33a63810ac1384ac90eab22e301adfcc321d20ab35578beb22d375a03984915"
+    },
+    {
+      "kind": "table",
+      "name": "echo_product_notification_obligation",
+      "table": "echo_product_notification_obligation",
+      "sql_sha256": "c723f6b266f1e57f3c110a2d03c90ae9d6f945b405c8916b973bf6bd72737040"
+    },
+    {
+      "kind": "index",
+      "name": "idx_delivery_pending",
+      "table": "echo_product_notification_obligation",
+      "sql_sha256": "295050a1548202e5471bfcf3a942a53dab85b1f6fdf68049c61332ef77af7358"
+    },
+    {
+      "kind": "index",
+      "name": "idx_delivery_target",
+      "table": "echo_product_notification_obligation",
+      "sql_sha256": "f43050152fd62c27d539f128af86385e8ae75a6ddb451e0ad1c8600fbc913cb5"
+    },
+    {
+      "kind": "table",
+      "name": "echo_product_notification_attempt",
+      "table": "echo_product_notification_attempt",
+      "sql_sha256": "1f5d8d4501306dd2d1eb86dbcfa15c51132d5606ca1a13d841ccef38cee6ad2d"
+    },
+    {
+      "kind": "table",
+      "name": "echo_product_schedule",
+      "table": "echo_product_schedule",
+      "sql_sha256": "3cf0ce3084f4ca15e664de78f27b7da8fb289849298aa1295459f3f3bddf8571"
+    },
+    {
+      "kind": "index",
+      "name": "idx_schedule_due",
+      "table": "echo_product_schedule",
+      "sql_sha256": "c312acf7722151e3e7414f0aee64d5bf93d56b29d69de6dd3138debdd8954a36"
+    },
+    {
+      "kind": "index",
+      "name": "idx_schedule_current",
+      "table": "echo_product_schedule",
+      "sql_sha256": "21a1b036efb23881b99f9a0e96668887018431918b98994db27000fbe1d560db"
+    },
+    {
+      "kind": "table",
+      "name": "echo_product_occurrence",
+      "table": "echo_product_occurrence",
+      "sql_sha256": "57636792f0f39da4fa10c2c6d5783b9aa7716d5126bbd8b6d47c78671ab2f990"
+    },
+    {
+      "kind": "index",
+      "name": "idx_occurrence_pending",
+      "table": "echo_product_occurrence",
+      "sql_sha256": "dfab1d1b79d5c5bf531691055f6532a2fc247ccf35bdf515c9db93b7753a27b0"
+    }
+  ],
+  "content_foreign_keys": [
+    [
+      "echo_agent_change_entry",
+      "payload_content_id"
+    ],
+    [
+      "echo_agent_memory_kv",
+      "value_content_id"
+    ],
+    [
+      "echo_agent_mutation_operation",
+      "payload_content_id"
+    ],
+    [
+      "echo_agent_trace_event",
+      "descriptor_content_id"
+    ],
+    [
+      "echo_agent_trace_event",
+      "payload_content_id"
+    ],
+    [
+      "echo_agent_trace_run",
+      "payload_content_id"
+    ],
+    [
+      "echo_agent_trace_run",
+      "summary_content_id"
+    ],
+    [
+      "echo_exec_command_cell",
+      "snapshot_ref"
+    ],
+    [
+      "echo_exec_output_chunk",
+      "content_ref"
+    ],
+    [
+      "echo_product_agent_group",
+      "payload_content_id"
+    ],
+    [
+      "echo_product_chat_change",
+      "payload_content_id"
+    ],
+    [
+      "echo_product_chat_control",
+      "activity_body_content_id"
+    ],
+    [
+      "echo_product_chat_control",
+      "payload_content_id"
+    ],
+    [
+      "echo_product_chat_projection",
+      "selection_content_id"
+    ],
+    [
+      "echo_product_chat_projection",
+      "source_content_id"
+    ],
+    [
+      "echo_product_chat_turn",
+      "payload_content_id"
+    ],
+    [
+      "echo_product_chat_usage",
+      "payload_content_id"
+    ],
+    [
+      "echo_product_conversation_handoff",
+      "payload_content_id"
+    ],
+    [
+      "echo_product_conversation_visibility",
+      "transfer_content_id"
+    ],
+    [
+      "echo_product_message",
+      "content_id"
+    ],
+    [
+      "echo_product_message",
+      "text_content_id"
+    ],
+    [
+      "echo_product_notification_attempt",
+      "payload_content_id"
+    ],
+    [
+      "echo_product_notification_obligation",
+      "envelope_content_id"
+    ],
+    [
+      "echo_product_occurrence",
+      "payload_content_id"
+    ],
+    [
+      "echo_product_review_candidate",
+      "payload_content_id"
+    ],
+    [
+      "echo_product_review_operation",
+      "payload_content_id"
+    ],
+    [
+      "echo_product_schedule",
+      "payload_content_id"
+    ],
+    [
+      "echo_product_task_goal",
+      "goal_content_id"
+    ],
+    [
+      "echo_product_task_operation_receipt",
+      "result_content_id"
+    ],
+    [
+      "echo_product_task_record",
+      "payload_content_id"
+    ],
+    [
+      "echo_product_task_run",
+      "payload_content_id"
+    ],
+    [
+      "echo_product_task_todo",
+      "payload_content_id"
+    ],
+    [
+      "echo_product_tool_execution",
+      "payload_content_id"
+    ]
+  ]
+}

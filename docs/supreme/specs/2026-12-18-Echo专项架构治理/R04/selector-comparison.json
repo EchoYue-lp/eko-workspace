@@ -1,0 +1,13 @@
+{
+  "removed_duplicate_selectors": [
+    "scheduler::definition_sqlite::tests::definition_batch_failure_rolls_back_each_row_and_its_content",
+    "scheduler::definition_sqlite::tests::definitions_share_schedule_rows_and_retirement_preserves_occurrence_history",
+    "scheduler::definition_sqlite::tests::old_same_root_definition_file_is_not_read_or_adopted",
+    "scheduler::definition_sqlite::tests::stale_cache_cannot_replace_callback_summary_or_its_due_time",
+    "tasks::task_runtime::store::retained_query_entry_reads_same_current_rows_until_retirement"
+  ],
+  "added_selectors": [
+    "scheduler::tools::tests::unsupported_definition_transactions_cannot_mutate_the_standalone_runner"
+  ],
+  "unchanged": 2599
+}
