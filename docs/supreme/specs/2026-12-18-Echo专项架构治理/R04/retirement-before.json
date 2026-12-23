@@ -1,0 +1,82 @@
+{
+  "stage": "before",
+  "scope": "CLI 生产及示例，排除私有测试。依同名接收者和原文件归属审查。配合真实构建与功能验证。",
+  "rust_files": 492,
+  "rust_inputs_sha256": "6e65fb7bc061bea8ce791619b6c3919ad1c006105daec2833baa05ce05ac8ec0",
+  "rg": {
+    "command": [
+      "rg",
+      "--no-config",
+      "--no-heading",
+      "--sort=path",
+      "--color=never",
+      "-n",
+      "-e",
+      "\\b(BindingStore|CronTaskStore|FileReadError|FileTaskStore|SCHEDULE_DDL|SchedulerToolService|ShadowFileStore|SqliteCronDefinitionStore|accept_user_input_for_active_turn|add_audit_entry|agent_delivery_records|apply_permission_mode_to_agents|apply_system_prompt_to_agents|archived_conversation_ids|archived_conversation_ids_for_page|audit_log_count|begin_conversation_turn_owned|begin_scoped_chat_turn_owned|begin_side_conversation_gui_turn|bind_initial_user_input|build_occurrence_fire_fn|build_occurrence_fire_fn_with_cancel|build_occurrence_fire_fn_with_runtime|build_occurrence_fire_fn_with_weixin|build_occurrence_fire_fn_with_workspace_runtime|cancel_conversation_turn_scoped|chat_runtime_for_scope|clear_audit_entries|compress_conversation_owned|compress_conversation_with_agent|configure_legacy_notification|configure_scheduler_notification|conversation_inputs|conversation_store|create|create_agent_group|create_conversation_owned|create_project_workspace_owned|create_side_conversation_owned|create_workspace_owned|current_agent_address|current_chat_runtime|current_control_runtime|current_execution_scope|current_extension_control|current_product_data|current_workspace|delete|delete_agent_group|delete_configured_model_owned|delete_conversation_owned|delete_conversation_scoped|delete_model_provider_owned|delete_workspace_owned|describe_scheduler_notification|discover_agent_endpoints|ensure_conversation_owned|ensure_workspace_idle_for_delete|execute_structured_extraction_command_for_scope|exit_workspace|extension_control_for_runtime|extension_runtime_targets|extract_structured_for_scope|file_shadow|file_store|get_audit_logs|get_audit_logs_paged|get_tool_infos|history_projection|internal_message_ids_for_history_page|internal_message_ids_scoped|link_current_workspace_project_owned|link_workspace_project_owned|list|list_agent_groups|list_side_conversations_for_scoped_parents|list_side_conversations_scoped|list_task_query_run_ids|mark_side_conversation_viewed|new_scheduler_runner|new_scheduler_runner_with_schedule_store|new_scheduler_runner_with_weixin|new_scheduler_runner_with_weixin_and_schedule_store|pause|prepare_side_conversation_model|prepare_side_conversation_retry|product_data_for_runtime|product_data_for_scope|project_resources_for_workspace|query_run_headers|query_run_summaries|reconnect_workspace_project_owned|record_user_steer_for_active_turn|recover_agent_deliveries|recover_committed_conversation_deletions|recover_pending_conversation_handoffs|recover_weixin_notifications_after_channel_start|register_agent_control_tools|remove_conversation_archive_marker|remove_definition|run|run_authority|run_mcp_health_check|send_agent_message_owned|set_conversation_archived|set_default_model_owned|set_enabled|set_side_conversation_launch_error|set_tool_enabled|shutdown_command_cells|shutdown_model_mutations|shutdown_scheduler|shutdown_workspace_transition|start_task_service|steer_user_input_for_active_turn|switch_workspace_registered|switch_workspace_registered_with_connection|tool_control_runtime_for_scope|unsettled_weixin_notification_runs|update|update_agent_group|update_app_config_owned|update_channels_config_owned|update_side_conversation_model|upsert_configured_model_owned|upsert_model_provider_owned|validate_scheduler_workspace_id|workspace_control_for_generation|workspace_control_for_scope|workspace_transition_in_progress)\\b",
+      "--",
+      "<git ls-files -co --exclude-standard，存在的 Rust 文件>"
+    ],
+    "lines": 6112,
+    "raw_sha256": "cdb0d5a80d306f5baa2e5b6fd5f16e7e7e935c9b3768902621cc32cb50835abe"
+  },
+  "retiring_public_AppState_methods": 96,
+  "same_name_receivers_outside_retiring_group": {
+    "a": 1,
+    "access": 19,
+    "agent": 4,
+    "agent_delivery()": 9,
+    "agent_directory()": 9,
+    "builder": 1,
+    "captured_runtime": 1,
+    "captured_runtime()": 1,
+    "config": 1,
+    "conversations()": 39,
+    "destination_runtime": 1,
+    "extensions()": 15,
+    "global_runtime": 1,
+    "history": 4,
+    "models()": 16,
+    "original_runtime": 2,
+    "resources": 3,
+    "resources()": 6,
+    "retirement_runtime": 1,
+    "runtime": 35,
+    "runtime()": 12,
+    "scheduler": 1,
+    "scoped_runtime": 8,
+    "scoped_runtime(...).await?": 1,
+    "self in conversation_service.rs": 4,
+    "self in tool_settings.rs": 1,
+    "self in workspace_service.rs": 3,
+    "self in workspace_transition.rs": 1,
+    "source_runtime": 1,
+    "target_runtime": 1,
+    "task_runtime_service()": 2,
+    "tool_settings()": 6,
+    "workspace_access()": 108,
+    "workspace_service()": 10
+  },
+  "old_scheduler_methods": [
+    "create",
+    "delete",
+    "list",
+    "pause",
+    "remove_definition",
+    "run",
+    "set_enabled",
+    "update"
+  ],
+  "unsupported_write_fallbacks": 7,
+  "retiring_group_internal_references": {
+    "retiring SQL collection adapter": 3,
+    "re-exports": 7,
+    "generic runner import and old parameters": 5,
+    "old runner definitions and internal calls": 15,
+    "unused re-export of framework DDL": 1
+  },
+  "legacy_notification_definition_and_only_internal_caller": {
+    "echo-agent-app-core/src/scheduler/service.rs": 1,
+    "echo-agent-app-core/src/state/pending_removal.rs": 1
+  },
+  "unclassified_production_references": []
+}

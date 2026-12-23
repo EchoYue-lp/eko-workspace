@@ -1,0 +1,124 @@
+{
+  "utc": "2026-12-21T08:33:38.246378+00:00",
+  "source_plan_sha256": "abb5af498891abe65e427a1fc6b95908afceba7a3ca34031fb9e3ce993d15cc2",
+  "repos": {
+    ".": {
+      "head": "37c1cf3be46cdfb5c10aa7b6b204075dddc1e5bd",
+      "tree": "1cdd658f1ea5d55af9cd487a2eaa9e2051381cc2",
+      "checkout": "main",
+      "status_before_work": "clean",
+      "locks": {
+        "docs/comprehensive-review/codex/reports/validations/F-MAC-01/artifacts/macro-probes/Cargo.lock": "1af06c10fe91ffb95b69875cdd1de9aa12240d52f332a841dd7c114ab8f4f949",
+        "docs/comprehensive-review/codex/reports/validations/F-REL-01/artifacts/edge-probe/Cargo.lock": "d2ecf6ffc55741b46e37274184a4cda9e1ef17dbf30996129dbe8cacebc43b3e",
+        "docs/comprehensive-review/codex/reports/validations/F-REL-01/artifacts/primary-agent-probe/Cargo.lock": "b60e47953b7175e67f827ded3885664abd3d9e6f8a785921b943b40c0c418b81"
+      },
+      "plan_commit": "d72e6e37c05e83d0f2ba26ea4e348009a992248e",
+      "plan_tree": "520f09276becceb30df68a1fd41da99937d7869c",
+      "plan_diff_sha256": "3ecb16f9a1a64fdc7045b2597b8b48c2825db5f24f9db83f2e894f0ecd2071dd",
+      "differences_from_plan": {
+        "echo-agent": "518897705f382adc3025fe4da3ac759e87efbe35",
+        "echo-agent-cli": "8e52397f99c5374b21d52ceadee6a67e24fdc05c",
+        "echo-agent-sdk": "388fb08463bb891883b45454eef8bfeed3c2e4ea",
+        "echo-website": "ae7f5129023cc793ec7786e58ba2586c1933dc0e"
+      }
+    },
+    "echo-agent": {
+      "head": "518897705f382adc3025fe4da3ac759e87efbe35",
+      "tree": "109ddd552489983fda92713d97fefa0c08878636",
+      "checkout": "HEAD",
+      "status_before_work": "clean",
+      "locks": {
+        "Cargo.lock": "9ada36d1582b8f538faeee93eacb1b453bfa9fbf090e5372681bbd9067577827",
+        "docs/evidence/dependency-repair-20261013/after/Cargo.lock": "7995a2ebdf82573dcf87bbd251e03338ac4c997e2ce6281479b9d28e34236202",
+        "docs/evidence/dependency-repair-20261013/before/Cargo.lock": "17fd37bb62427a9981730c784f080443c3ea809aa0f266bc7b478e5eff70470e",
+        "docs/evidence/dependency-repair-20261013/yaml-parity/Cargo.lock": "e3e4cc71eff3cc7636eaad6afa9bb76fa7bac175f46340f2f5003fb31d645146"
+      },
+      "plan_commit": "e1665d63d654fd5d9a6d30542a1d4db550fe71f7",
+      "plan_tree": "109ddd552489983fda92713d97fefa0c08878636",
+      "plan_diff_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "differences_from_plan": {}
+    },
+    "echo-agent-cli": {
+      "head": "8e52397f99c5374b21d52ceadee6a67e24fdc05c",
+      "tree": "db84519b2ff18c0f9ebd7cd574e17a9a644d5352",
+      "checkout": "HEAD",
+      "status_before_work": "clean",
+      "locks": {
+        "Cargo.lock": "9eb6d30bee2bce1b0b82c64fea98b66fc31f9f3a4e392f51138538394f580d9a",
+        "echo-agent-app-core/resources/analytics-runtime/uv.lock": "396b5747dac2597547e21ae97c99a3b90c65a50fa8d99d675c1a5c79ebdbd623",
+        "web-frontend/package-lock.json": "54fe6e275790a9748379cbd8548c7e66b2d3d0e274e121eefbfbd3e196fdaab1"
+      },
+      "plan_commit": "631da490347979c95074e0097fe56ba125d27f54",
+      "plan_tree": "8f956c6f552875f1eec7ca30985e4cde843c84f8",
+      "plan_diff_sha256": "bfb0aba45d67eca473f6277e4705af509ffe7a3fdbdecdfad4cd88849798f8ec",
+      "differences_from_plan": {
+        "echo-agent-app-core/src/state/app_state.rs": "02a2c3286e6a256025a2b1110ef331858483deb1",
+        "src/tauri/commands/conversations.rs": "bfd3775e522b3d6537f2183c9480ca782a06ba0d",
+        "src/tauri/ipc.rs": "c7d0d646f48b95c329399b4c845063e776065937",
+        "web-frontend/src/components/layout/LeftSidebar.test.tsx": "52bd60768765a3e623f09b029c0059a9b7855197",
+        "web-frontend/src/components/layout/LeftSidebar.tsx": "84a107682990b66912a34ec7d34be00536aa855f",
+        "web-frontend/src/components/layout/SettingsDialog.test.tsx": "e0acd5d3b41e52e83ca00a3de067f37bbb46e98e",
+        "web-frontend/src/components/layout/SettingsDialog.tsx": "95674fe028d0232242b41c9f677adf101aafbc61",
+        "web-frontend/src/components/sessions/ArchivedConversationsPanel.test.tsx": "92da916069b7098f60a2cfde7fa066f665156ea5",
+        "web-frontend/src/components/sessions/ArchivedConversationsPanel.tsx": "ebd25042cfb499c7d1f0dfcd05f68161c9f6dcfa",
+        "web-frontend/src/components/sessions/EchoDataPanel.test.tsx": "aca4013be2feab4df17c8b7ee0db9069b11cb630",
+        "web-frontend/src/components/sessions/EchoDataPanel.tsx": "1957d78dd10952fd809356968f213c794ed1ac4d",
+        "web-frontend/src/lib/tauri-bridge.ts": "8d83241e003653abcf1f11b4693adde915dbfd0d",
+        "web-frontend/src/stores/conversationStore.test.ts": "425dfcbbbe4e9742779bf0662ac6c56c86bca5ab",
+        "web-frontend/src/stores/conversationStore.ts": "866857d75ad0833c0ecdbe4276701c8aa700e6f2",
+        "web-frontend/src/stores/uiStore.ts": "5be69abece077079a2fcfadff449ea2be3bcd2ba"
+      },
+      "archive_ui_already_committed": {
+        "echo-agent-app-core/src/state/app_state.rs": "698b44419e7f6d2f9a5b36287b9b7db729bd8c14af79fcd5031d9a9fe4f3645d",
+        "src/tauri/commands/conversations.rs": "ad1b13cc50375c86d2ed659511e35efb00ef2cccd4727e49b5c7c6d411384795",
+        "src/tauri/ipc.rs": "7bc343ec75a7c18dbd437009e0ddda2588d52239dbf7a39afd5627de4fab3b73",
+        "web-frontend/src/components/layout/LeftSidebar.test.tsx": "ad4610fbbfa64a0acb692f6b3ef8093ef413ff7f3267a96286e75bfd0e83cae9",
+        "web-frontend/src/components/layout/LeftSidebar.tsx": "5fea25d24239cb597fc97d8ab8c50e9fba682de7a92198eb69491ff280e1fd50",
+        "web-frontend/src/components/layout/SettingsDialog.test.tsx": "78e77119ca93882e976e6751cdd81224e4ab36ee4c5d28950fefe0a90f1a0a50",
+        "web-frontend/src/components/layout/SettingsDialog.tsx": "816e2f2ea9254dacc690c0aefde097091c948661c96c103b9f1d0b51ab137897",
+        "web-frontend/src/components/sessions/ArchivedConversationsPanel.test.tsx": "2978080d7374391c9ff5ab23b6bd123514b1ecf9819e29362e7c9041cd6c2c72",
+        "web-frontend/src/components/sessions/ArchivedConversationsPanel.tsx": "c8f8b37c8b3640c4d4439b44c18c733b63f8ba7fb3dd24faee8c8075ed60ff75",
+        "web-frontend/src/components/sessions/EchoDataPanel.test.tsx": "6ccd905d31fc18fb950fd6aa026bec9c7452eee22954b7c105ae6edf20e86a28",
+        "web-frontend/src/components/sessions/EchoDataPanel.tsx": "5608385677093150d59774e65468966f80851b9d0e04aa268199fd709cabaa5d",
+        "web-frontend/src/lib/tauri-bridge.ts": "48d391355a20790667993a26ae77645b3cfb26fd932fd2be040ab63699e1b7fd",
+        "web-frontend/src/stores/conversationStore.test.ts": "7ac61e28cbc2fc1478ffbb6378526cae03b9bff9675b3a7af9eb7281d69df110",
+        "web-frontend/src/stores/conversationStore.ts": "96111ef1c09b456ad49101820f02c7c67b268ce475085cc3ceaada5289b5bd9e",
+        "web-frontend/src/stores/uiStore.ts": "588d62f428069a3643697b1212fa7e85f7eaab2297aa7b6f21a111d4fb8238ce"
+      }
+    },
+    "echo-agent-sdk": {
+      "head": "388fb08463bb891883b45454eef8bfeed3c2e4ea",
+      "tree": "07a23eccc749e6b11c81aad2eb5a30ff3519f5dc",
+      "checkout": "HEAD",
+      "status_before_work": "clean",
+      "locks": {
+        "Cargo.lock": "f586d42ac0174cf9c89de53d3b22f9d84efbc1e8333be62aaf1ac9be0de8c6ed",
+        "sdks/python/uv.lock": "f145245f41e13c7f35b1c6285eb34fd7c6703014ed987213c44c02ae9879d51e",
+        "sdks/typescript/package-lock.json": "b8aa17bb7cbbcef4dd4ee6b371a8a006adba8212f7a0d51773acb291d2268a0e"
+      }
+    },
+    "echo-website": {
+      "head": "ae7f5129023cc793ec7786e58ba2586c1933dc0e",
+      "tree": "9061aea29a0783326b864b9bdcf6e4a63b83f8c1",
+      "checkout": "HEAD",
+      "status_before_work": "clean",
+      "locks": {
+        "package-lock.json": "7306d1ebcb36c041cc9ee3dbd03e75e47f2c42a3b46fed3a03baa3904957da60"
+      },
+      "plan_commit": "dcd7fd4267442d33969be2360cdeb6cfa0128521",
+      "plan_tree": "9061aea29a0783326b864b9bdcf6e4a63b83f8c1",
+      "plan_diff_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "differences_from_plan": {}
+    }
+  },
+  "baseline_checks": [
+    "cargo test --locked -p echo-agent-app-core --features channels,test-utils --test architecture_contracts --test architecture_queries -- --test-threads=1"
+  ],
+  "toolchain": {
+    "cargo": "cargo 1.99.1 (5f94df478 2026-08-27)",
+    "rustc": "rustc 1.99.1 (58cf8f9c3 2026-10-13)",
+    "node": "v22.19.0",
+    "npm": "11.6.0"
+  },
+  "disk": "/dev/disk3s5   482797652 366270592  68101012    85% 4809266 681010120    1%   /System/Volumes/Data"
+}

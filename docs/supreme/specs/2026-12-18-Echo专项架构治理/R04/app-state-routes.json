@@ -1,0 +1,1762 @@
+{
+  "workspace_access": {
+    "source": "echo-agent-app-core/src/state/app_state.rs",
+    "line": 78,
+    "visibility": "private",
+    "prior_calls": 21,
+    "owner": "AppState",
+    "method": "workspace_access",
+    "target": "echo-agent-app-core/src/state/app_state.rs",
+    "target_line": 101
+  },
+  "conversation_inputs": {
+    "source": "echo-agent-app-core/src/state/app_state.rs",
+    "line": 84,
+    "visibility": "pub",
+    "prior_calls": 0,
+    "owner": "StorageState",
+    "method": "conversation_inputs",
+    "target": "echo-agent-app-core/src/state/config.rs",
+    "target_line": 585
+  },
+  "workspace_transition_in_progress": {
+    "source": "echo-agent-app-core/src/state/app_state.rs",
+    "line": 88,
+    "visibility": "pub",
+    "prior_calls": 0,
+    "owner": "WorkspaceState",
+    "method": "workspace_transition_in_progress",
+    "target": "echo-agent-app-core/src/state/workspace.rs",
+    "target_line": 1146
+  },
+  "from_shared": {
+    "source": "echo-agent-app-core/src/state/app_state.rs",
+    "line": 103,
+    "visibility": "pub",
+    "prior_calls": 1,
+    "owner": "AppState",
+    "method": "from_shared",
+    "target": "echo-agent-app-core/src/state/app_state.rs",
+    "target_line": 107
+  },
+  "with_active_model_id": {
+    "source": "echo-agent-app-core/src/state/app_state.rs",
+    "line": 128,
+    "visibility": "pub",
+    "prior_calls": 1,
+    "owner": "AppState",
+    "method": "with_active_model_id",
+    "target": "echo-agent-app-core/src/state/app_state.rs",
+    "target_line": 132
+  },
+  "with_config_path": {
+    "source": "echo-agent-app-core/src/state/app_state.rs",
+    "line": 134,
+    "visibility": "pub",
+    "prior_calls": 1,
+    "owner": "AppState",
+    "method": "with_config_path",
+    "target": "echo-agent-app-core/src/state/app_state.rs",
+    "target_line": 138
+  },
+  "save_app_config": {
+    "source": "echo-agent-app-core/src/state/app_state.rs",
+    "line": 140,
+    "visibility": "private",
+    "prior_calls": 1,
+    "owner": "ModelConfigService",
+    "method": "save_app_config",
+    "target": "echo-agent-app-core/src/state/model_config_service.rs",
+    "target_line": 14
+  },
+  "upsert_configured_model_owned": {
+    "source": "echo-agent-app-core/src/state/app_state.rs",
+    "line": 149,
+    "visibility": "pub",
+    "prior_calls": 1,
+    "owner": "ModelConfigService",
+    "method": "upsert_configured_model_owned",
+    "target": "echo-agent-app-core/src/state/model_config_service.rs",
+    "target_line": 23
+  },
+  "upsert_model_provider_owned": {
+    "source": "echo-agent-app-core/src/state/app_state.rs",
+    "line": 159,
+    "visibility": "pub",
+    "prior_calls": 1,
+    "owner": "ModelConfigService",
+    "method": "upsert_model_provider_owned",
+    "target": "echo-agent-app-core/src/state/model_config_service.rs",
+    "target_line": 33
+  },
+  "set_default_model_owned": {
+    "source": "echo-agent-app-core/src/state/app_state.rs",
+    "line": 169,
+    "visibility": "pub",
+    "prior_calls": 1,
+    "owner": "ModelConfigService",
+    "method": "set_default_model_owned",
+    "target": "echo-agent-app-core/src/state/model_config_service.rs",
+    "target_line": 43
+  },
+  "delete_configured_model_owned": {
+    "source": "echo-agent-app-core/src/state/app_state.rs",
+    "line": 179,
+    "visibility": "pub",
+    "prior_calls": 1,
+    "owner": "ModelConfigService",
+    "method": "delete_configured_model_owned",
+    "target": "echo-agent-app-core/src/state/model_config_service.rs",
+    "target_line": 53
+  },
+  "delete_model_provider_owned": {
+    "source": "echo-agent-app-core/src/state/app_state.rs",
+    "line": 188,
+    "visibility": "pub",
+    "prior_calls": 1,
+    "owner": "ModelConfigService",
+    "method": "delete_model_provider_owned",
+    "target": "echo-agent-app-core/src/state/model_config_service.rs",
+    "target_line": 62
+  },
+  "update_app_config_owned": {
+    "source": "echo-agent-app-core/src/state/app_state.rs",
+    "line": 200,
+    "visibility": "pub",
+    "prior_calls": 1,
+    "owner": "ModelConfigService",
+    "method": "update_app_config_owned",
+    "target": "echo-agent-app-core/src/state/model_config_service.rs",
+    "target_line": 74
+  },
+  "update_channels_config_owned": {
+    "source": "echo-agent-app-core/src/state/app_state.rs",
+    "line": 219,
+    "visibility": "pub",
+    "prior_calls": 10,
+    "owner": "ModelConfigService",
+    "method": "update_channels_config_owned",
+    "target": "echo-agent-app-core/src/state/model_config_service.rs",
+    "target_line": 93
+  },
+  "run_owned_model_mutation": {
+    "source": "echo-agent-app-core/src/state/app_state.rs",
+    "line": 240,
+    "visibility": "private",
+    "prior_calls": 7,
+    "owner": "ModelConfigService",
+    "method": "run_owned_model_mutation",
+    "target": "echo-agent-app-core/src/state/model_config_service.rs",
+    "target_line": 114
+  },
+  "apply_model_mutation_inner": {
+    "source": "echo-agent-app-core/src/state/app_state.rs",
+    "line": 291,
+    "visibility": "private",
+    "prior_calls": 1,
+    "owner": "ModelConfigService",
+    "method": "apply_model_mutation_inner",
+    "target": "echo-agent-app-core/src/state/model_config_service.rs",
+    "target_line": 167
+  },
+  "shutdown_model_mutations": {
+    "source": "echo-agent-app-core/src/state/app_state.rs",
+    "line": 486,
+    "visibility": "pub",
+    "prior_calls": 1,
+    "owner": "ConfigState",
+    "method": "shutdown_model_mutations",
+    "target": "echo-agent-app-core/src/state/config.rs",
+    "target_line": 530
+  },
+  "with_review_integration": {
+    "source": "echo-agent-app-core/src/state/app_state.rs",
+    "line": 494,
+    "visibility": "pub",
+    "prior_calls": 1,
+    "owner": "AppState",
+    "method": "with_review_integration",
+    "target": "echo-agent-app-core/src/state/app_state.rs",
+    "target_line": 144
+  },
+  "with_prompt_assembly": {
+    "source": "echo-agent-app-core/src/state/app_state.rs",
+    "line": 503,
+    "visibility": "pub",
+    "prior_calls": 1,
+    "owner": "AppState",
+    "method": "with_prompt_assembly",
+    "target": "echo-agent-app-core/src/state/app_state.rs",
+    "target_line": 153
+  },
+  "with_plugin_runtime": {
+    "source": "echo-agent-app-core/src/state/app_state.rs",
+    "line": 516,
+    "visibility": "pub",
+    "prior_calls": 1,
+    "owner": "AppState",
+    "method": "with_plugin_runtime",
+    "target": "echo-agent-app-core/src/state/app_state.rs",
+    "target_line": 166
+  },
+  "with_extension_control": {
+    "source": "echo-agent-app-core/src/state/app_state.rs",
+    "line": 524,
+    "visibility": "pub",
+    "prior_calls": 1,
+    "owner": "AppState",
+    "method": "with_extension_control",
+    "target": "echo-agent-app-core/src/state/app_state.rs",
+    "target_line": 174
+  },
+  "with_config_watcher": {
+    "source": "echo-agent-app-core/src/state/app_state.rs",
+    "line": 532,
+    "visibility": "pub",
+    "prior_calls": 1,
+    "owner": "AppState",
+    "method": "with_config_watcher",
+    "target": "echo-agent-app-core/src/state/app_state.rs",
+    "target_line": 182
+  },
+  "with_command_cell_runtime": {
+    "source": "echo-agent-app-core/src/state/app_state.rs",
+    "line": 540,
+    "visibility": "pub",
+    "prior_calls": 1,
+    "owner": "AppState",
+    "method": "with_command_cell_runtime",
+    "target": "echo-agent-app-core/src/state/app_state.rs",
+    "target_line": 190
+  },
+  "with_workspace_delete_hook": {
+    "source": "echo-agent-app-core/src/state/app_state.rs",
+    "line": 559,
+    "visibility": "pub",
+    "prior_calls": 0,
+    "owner": "AppState",
+    "method": "with_workspace_delete_hook",
+    "target": "echo-agent-app-core/src/state/app_state.rs",
+    "target_line": 209
+  },
+  "shutdown_command_cells": {
+    "source": "echo-agent-app-core/src/state/app_state.rs",
+    "line": 564,
+    "visibility": "pub",
+    "prior_calls": 1,
+    "owner": "TaskRuntimeService",
+    "method": "shutdown_command_cells",
+    "target": "echo-agent-app-core/src/state/task_runtime_service.rs",
+    "target_line": 532
+  },
+  "with_agent_router": {
+    "source": "echo-agent-app-core/src/state/app_state.rs",
+    "line": 571,
+    "visibility": "pub",
+    "prior_calls": 0,
+    "owner": "AppState",
+    "method": "with_agent_router",
+    "target": "echo-agent-app-core/src/state/app_state.rs",
+    "target_line": 214
+  },
+  "with_foreground_turns": {
+    "source": "echo-agent-app-core/src/state/app_state.rs",
+    "line": 581,
+    "visibility": "pub",
+    "prior_calls": 0,
+    "owner": "AppState",
+    "method": "with_foreground_turns",
+    "target": "echo-agent-app-core/src/state/app_state.rs",
+    "target_line": 224
+  },
+  "conversation_store": {
+    "source": "echo-agent-app-core/src/state/app_state.rs",
+    "line": 590,
+    "visibility": "pub",
+    "prior_calls": 0,
+    "owner": "StorageState",
+    "method": "conversation_store",
+    "target": "echo-agent-app-core/src/state/config.rs",
+    "target_line": 590
+  },
+  "archived_conversation_ids": {
+    "source": "echo-agent-app-core/src/state/app_state.rs",
+    "line": 595,
+    "visibility": "pub",
+    "prior_calls": 1,
+    "owner": "ConversationService",
+    "method": "archived_conversation_ids",
+    "target": "echo-agent-app-core/src/state/conversation_service.rs",
+    "target_line": 39
+  },
+  "archived_conversation_ids_for_page": {
+    "source": "echo-agent-app-core/src/state/app_state.rs",
+    "line": 609,
+    "visibility": "pub",
+    "prior_calls": 1,
+    "owner": "ConversationService",
+    "method": "archived_conversation_ids_for_page",
+    "target": "echo-agent-app-core/src/state/conversation_service.rs",
+    "target_line": 54
+  },
+  "update_side_conversation_status": {
+    "source": "echo-agent-app-core/src/state/app_state.rs",
+    "line": 624,
+    "visibility": "private",
+    "prior_calls": 2,
+    "owner": "ConversationService",
+    "method": "update_side_conversation_status",
+    "target": "echo-agent-app-core/src/state/conversation_service.rs",
+    "target_line": 70
+  },
+  "internal_message_ids_for_history_page": {
+    "source": "echo-agent-app-core/src/state/app_state.rs",
+    "line": 673,
+    "visibility": "pub",
+    "prior_calls": 3,
+    "owner": "ConversationService",
+    "method": "internal_message_ids_for_history_page",
+    "target": "echo-agent-app-core/src/state/conversation_service.rs",
+    "target_line": 119
+  },
+  "internal_message_ids_scoped": {
+    "source": "echo-agent-app-core/src/state/app_state.rs",
+    "line": 715,
+    "visibility": "pub",
+    "prior_calls": 8,
+    "owner": "ConversationService",
+    "method": "internal_message_ids_scoped",
+    "target": "echo-agent-app-core/src/state/conversation_service.rs",
+    "target_line": 162
+  },
+  "set_conversation_archived": {
+    "source": "echo-agent-app-core/src/state/app_state.rs",
+    "line": 821,
+    "visibility": "pub",
+    "prior_calls": 1,
+    "owner": "ConversationService",
+    "method": "set_conversation_archived",
+    "target": "echo-agent-app-core/src/state/conversation_service.rs",
+    "target_line": 269
+  },
+  "remove_conversation_archive_marker": {
+    "source": "echo-agent-app-core/src/state/app_state.rs",
+    "line": 840,
+    "visibility": "pub",
+    "prior_calls": 1,
+    "owner": "ConversationService",
+    "method": "remove_conversation_archive_marker",
+    "target": "echo-agent-app-core/src/state/conversation_service.rs",
+    "target_line": 289
+  },
+  "list_side_conversations_scoped": {
+    "source": "echo-agent-app-core/src/state/app_state.rs",
+    "line": 855,
+    "visibility": "pub",
+    "prior_calls": 0,
+    "owner": "ConversationService",
+    "method": "list_side_conversations_scoped",
+    "target": "echo-agent-app-core/src/state/conversation_service.rs",
+    "target_line": 305
+  },
+  "list_side_conversations_for_scoped_parents": {
+    "source": "echo-agent-app-core/src/state/app_state.rs",
+    "line": 876,
+    "visibility": "pub",
+    "prior_calls": 1,
+    "owner": "ConversationService",
+    "method": "list_side_conversations_for_scoped_parents",
+    "target": "echo-agent-app-core/src/state/conversation_service.rs",
+    "target_line": 327
+  },
+  "prepare_side_conversation_model": {
+    "source": "echo-agent-app-core/src/state/app_state.rs",
+    "line": 898,
+    "visibility": "pub",
+    "prior_calls": 3,
+    "owner": "ConversationService",
+    "method": "prepare_side_conversation_model",
+    "target": "echo-agent-app-core/src/state/conversation_service.rs",
+    "target_line": 350
+  },
+  "create_side_conversation_owned": {
+    "source": "echo-agent-app-core/src/state/app_state.rs",
+    "line": 926,
+    "visibility": "pub",
+    "prior_calls": 1,
+    "owner": "ConversationService",
+    "method": "create_side_conversation_owned",
+    "target": "echo-agent-app-core/src/state/conversation_service.rs",
+    "target_line": 379
+  },
+  "prepare_side_conversation_retry": {
+    "source": "echo-agent-app-core/src/state/app_state.rs",
+    "line": 1036,
+    "visibility": "pub",
+    "prior_calls": 1,
+    "owner": "ConversationService",
+    "method": "prepare_side_conversation_retry",
+    "target": "echo-agent-app-core/src/state/conversation_service.rs",
+    "target_line": 490
+  },
+  "begin_side_conversation_gui_turn": {
+    "source": "echo-agent-app-core/src/state/app_state.rs",
+    "line": 1110,
+    "visibility": "pub",
+    "prior_calls": 1,
+    "owner": "ConversationService",
+    "method": "begin_side_conversation_gui_turn",
+    "target": "echo-agent-app-core/src/state/conversation_service.rs",
+    "target_line": 565
+  },
+  "mark_side_conversation_viewed": {
+    "source": "echo-agent-app-core/src/state/app_state.rs",
+    "line": 1172,
+    "visibility": "pub",
+    "prior_calls": 2,
+    "owner": "ConversationService",
+    "method": "mark_side_conversation_viewed",
+    "target": "echo-agent-app-core/src/state/conversation_service.rs",
+    "target_line": 628
+  },
+  "set_side_conversation_launch_error": {
+    "source": "echo-agent-app-core/src/state/app_state.rs",
+    "line": 1183,
+    "visibility": "pub",
+    "prior_calls": 2,
+    "owner": "ConversationService",
+    "method": "set_side_conversation_launch_error",
+    "target": "echo-agent-app-core/src/state/conversation_service.rs",
+    "target_line": 639
+  },
+  "update_side_conversation_model": {
+    "source": "echo-agent-app-core/src/state/app_state.rs",
+    "line": 1202,
+    "visibility": "pub",
+    "prior_calls": 1,
+    "owner": "ConversationService",
+    "method": "update_side_conversation_model",
+    "target": "echo-agent-app-core/src/state/conversation_service.rs",
+    "target_line": 659
+  },
+  "cancel_conversation_turn_scoped": {
+    "source": "echo-agent-app-core/src/state/app_state.rs",
+    "line": 1233,
+    "visibility": "pub",
+    "prior_calls": 0,
+    "owner": "ConversationService",
+    "method": "cancel_conversation_turn_scoped",
+    "target": "echo-agent-app-core/src/state/conversation_service.rs",
+    "target_line": 691
+  },
+  "create_conversation_owned": {
+    "source": "echo-agent-app-core/src/state/app_state.rs",
+    "line": 1244,
+    "visibility": "pub",
+    "prior_calls": 0,
+    "owner": "ConversationService",
+    "method": "create_conversation_owned",
+    "target": "echo-agent-app-core/src/state/conversation_service.rs",
+    "target_line": 702
+  },
+  "ensure_conversation_owned": {
+    "source": "echo-agent-app-core/src/state/app_state.rs",
+    "line": 1259,
+    "visibility": "pub",
+    "prior_calls": 0,
+    "owner": "ConversationService",
+    "method": "ensure_conversation_owned",
+    "target": "echo-agent-app-core/src/state/conversation_service.rs",
+    "target_line": 721
+  },
+  "begin_conversation_turn_owned": {
+    "source": "echo-agent-app-core/src/state/app_state.rs",
+    "line": 1274,
+    "visibility": "pub",
+    "prior_calls": 0,
+    "owner": "ConversationService",
+    "method": "begin_conversation_turn_owned",
+    "target": "echo-agent-app-core/src/state/conversation_service.rs",
+    "target_line": 740
+  },
+  "delete_conversation_owned": {
+    "source": "echo-agent-app-core/src/state/app_state.rs",
+    "line": 1305,
+    "visibility": "pub",
+    "prior_calls": 0,
+    "owner": "ConversationService",
+    "method": "delete_conversation_owned",
+    "target": "echo-agent-app-core/src/state/conversation_service.rs",
+    "target_line": 775
+  },
+  "delete_conversation_scoped": {
+    "source": "echo-agent-app-core/src/state/app_state.rs",
+    "line": 1323,
+    "visibility": "pub",
+    "prior_calls": 2,
+    "owner": "ConversationService",
+    "method": "delete_conversation_scoped",
+    "target": "echo-agent-app-core/src/state/conversation_service.rs",
+    "target_line": 797
+  },
+  "delete_conversation_tree_with_runtime": {
+    "source": "echo-agent-app-core/src/state/app_state.rs",
+    "line": 1343,
+    "visibility": "private",
+    "prior_calls": 5,
+    "owner": "ConversationService",
+    "method": "delete_conversation_tree_with_runtime",
+    "target": "echo-agent-app-core/src/state/conversation_service.rs",
+    "target_line": 818
+  },
+  "delete_degraded_side_relation": {
+    "source": "echo-agent-app-core/src/state/app_state.rs",
+    "line": 1502,
+    "visibility": "private",
+    "prior_calls": 2,
+    "owner": "ConversationService",
+    "method": "delete_degraded_side_relation",
+    "target": "echo-agent-app-core/src/state/conversation_service.rs",
+    "target_line": 977
+  },
+  "cancel_conversation_turn_for_delete": {
+    "source": "echo-agent-app-core/src/state/app_state.rs",
+    "line": 1552,
+    "visibility": "private",
+    "prior_calls": 5,
+    "owner": "ConversationService",
+    "method": "cancel_conversation_turn_for_delete",
+    "target": "echo-agent-app-core/src/state/conversation_service.rs",
+    "target_line": 1027
+  },
+  "delete_conversation_with_identity": {
+    "source": "echo-agent-app-core/src/state/app_state.rs",
+    "line": 1583,
+    "visibility": "private",
+    "prior_calls": 3,
+    "owner": "ConversationService",
+    "method": "delete_conversation_with_identity",
+    "target": "echo-agent-app-core/src/state/conversation_service.rs",
+    "target_line": 1058
+  },
+  "recover_committed_conversation_deletions": {
+    "source": "echo-agent-app-core/src/state/app_state.rs",
+    "line": 1627,
+    "visibility": "pub",
+    "prior_calls": 1,
+    "owner": "ConversationService",
+    "method": "recover_committed_conversation_deletions",
+    "target": "echo-agent-app-core/src/state/conversation_service.rs",
+    "target_line": 1102
+  },
+  "recover_pending_conversation_handoffs": {
+    "source": "echo-agent-app-core/src/state/app_state.rs",
+    "line": 1683,
+    "visibility": "pub",
+    "prior_calls": 1,
+    "owner": "AgentDeliveryService",
+    "method": "recover_pending_conversation_handoffs",
+    "target": "echo-agent-app-core/src/state/agent_delivery.rs",
+    "target_line": 13
+  },
+  "set_pool": {
+    "source": "echo-agent-app-core/src/state/app_state.rs",
+    "line": 1715,
+    "visibility": "pub",
+    "prior_calls": 1,
+    "owner": "AppState",
+    "method": "set_pool",
+    "target": "echo-agent-app-core/src/state/app_state.rs",
+    "target_line": 235
+  },
+  "start_scheduler_with_store": {
+    "source": "echo-agent-app-core/src/state/app_state.rs",
+    "line": 1729,
+    "visibility": "private",
+    "prior_calls": 1,
+    "owner": "SchedulerState",
+    "method": "start",
+    "target": "echo-agent-app-core/src/state/task_runtime_service.rs",
+    "target_line": 541
+  },
+  "shutdown_scheduler": {
+    "source": "echo-agent-app-core/src/state/app_state.rs",
+    "line": 1768,
+    "visibility": "pub",
+    "prior_calls": 1,
+    "owner": "SchedulerState",
+    "method": "shutdown",
+    "target": "echo-agent-app-core/src/state/config.rs",
+    "target_line": 413
+  },
+  "validate_scheduler_workspace_id": {
+    "source": "echo-agent-app-core/src/state/app_state.rs",
+    "line": 1777,
+    "visibility": "pub",
+    "prior_calls": 6,
+    "owner": "WorkspaceAccess",
+    "method": "validate_scheduler_workspace_id",
+    "target": "echo-agent-app-core/src/state/workspace_service.rs",
+    "target_line": 882
+  },
+  "configure_scheduler_notification": {
+    "source": "echo-agent-app-core/src/state/app_state.rs",
+    "line": 1801,
+    "visibility": "pub",
+    "prior_calls": 0,
+    "owner": "ScheduleService",
+    "method": "configure_notification",
+    "target": "echo-agent-app-core/src/scheduler/service.rs",
+    "target_line": 522
+  },
+  "describe_scheduler_notification": {
+    "source": "echo-agent-app-core/src/state/app_state.rs",
+    "line": 1819,
+    "visibility": "pub",
+    "prior_calls": 1,
+    "owner": "SchedulerState",
+    "method": "describe_scheduler_notification",
+    "target": "echo-agent-app-core/src/state/config.rs",
+    "target_line": 471
+  },
+  "register_scheduler_tools": {
+    "source": "echo-agent-app-core/src/state/app_state.rs",
+    "line": 1844,
+    "visibility": "pub",
+    "prior_calls": 1,
+    "owner": "AppState",
+    "method": "register_scheduler_tools",
+    "target": "echo-agent-app-core/src/state/app_state.rs",
+    "target_line": 246
+  },
+  "start_scheduler_and_task_service": {
+    "source": "echo-agent-app-core/src/state/app_state.rs",
+    "line": 1877,
+    "visibility": "pub",
+    "prior_calls": 1,
+    "owner": "AppState",
+    "method": "start_scheduler_and_task_service",
+    "target": "echo-agent-app-core/src/state/app_state.rs",
+    "target_line": 279
+  },
+  "recover_weixin_notifications_after_channel_start": {
+    "source": "echo-agent-app-core/src/state/app_state.rs",
+    "line": 1914,
+    "visibility": "pub",
+    "prior_calls": 1,
+    "owner": "TaskRuntimeService",
+    "method": "recover_weixin_notifications_after_channel_start",
+    "target": "echo-agent-app-core/src/state/task_runtime_service.rs",
+    "target_line": 36
+  },
+  "recover_weixin_notification_scope": {
+    "source": "echo-agent-app-core/src/state/app_state.rs",
+    "line": 1975,
+    "visibility": "private",
+    "prior_calls": 2,
+    "owner": "TaskRuntimeService",
+    "method": "recover_weixin_notification_scope",
+    "target": "echo-agent-app-core/src/state/task_runtime_service.rs",
+    "target_line": 97
+  },
+  "reconcile_hitl_scope": {
+    "source": "echo-agent-app-core/src/state/app_state.rs",
+    "line": 2019,
+    "visibility": "private",
+    "prior_calls": 2,
+    "owner": "TaskRuntimeService",
+    "method": "reconcile_hitl_scope",
+    "target": "echo-agent-app-core/src/state/task_runtime_service.rs",
+    "target_line": 141
+  },
+  "reconcile_task_runs_at_boot": {
+    "source": "echo-agent-app-core/src/state/app_state.rs",
+    "line": 2138,
+    "visibility": "private",
+    "prior_calls": 1,
+    "owner": "TaskRuntimeService",
+    "method": "reconcile_task_runs_at_boot",
+    "target": "echo-agent-app-core/src/state/task_runtime_service.rs",
+    "target_line": 260
+  },
+  "reconcile_workspace_task_scope": {
+    "source": "echo-agent-app-core/src/state/app_state.rs",
+    "line": 2259,
+    "visibility": "private",
+    "prior_calls": 2,
+    "owner": "TaskRuntimeService",
+    "method": "reconcile_workspace_task_scope",
+    "target": "echo-agent-app-core/src/state/task_runtime_service.rs",
+    "target_line": 381
+  },
+  "reconcile_ssh_workspace_after_activation": {
+    "source": "echo-agent-app-core/src/state/app_state.rs",
+    "line": 2326,
+    "visibility": "private",
+    "prior_calls": 2,
+    "owner": "WorkspaceService",
+    "method": "reconcile_ssh_workspace_after_activation",
+    "target": "echo-agent-app-core/src/state/workspace_transition.rs",
+    "target_line": 15
+  },
+  "reconcile_task_run_scope": {
+    "source": "echo-agent-app-core/src/state/app_state.rs",
+    "line": 2363,
+    "visibility": "private",
+    "prior_calls": 2,
+    "owner": "TaskRuntimeService",
+    "method": "reconcile_task_run_scope",
+    "target": "echo-agent-app-core/src/state/task_runtime_service.rs",
+    "target_line": 446
+  },
+  "record_unsettled_task_runs": {
+    "source": "echo-agent-app-core/src/state/app_state.rs",
+    "line": 2397,
+    "visibility": "private",
+    "prior_calls": 1,
+    "owner": "TaskRuntimeService",
+    "method": "record_unsettled_task_runs",
+    "target": "echo-agent-app-core/src/state/task_runtime_service.rs",
+    "target_line": 480
+  },
+  "start_task_service": {
+    "source": "echo-agent-app-core/src/state/app_state.rs",
+    "line": 2456,
+    "visibility": "pub",
+    "prior_calls": 1,
+    "owner": "TaskState",
+    "method": "start",
+    "target": "echo-agent-app-core/src/state/task_runtime_service.rs",
+    "target_line": 582
+  },
+  "get_tool_infos": {
+    "source": "echo-agent-app-core/src/state/app_state.rs",
+    "line": 2500,
+    "visibility": "pub",
+    "prior_calls": 4,
+    "owner": "ToolSettings",
+    "method": "get_tool_infos",
+    "target": "echo-agent-app-core/src/state/tool_settings.rs",
+    "target_line": 20
+  },
+  "tool_control_runtime_for_scope": {
+    "source": "echo-agent-app-core/src/state/app_state.rs",
+    "line": 2539,
+    "visibility": "pub",
+    "prior_calls": 4,
+    "owner": "WorkspaceAccess",
+    "method": "tool_control_runtime_for_scope",
+    "target": "echo-agent-app-core/src/state/workspace_service.rs",
+    "target_line": 99
+  },
+  "set_tool_enabled": {
+    "source": "echo-agent-app-core/src/state/app_state.rs",
+    "line": 2552,
+    "visibility": "pub",
+    "prior_calls": 3,
+    "owner": "ToolSettings",
+    "method": "set_tool_enabled",
+    "target": "echo-agent-app-core/src/state/tool_settings.rs",
+    "target_line": 59
+  },
+  "run_mcp_health_check": {
+    "source": "echo-agent-app-core/src/state/app_state.rs",
+    "line": 2612,
+    "visibility": "pub",
+    "prior_calls": 1,
+    "owner": "ExtensionAccess",
+    "method": "run_mcp_health_check",
+    "target": "echo-agent-app-core/src/state/extension_access.rs",
+    "target_line": 14
+  },
+  "add_audit_entry": {
+    "source": "echo-agent-app-core/src/state/app_state.rs",
+    "line": 2623,
+    "visibility": "pub",
+    "prior_calls": 0,
+    "owner": "HistoryState",
+    "method": "add_audit_entry",
+    "target": "echo-agent-app-core/src/state/config.rs",
+    "target_line": 492
+  },
+  "get_audit_logs": {
+    "source": "echo-agent-app-core/src/state/app_state.rs",
+    "line": 2634,
+    "visibility": "pub",
+    "prior_calls": 1,
+    "owner": "HistoryState",
+    "method": "get_audit_logs",
+    "target": "echo-agent-app-core/src/state/config.rs",
+    "target_line": 503
+  },
+  "get_audit_logs_paged": {
+    "source": "echo-agent-app-core/src/state/app_state.rs",
+    "line": 2639,
+    "visibility": "pub",
+    "prior_calls": 1,
+    "owner": "HistoryState",
+    "method": "get_audit_logs_paged",
+    "target": "echo-agent-app-core/src/state/config.rs",
+    "target_line": 508
+  },
+  "audit_log_count": {
+    "source": "echo-agent-app-core/src/state/app_state.rs",
+    "line": 2645,
+    "visibility": "pub",
+    "prior_calls": 1,
+    "owner": "HistoryState",
+    "method": "audit_log_count",
+    "target": "echo-agent-app-core/src/state/config.rs",
+    "target_line": 514
+  },
+  "clear_audit_entries": {
+    "source": "echo-agent-app-core/src/state/app_state.rs",
+    "line": 2650,
+    "visibility": "pub",
+    "prior_calls": 1,
+    "owner": "HistoryState",
+    "method": "clear_audit_entries",
+    "target": "echo-agent-app-core/src/state/config.rs",
+    "target_line": 519
+  },
+  "create_workspace_owned": {
+    "source": "echo-agent-app-core/src/state/app_state.rs",
+    "line": 2662,
+    "visibility": "pub",
+    "prior_calls": 2,
+    "owner": "WorkspaceService",
+    "method": "create_workspace_owned",
+    "target": "echo-agent-app-core/src/state/workspace_transition.rs",
+    "target_line": 68
+  },
+  "create_project_workspace_owned": {
+    "source": "echo-agent-app-core/src/state/app_state.rs",
+    "line": 2685,
+    "visibility": "pub",
+    "prior_calls": 3,
+    "owner": "WorkspaceService",
+    "method": "create_project_workspace_owned",
+    "target": "echo-agent-app-core/src/state/workspace_transition.rs",
+    "target_line": 91
+  },
+  "create_workspace_inner": {
+    "source": "echo-agent-app-core/src/state/app_state.rs",
+    "line": 2705,
+    "visibility": "private",
+    "prior_calls": 1,
+    "owner": "WorkspaceService",
+    "method": "create_workspace_inner",
+    "target": "echo-agent-app-core/src/state/workspace_transition.rs",
+    "target_line": 111
+  },
+  "link_workspace_project_owned": {
+    "source": "echo-agent-app-core/src/state/app_state.rs",
+    "line": 2839,
+    "visibility": "pub",
+    "prior_calls": 1,
+    "owner": "WorkspaceService",
+    "method": "link_workspace_project_owned",
+    "target": "echo-agent-app-core/src/state/workspace_transition.rs",
+    "target_line": 247
+  },
+  "link_current_workspace_project_owned": {
+    "source": "echo-agent-app-core/src/state/app_state.rs",
+    "line": 2856,
+    "visibility": "pub",
+    "prior_calls": 0,
+    "owner": "WorkspaceService",
+    "method": "link_current_workspace_project_owned",
+    "target": "echo-agent-app-core/src/state/workspace_transition.rs",
+    "target_line": 264
+  },
+  "link_workspace_project_inner": {
+    "source": "echo-agent-app-core/src/state/app_state.rs",
+    "line": 2872,
+    "visibility": "private",
+    "prior_calls": 1,
+    "owner": "WorkspaceService",
+    "method": "link_workspace_project_inner",
+    "target": "echo-agent-app-core/src/state/workspace_transition.rs",
+    "target_line": 280
+  },
+  "current_workspace": {
+    "source": "echo-agent-app-core/src/state/app_state.rs",
+    "line": 3001,
+    "visibility": "pub",
+    "prior_calls": 2,
+    "owner": "WorkspaceAccess",
+    "method": "current_workspace",
+    "target": "echo-agent-app-core/src/state/workspace_service.rs",
+    "target_line": 138
+  },
+  "project_resources_for_workspace": {
+    "source": "echo-agent-app-core/src/state/app_state.rs",
+    "line": 3007,
+    "visibility": "pub",
+    "prior_calls": 3,
+    "owner": "WorkspaceAccess",
+    "method": "project_resources_for_workspace",
+    "target": "echo-agent-app-core/src/state/workspace_service.rs",
+    "target_line": 148
+  },
+  "current_execution_scope": {
+    "source": "echo-agent-app-core/src/state/app_state.rs",
+    "line": 3019,
+    "visibility": "pub",
+    "prior_calls": 0,
+    "owner": "WorkspaceAccess",
+    "method": "current_execution_scope",
+    "target": "echo-agent-app-core/src/state/workspace_service.rs",
+    "target_line": 183
+  },
+  "ensure_workspace_idle_for_delete": {
+    "source": "echo-agent-app-core/src/state/app_state.rs",
+    "line": 3025,
+    "visibility": "pub",
+    "prior_calls": 0,
+    "owner": "WorkspaceAccess",
+    "method": "ensure_workspace_idle_for_delete",
+    "target": "echo-agent-app-core/src/state/workspace_service.rs",
+    "target_line": 906
+  },
+  "ensure_workspace_idle_for_delete_inner": {
+    "source": "echo-agent-app-core/src/state/app_state.rs",
+    "line": 3034,
+    "visibility": "private",
+    "prior_calls": 3,
+    "owner": "WorkspaceAccess",
+    "method": "ensure_workspace_idle_for_delete_inner",
+    "target": "echo-agent-app-core/src/state/workspace_service.rs",
+    "target_line": 915
+  },
+  "delete_workspace_owned": {
+    "source": "echo-agent-app-core/src/state/app_state.rs",
+    "line": 3074,
+    "visibility": "pub",
+    "prior_calls": 1,
+    "owner": "WorkspaceService",
+    "method": "delete_workspace_owned",
+    "target": "echo-agent-app-core/src/state/workspace_transition.rs",
+    "target_line": 418
+  },
+  "delete_workspace_inner": {
+    "source": "echo-agent-app-core/src/state/app_state.rs",
+    "line": 3089,
+    "visibility": "private",
+    "prior_calls": 1,
+    "owner": "WorkspaceService",
+    "method": "delete_workspace_inner",
+    "target": "echo-agent-app-core/src/state/workspace_transition.rs",
+    "target_line": 433
+  },
+  "apply_permission_mode_to_agents": {
+    "source": "echo-agent-app-core/src/state/app_state.rs",
+    "line": 3152,
+    "visibility": "pub",
+    "prior_calls": 1,
+    "owner": "WorkspaceAccess",
+    "method": "apply_permission_mode_to_agents",
+    "target": "echo-agent-app-core/src/state/workspace_service.rs",
+    "target_line": 952
+  },
+  "apply_system_prompt_to_agents": {
+    "source": "echo-agent-app-core/src/state/app_state.rs",
+    "line": 3170,
+    "visibility": "pub",
+    "prior_calls": 2,
+    "owner": "WorkspaceAccess",
+    "method": "apply_system_prompt_to_agents",
+    "target": "echo-agent-app-core/src/state/workspace_service.rs",
+    "target_line": 970
+  },
+  "discover_agent_endpoints": {
+    "source": "echo-agent-app-core/src/state/app_state.rs",
+    "line": 3200,
+    "visibility": "pub",
+    "prior_calls": 2,
+    "owner": "AgentDirectory",
+    "method": "discover_agent_endpoints",
+    "target": "echo-agent-app-core/src/state/agent_directory.rs",
+    "target_line": 19
+  },
+  "discover_workspace_agent_endpoints": {
+    "source": "echo-agent-app-core/src/state/app_state.rs",
+    "line": 3232,
+    "visibility": "private",
+    "prior_calls": 2,
+    "owner": "AgentDirectory",
+    "method": "discover_workspace_agent_endpoints",
+    "target": "echo-agent-app-core/src/state/agent_directory.rs",
+    "target_line": 53
+  },
+  "current_agent_address": {
+    "source": "echo-agent-app-core/src/state/app_state.rs",
+    "line": 3274,
+    "visibility": "pub",
+    "prior_calls": 1,
+    "owner": "AgentDirectory",
+    "method": "current_agent_address",
+    "target": "echo-agent-app-core/src/state/agent_directory.rs",
+    "target_line": 96
+  },
+  "agent_delivery_records": {
+    "source": "echo-agent-app-core/src/state/app_state.rs",
+    "line": 3300,
+    "visibility": "pub",
+    "prior_calls": 2,
+    "owner": "AgentDirectory",
+    "method": "agent_delivery_records",
+    "target": "echo-agent-app-core/src/state/agent_directory.rs",
+    "target_line": 123
+  },
+  "list_agent_groups": {
+    "source": "echo-agent-app-core/src/state/app_state.rs",
+    "line": 3308,
+    "visibility": "pub",
+    "prior_calls": 1,
+    "owner": "AgentDirectory",
+    "method": "list_agent_groups",
+    "target": "echo-agent-app-core/src/state/agent_directory.rs",
+    "target_line": 131
+  },
+  "create_agent_group": {
+    "source": "echo-agent-app-core/src/state/app_state.rs",
+    "line": 3314,
+    "visibility": "pub",
+    "prior_calls": 1,
+    "owner": "AgentDirectory",
+    "method": "create_agent_group",
+    "target": "echo-agent-app-core/src/state/agent_directory.rs",
+    "target_line": 137
+  },
+  "update_agent_group": {
+    "source": "echo-agent-app-core/src/state/app_state.rs",
+    "line": 3328,
+    "visibility": "pub",
+    "prior_calls": 1,
+    "owner": "AgentDirectory",
+    "method": "update_agent_group",
+    "target": "echo-agent-app-core/src/state/agent_directory.rs",
+    "target_line": 151
+  },
+  "delete_agent_group": {
+    "source": "echo-agent-app-core/src/state/app_state.rs",
+    "line": 3343,
+    "visibility": "pub",
+    "prior_calls": 1,
+    "owner": "AgentDirectory",
+    "method": "delete_agent_group",
+    "target": "echo-agent-app-core/src/state/agent_directory.rs",
+    "target_line": 166
+  },
+  "validate_agent_group_addresses": {
+    "source": "echo-agent-app-core/src/state/app_state.rs",
+    "line": 3350,
+    "visibility": "private",
+    "prior_calls": 2,
+    "owner": "AgentDirectory",
+    "method": "validate_agent_group_addresses",
+    "target": "echo-agent-app-core/src/state/agent_directory.rs",
+    "target_line": 173
+  },
+  "send_agent_message_owned": {
+    "source": "echo-agent-app-core/src/state/app_state.rs",
+    "line": 3366,
+    "visibility": "pub",
+    "prior_calls": 7,
+    "owner": "AgentDeliveryService",
+    "method": "send_agent_message_owned",
+    "target": "echo-agent-app-core/src/state/agent_delivery.rs",
+    "target_line": 52
+  },
+  "register_agent_control_tools": {
+    "source": "echo-agent-app-core/src/state/app_state.rs",
+    "line": 3388,
+    "visibility": "pub",
+    "prior_calls": 0,
+    "owner": "state::agent_control",
+    "method": "install_agent_control_tools_for_app",
+    "target": "echo-agent-app-core/src/state/agent_control.rs",
+    "target_line": 33
+  },
+  "validate_agent_address": {
+    "source": "echo-agent-app-core/src/state/app_state.rs",
+    "line": 3392,
+    "visibility": "private",
+    "prior_calls": 5,
+    "owner": "AgentDirectory",
+    "method": "validate_agent_address",
+    "target": "echo-agent-app-core/src/state/agent_directory.rs",
+    "target_line": 185
+  },
+  "chat_runtime_for_agent": {
+    "source": "echo-agent-app-core/src/state/app_state.rs",
+    "line": 3414,
+    "visibility": "private",
+    "prior_calls": 4,
+    "owner": "WorkspaceAccess",
+    "method": "chat_runtime_for_agent",
+    "target": "echo-agent-app-core/src/state/workspace_service.rs",
+    "target_line": 193
+  },
+  "chat_runtime_for_scope": {
+    "source": "echo-agent-app-core/src/state/app_state.rs",
+    "line": 3427,
+    "visibility": "pub",
+    "prior_calls": 47,
+    "owner": "WorkspaceAccess",
+    "method": "chat_runtime_for_scope",
+    "target": "echo-agent-app-core/src/state/workspace_service.rs",
+    "target_line": 206
+  },
+  "conversation_control_for_scope": {
+    "source": "echo-agent-app-core/src/state/app_state.rs",
+    "line": 3436,
+    "visibility": "private",
+    "prior_calls": 2,
+    "owner": "WorkspaceAccess",
+    "method": "conversation_control_for_scope",
+    "target": "echo-agent-app-core/src/state/workspace_service.rs",
+    "target_line": 217
+  },
+  "current_conversation_control": {
+    "source": "echo-agent-app-core/src/state/app_state.rs",
+    "line": 3445,
+    "visibility": "private",
+    "prior_calls": 1,
+    "owner": "WorkspaceAccess",
+    "method": "current_conversation_control",
+    "target": "echo-agent-app-core/src/state/workspace_service.rs",
+    "target_line": 254
+  },
+  "channel_chat_events_for_generation": {
+    "source": "echo-agent-app-core/src/state/app_state.rs",
+    "line": 3455,
+    "visibility": "pub(crate)",
+    "prior_calls": 1,
+    "owner": "WorkspaceAccess",
+    "method": "channel_chat_events_for_generation",
+    "target": "echo-agent-app-core/src/state/workspace_service.rs",
+    "target_line": 281
+  },
+  "channel_control_for_generation": {
+    "source": "echo-agent-app-core/src/state/app_state.rs",
+    "line": 3468,
+    "visibility": "pub(crate)",
+    "prior_calls": 11,
+    "owner": "WorkspaceAccess",
+    "method": "channel_control_for_generation",
+    "target": "echo-agent-app-core/src/state/workspace_service.rs",
+    "target_line": 369
+  },
+  "workspace_control_for_scope": {
+    "source": "echo-agent-app-core/src/state/app_state.rs",
+    "line": 3481,
+    "visibility": "pub",
+    "prior_calls": 10,
+    "owner": "WorkspaceAccess",
+    "method": "workspace_control_for_scope",
+    "target": "echo-agent-app-core/src/state/workspace_service.rs",
+    "target_line": 410
+  },
+  "workspace_control_for_generation": {
+    "source": "echo-agent-app-core/src/state/app_state.rs",
+    "line": 3493,
+    "visibility": "pub",
+    "prior_calls": 39,
+    "owner": "WorkspaceAccess",
+    "method": "workspace_control_for_generation",
+    "target": "echo-agent-app-core/src/state/workspace_service.rs",
+    "target_line": 443
+  },
+  "product_data_for_scope": {
+    "source": "echo-agent-app-core/src/state/app_state.rs",
+    "line": 3505,
+    "visibility": "pub",
+    "prior_calls": 1,
+    "owner": "WorkspaceAccess",
+    "method": "product_data_for_scope",
+    "target": "echo-agent-app-core/src/state/workspace_service.rs",
+    "target_line": 457
+  },
+  "current_product_data": {
+    "source": "echo-agent-app-core/src/state/app_state.rs",
+    "line": 3518,
+    "visibility": "pub",
+    "prior_calls": 1,
+    "owner": "WorkspaceAccess",
+    "method": "current_product_data",
+    "target": "echo-agent-app-core/src/state/workspace_service.rs",
+    "target_line": 504
+  },
+  "product_data_for_runtime": {
+    "source": "echo-agent-app-core/src/state/app_state.rs",
+    "line": 3524,
+    "visibility": "pub",
+    "prior_calls": 4,
+    "owner": "WorkspaceAccess",
+    "method": "product_data_for_runtime",
+    "target": "echo-agent-app-core/src/state/workspace_service.rs",
+    "target_line": 546
+  },
+  "global_chat_runtime": {
+    "source": "echo-agent-app-core/src/state/app_state.rs",
+    "line": 3533,
+    "visibility": "pub(crate)",
+    "prior_calls": 14,
+    "owner": "WorkspaceAccess",
+    "method": "global_chat_runtime",
+    "target": "echo-agent-app-core/src/state/workspace_service.rs",
+    "target_line": 596
+  },
+  "kick_agent_delivery": {
+    "source": "echo-agent-app-core/src/state/app_state.rs",
+    "line": 3537,
+    "visibility": "private",
+    "prior_calls": 5,
+    "owner": "AgentDeliveryService",
+    "method": "kick_agent_delivery",
+    "target": "echo-agent-app-core/src/state/agent_delivery.rs",
+    "target_line": 72
+  },
+  "drain_agent_target": {
+    "source": "echo-agent-app-core/src/state/app_state.rs",
+    "line": 3577,
+    "visibility": "private",
+    "prior_calls": 1,
+    "owner": "AgentDeliveryService",
+    "method": "drain_agent_target",
+    "target": "echo-agent-app-core/src/state/agent_delivery.rs",
+    "target_line": 113
+  },
+  "reconcile_agent_delivery_in_flight": {
+    "source": "echo-agent-app-core/src/state/app_state.rs",
+    "line": 3706,
+    "visibility": "private",
+    "prior_calls": 1,
+    "owner": "AgentDeliveryService",
+    "method": "reconcile_agent_delivery_in_flight",
+    "target": "echo-agent-app-core/src/state/agent_delivery.rs",
+    "target_line": 250
+  },
+  "reconcile_owner_lost_transcript": {
+    "source": "echo-agent-app-core/src/state/app_state.rs",
+    "line": 3832,
+    "visibility": "private",
+    "prior_calls": 1,
+    "owner": "AgentDeliveryService",
+    "method": "reconcile_owner_lost_transcript",
+    "target": "echo-agent-app-core/src/state/agent_delivery.rs",
+    "target_line": 381
+  },
+  "reconcile_in_flight_visibility": {
+    "source": "echo-agent-app-core/src/state/app_state.rs",
+    "line": 3877,
+    "visibility": "private",
+    "prior_calls": 3,
+    "owner": "AgentDeliveryService",
+    "method": "reconcile_in_flight_visibility",
+    "target": "echo-agent-app-core/src/state/agent_delivery.rs",
+    "target_line": 430
+  },
+  "deliver_agent_message_live": {
+    "source": "echo-agent-app-core/src/state/app_state.rs",
+    "line": 3908,
+    "visibility": "private",
+    "prior_calls": 1,
+    "owner": "AgentDeliveryService",
+    "method": "deliver_agent_message_live",
+    "target": "echo-agent-app-core/src/state/agent_delivery.rs",
+    "target_line": 465
+  },
+  "bind_user_input_target": {
+    "source": "echo-agent-app-core/src/state/app_state.rs",
+    "line": 4127,
+    "visibility": "pub(crate)",
+    "prior_calls": 3,
+    "owner": "ConversationService",
+    "method": "bind_user_input_target",
+    "target": "echo-agent-app-core/src/state/conversation_service.rs",
+    "target_line": 1163
+  },
+  "bind_initial_user_input": {
+    "source": "echo-agent-app-core/src/state/app_state.rs",
+    "line": 4181,
+    "visibility": "pub",
+    "prior_calls": 1,
+    "owner": "ConversationService",
+    "method": "bind_initial_user_input",
+    "target": "echo-agent-app-core/src/state/conversation_service.rs",
+    "target_line": 1217
+  },
+  "accept_user_input_for_active_turn": {
+    "source": "echo-agent-app-core/src/state/app_state.rs",
+    "line": 4219,
+    "visibility": "pub",
+    "prior_calls": 1,
+    "owner": "ConversationService",
+    "method": "accept_user_input_for_active_turn",
+    "target": "echo-agent-app-core/src/state/conversation_service.rs",
+    "target_line": 1255
+  },
+  "steer_user_input_for_active_turn": {
+    "source": "echo-agent-app-core/src/state/app_state.rs",
+    "line": 4268,
+    "visibility": "pub",
+    "prior_calls": 3,
+    "owner": "ConversationService",
+    "method": "steer_user_input_for_active_turn",
+    "target": "echo-agent-app-core/src/state/conversation_service.rs",
+    "target_line": 1305
+  },
+  "record_user_steer_for_active_turn": {
+    "source": "echo-agent-app-core/src/state/app_state.rs",
+    "line": 4307,
+    "visibility": "pub",
+    "prior_calls": 4,
+    "owner": "ConversationService",
+    "method": "record_user_steer_for_active_turn",
+    "target": "echo-agent-app-core/src/state/conversation_service.rs",
+    "target_line": 1344
+  },
+  "retain_cold_delivery_execution": {
+    "source": "echo-agent-app-core/src/state/app_state.rs",
+    "line": 4347,
+    "visibility": "private",
+    "prior_calls": 1,
+    "owner": "AgentDeliveryService",
+    "method": "retain_cold_delivery_execution",
+    "target": "echo-agent-app-core/src/state/agent_delivery.rs",
+    "target_line": 709
+  },
+  "deliver_agent_message_cold": {
+    "source": "echo-agent-app-core/src/state/app_state.rs",
+    "line": 4358,
+    "visibility": "private",
+    "prior_calls": 1,
+    "owner": "AgentDeliveryService",
+    "method": "deliver_agent_message_cold",
+    "target": "echo-agent-app-core/src/state/agent_delivery.rs",
+    "target_line": 720
+  },
+  "settle_internal_delivery_visibility": {
+    "source": "echo-agent-app-core/src/state/app_state.rs",
+    "line": 4835,
+    "visibility": "private",
+    "prior_calls": 6,
+    "owner": "AgentDeliveryService",
+    "method": "settle_internal_delivery_visibility",
+    "target": "echo-agent-app-core/src/state/agent_delivery.rs",
+    "target_line": 1213
+  },
+  "agent_delivery_involves_side_conversation": {
+    "source": "echo-agent-app-core/src/state/app_state.rs",
+    "line": 4909,
+    "visibility": "private",
+    "prior_calls": 2,
+    "owner": "AgentDeliveryService",
+    "method": "agent_delivery_involves_side_conversation",
+    "target": "echo-agent-app-core/src/state/agent_delivery.rs",
+    "target_line": 1287
+  },
+  "queue_agent_delivery_reply": {
+    "source": "echo-agent-app-core/src/state/app_state.rs",
+    "line": 4934,
+    "visibility": "private",
+    "prior_calls": 1,
+    "owner": "AgentDeliveryService",
+    "method": "queue_agent_delivery_reply",
+    "target": "echo-agent-app-core/src/state/agent_delivery.rs",
+    "target_line": 1313
+  },
+  "shutdown_agent_deliveries": {
+    "source": "echo-agent-app-core/src/state/app_state.rs",
+    "line": 4971,
+    "visibility": "pub",
+    "prior_calls": 1,
+    "owner": "AppState",
+    "method": "shutdown_agent_deliveries",
+    "target": "echo-agent-app-core/src/state/app_state.rs",
+    "target_line": 327
+  },
+  "begin_analysis_run_shutdown": {
+    "source": "echo-agent-app-core/src/state/app_state.rs",
+    "line": 4975,
+    "visibility": "pub",
+    "prior_calls": 1,
+    "owner": "AppState",
+    "method": "begin_analysis_run_shutdown",
+    "target": "echo-agent-app-core/src/state/app_state.rs",
+    "target_line": 331
+  },
+  "join_analysis_run_shutdown": {
+    "source": "echo-agent-app-core/src/state/app_state.rs",
+    "line": 4979,
+    "visibility": "pub",
+    "prior_calls": 1,
+    "owner": "AppState",
+    "method": "join_analysis_run_shutdown",
+    "target": "echo-agent-app-core/src/state/app_state.rs",
+    "target_line": 335
+  },
+  "broadcast_application_shutdown": {
+    "source": "echo-agent-app-core/src/state/app_state.rs",
+    "line": 4988,
+    "visibility": "pub",
+    "prior_calls": 1,
+    "owner": "AppState",
+    "method": "broadcast_application_shutdown",
+    "target": "echo-agent-app-core/src/state/app_state.rs",
+    "target_line": 344
+  },
+  "close_agent_delivery_admission": {
+    "source": "echo-agent-app-core/src/state/app_state.rs",
+    "line": 5042,
+    "visibility": "pub",
+    "prior_calls": 1,
+    "owner": "AppState",
+    "method": "close_agent_delivery_admission",
+    "target": "echo-agent-app-core/src/state/app_state.rs",
+    "target_line": 398
+  },
+  "recover_agent_deliveries": {
+    "source": "echo-agent-app-core/src/state/app_state.rs",
+    "line": 5051,
+    "visibility": "pub",
+    "prior_calls": 1,
+    "owner": "AgentDeliveryService",
+    "method": "recover_agent_deliveries",
+    "target": "echo-agent-app-core/src/state/agent_delivery.rs",
+    "target_line": 1353
+  },
+  "recover_agent_endpoint_deliveries": {
+    "source": "echo-agent-app-core/src/state/app_state.rs",
+    "line": 5058,
+    "visibility": "private",
+    "prior_calls": 2,
+    "owner": "AgentDeliveryService",
+    "method": "recover_agent_endpoint_deliveries",
+    "target": "echo-agent-app-core/src/state/agent_delivery.rs",
+    "target_line": 1362
+  },
+  "replace_mcp_config_owned": {
+    "source": "echo-agent-app-core/src/state/app_state.rs",
+    "line": 5081,
+    "visibility": "pub(crate)",
+    "prior_calls": 1,
+    "owner": "PluginState",
+    "method": "replace_mcp_config_owned",
+    "target": "echo-agent-app-core/src/state/config.rs",
+    "target_line": 539
+  },
+  "upsert_mcp_server_owned": {
+    "source": "echo-agent-app-core/src/state/app_state.rs",
+    "line": 5092,
+    "visibility": "pub(crate)",
+    "prior_calls": 1,
+    "owner": "PluginState",
+    "method": "upsert_mcp_server_owned",
+    "target": "echo-agent-app-core/src/state/config.rs",
+    "target_line": 549
+  },
+  "set_mcp_server_enabled_owned": {
+    "source": "echo-agent-app-core/src/state/app_state.rs",
+    "line": 5104,
+    "visibility": "pub(crate)",
+    "prior_calls": 2,
+    "owner": "PluginState",
+    "method": "set_mcp_server_enabled_owned",
+    "target": "echo-agent-app-core/src/state/config.rs",
+    "target_line": 560
+  },
+  "remove_mcp_server_owned": {
+    "source": "echo-agent-app-core/src/state/app_state.rs",
+    "line": 5116,
+    "visibility": "pub(crate)",
+    "prior_calls": 1,
+    "owner": "PluginState",
+    "method": "remove_mcp_server_owned",
+    "target": "echo-agent-app-core/src/state/config.rs",
+    "target_line": 571
+  },
+  "current_chat_runtime": {
+    "source": "echo-agent-app-core/src/state/app_state.rs",
+    "line": 5128,
+    "visibility": "pub",
+    "prior_calls": 0,
+    "owner": "WorkspaceAccess",
+    "method": "current_chat_runtime",
+    "target": "echo-agent-app-core/src/state/workspace_service.rs",
+    "target_line": 679
+  },
+  "current_control_runtime": {
+    "source": "echo-agent-app-core/src/state/app_state.rs",
+    "line": 5137,
+    "visibility": "pub",
+    "prior_calls": 3,
+    "owner": "WorkspaceAccess",
+    "method": "current_control_runtime",
+    "target": "echo-agent-app-core/src/state/workspace_service.rs",
+    "target_line": 689
+  },
+  "current_extension_control": {
+    "source": "echo-agent-app-core/src/state/app_state.rs",
+    "line": 5142,
+    "visibility": "pub",
+    "prior_calls": 1,
+    "owner": "ExtensionAccess",
+    "method": "current_extension_control",
+    "target": "echo-agent-app-core/src/state/extension_access.rs",
+    "target_line": 26
+  },
+  "extension_control_for_runtime": {
+    "source": "echo-agent-app-core/src/state/app_state.rs",
+    "line": 5235,
+    "visibility": "pub",
+    "prior_calls": 2,
+    "owner": "ExtensionAccess",
+    "method": "extension_control_for_runtime",
+    "target": "echo-agent-app-core/src/state/extension_access.rs",
+    "target_line": 123
+  },
+  "extension_runtime_targets": {
+    "source": "echo-agent-app-core/src/state/app_state.rs",
+    "line": 5303,
+    "visibility": "pub",
+    "prior_calls": 11,
+    "owner": "ExtensionAccess",
+    "method": "extension_runtime_targets",
+    "target": "echo-agent-app-core/src/state/extension_access.rs",
+    "target_line": 193
+  },
+  "extract_structured_for_scope": {
+    "source": "echo-agent-app-core/src/state/app_state.rs",
+    "line": 5359,
+    "visibility": "pub",
+    "prior_calls": 2,
+    "owner": "ConversationService",
+    "method": "extract_structured_for_scope",
+    "target": "echo-agent-app-core/src/state/conversation_service.rs",
+    "target_line": 1387
+  },
+  "execute_structured_extraction_command_for_scope": {
+    "source": "echo-agent-app-core/src/state/app_state.rs",
+    "line": 5424,
+    "visibility": "pub",
+    "prior_calls": 0,
+    "owner": "ConversationService",
+    "method": "execute_structured_extraction_command_for_scope",
+    "target": "echo-agent-app-core/src/state/conversation_service.rs",
+    "target_line": 1453
+  },
+  "current_chat_runtime_inner": {
+    "source": "echo-agent-app-core/src/state/app_state.rs",
+    "line": 5453,
+    "visibility": "private",
+    "prior_calls": 9,
+    "owner": "WorkspaceAccess",
+    "method": "current_chat_runtime_inner",
+    "target": "echo-agent-app-core/src/state/workspace_service.rs",
+    "target_line": 710
+  },
+  "begin_scoped_chat_turn_owned": {
+    "source": "echo-agent-app-core/src/state/app_state.rs",
+    "line": 5458,
+    "visibility": "pub",
+    "prior_calls": 0,
+    "owner": "ConversationService",
+    "method": "begin_scoped_chat_turn_owned",
+    "target": "echo-agent-app-core/src/state/conversation_service.rs",
+    "target_line": 1483
+  },
+  "switch_workspace_registered": {
+    "source": "echo-agent-app-core/src/state/app_state.rs",
+    "line": 5503,
+    "visibility": "pub",
+    "prior_calls": 0,
+    "owner": "WorkspaceService",
+    "method": "switch_workspace_registered",
+    "target": "echo-agent-app-core/src/state/workspace_transition.rs",
+    "target_line": 520
+  },
+  "switch_workspace_registered_with_connection": {
+    "source": "echo-agent-app-core/src/state/app_state.rs",
+    "line": 5511,
+    "visibility": "pub",
+    "prior_calls": 2,
+    "owner": "WorkspaceService",
+    "method": "switch_workspace_registered_with_connection",
+    "target": "echo-agent-app-core/src/state/workspace_transition.rs",
+    "target_line": 528
+  },
+  "reconnect_workspace_project_owned": {
+    "source": "echo-agent-app-core/src/state/app_state.rs",
+    "line": 5533,
+    "visibility": "pub",
+    "prior_calls": 1,
+    "owner": "WorkspaceService",
+    "method": "reconnect_workspace_project_owned",
+    "target": "echo-agent-app-core/src/state/workspace_transition.rs",
+    "target_line": 550
+  },
+  "reconnect_workspace_project_inner": {
+    "source": "echo-agent-app-core/src/state/app_state.rs",
+    "line": 5552,
+    "visibility": "private",
+    "prior_calls": 2,
+    "owner": "WorkspaceService",
+    "method": "reconnect_workspace_project_inner",
+    "target": "echo-agent-app-core/src/state/workspace_transition.rs",
+    "target_line": 569
+  },
+  "reconnect_workspace_project_with_verifier": {
+    "source": "echo-agent-app-core/src/state/app_state.rs",
+    "line": 5571,
+    "visibility": "private",
+    "prior_calls": 1,
+    "owner": "WorkspaceService",
+    "method": "reconnect_workspace_project_with_verifier",
+    "target": "echo-agent-app-core/src/state/workspace_transition.rs",
+    "target_line": 588
+  },
+  "exit_workspace": {
+    "source": "echo-agent-app-core/src/state/app_state.rs",
+    "line": 5663,
+    "visibility": "pub",
+    "prior_calls": 1,
+    "owner": "WorkspaceService",
+    "method": "exit_workspace",
+    "target": "echo-agent-app-core/src/state/workspace_transition.rs",
+    "target_line": 683
+  },
+  "run_owned_workspace_transition": {
+    "source": "echo-agent-app-core/src/state/app_state.rs",
+    "line": 5724,
+    "visibility": "private",
+    "prior_calls": 8,
+    "owner": "WorkspaceService",
+    "method": "run_owned_workspace_transition",
+    "target": "echo-agent-app-core/src/state/workspace_transition.rs",
+    "target_line": 693
+  },
+  "reconcile_extension_skills_after_workspace_load": {
+    "source": "echo-agent-app-core/src/state/app_state.rs",
+    "line": 5898,
+    "visibility": "private",
+    "prior_calls": 1,
+    "owner": "WorkspaceService",
+    "method": "reconcile_extension_skills_after_workspace_load",
+    "target": "echo-agent-app-core/src/state/workspace_transition.rs",
+    "target_line": 881
+  },
+  "begin_workspace_transition_marker": {
+    "source": "echo-agent-app-core/src/state/app_state.rs",
+    "line": 5962,
+    "visibility": "private",
+    "prior_calls": 1,
+    "owner": "WorkspaceState",
+    "method": "begin_workspace_transition_marker",
+    "target": "echo-agent-app-core/src/state/workspace.rs",
+    "target_line": 1204
+  },
+  "join_workspace_transition": {
+    "source": "echo-agent-app-core/src/state/app_state.rs",
+    "line": 5986,
+    "visibility": "pub(crate)",
+    "prior_calls": 2,
+    "owner": "WorkspaceState",
+    "method": "join_workspace_transition",
+    "target": "echo-agent-app-core/src/state/workspace.rs",
+    "target_line": 1229
+  },
+  "shutdown_workspace_runtimes": {
+    "source": "echo-agent-app-core/src/state/app_state.rs",
+    "line": 5997,
+    "visibility": "pub(crate)",
+    "prior_calls": 2,
+    "owner": "WorkspaceState",
+    "method": "shutdown_workspace_runtimes",
+    "target": "echo-agent-app-core/src/state/workspace.rs",
+    "target_line": 1240
+  },
+  "shutdown_workspace_transition": {
+    "source": "echo-agent-app-core/src/state/app_state.rs",
+    "line": 6017,
+    "visibility": "pub",
+    "prior_calls": 0,
+    "owner": "WorkspaceState",
+    "method": "shutdown_workspace_transition",
+    "target": "echo-agent-app-core/src/state/workspace.rs",
+    "target_line": 1260
+  },
+  "switch_registered_workspace_inner": {
+    "source": "echo-agent-app-core/src/state/app_state.rs",
+    "line": 6053,
+    "visibility": "private",
+    "prior_calls": 1,
+    "owner": "WorkspaceService",
+    "method": "switch_registered_workspace_inner",
+    "target": "echo-agent-app-core/src/state/workspace_transition.rs",
+    "target_line": 971
+  },
+  "switch_workspace_inner_locked": {
+    "source": "echo-agent-app-core/src/state/app_state.rs",
+    "line": 6075,
+    "visibility": "private",
+    "prior_calls": 3,
+    "owner": "WorkspaceService",
+    "method": "switch_workspace_inner_locked",
+    "target": "echo-agent-app-core/src/state/workspace_transition.rs",
+    "target_line": 994
+  },
+  "exit_workspace_inner": {
+    "source": "echo-agent-app-core/src/state/app_state.rs",
+    "line": 6165,
+    "visibility": "private",
+    "prior_calls": 1,
+    "owner": "WorkspaceService",
+    "method": "exit_workspace_inner",
+    "target": "echo-agent-app-core/src/state/workspace_transition.rs",
+    "target_line": 1086
+  },
+  "exit_workspace_inner_locked": {
+    "source": "echo-agent-app-core/src/state/app_state.rs",
+    "line": 6170,
+    "visibility": "private",
+    "prior_calls": 2,
+    "owner": "WorkspaceService",
+    "method": "exit_workspace_inner_locked",
+    "target": "echo-agent-app-core/src/state/workspace_transition.rs",
+    "target_line": 1091
+  },
+  "compress_conversation_owned": {
+    "source": "echo-agent-app-core/src/manual_compression.rs",
+    "line": 84,
+    "visibility": "pub",
+    "prior_calls": 1,
+    "owner": "ConversationService",
+    "method": "compress_conversation_owned",
+    "target": "echo-agent-app-core/src/manual_compression.rs",
+    "target_line": 84
+  },
+  "compress_conversation_with_agent": {
+    "source": "echo-agent-app-core/src/manual_compression.rs",
+    "line": 190,
+    "visibility": "pub",
+    "prior_calls": 1,
+    "owner": "ConversationService",
+    "method": "compress_conversation_with_agent",
+    "target": "echo-agent-app-core/src/manual_compression.rs",
+    "target_line": 191
+  },
+  "capture_scope": {
+    "source": "echo-agent-app-core/src/state/workspace_service.rs",
+    "line": 887,
+    "visibility": "pub(crate)",
+    "prior_calls": 2,
+    "owner": "WorkspaceAccess",
+    "method": "capture",
+    "target": "echo-agent-app-core/src/state/workspace_service.rs",
+    "target_line": 41
+  }
+}

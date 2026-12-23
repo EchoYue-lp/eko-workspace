@@ -1,0 +1,319 @@
+{
+  "eligible": true,
+  "stage": "before",
+  "passed": {
+    "gate-fw03": [
+      4958,
+      0,
+      12
+    ],
+    "pre03-fw-defaults": [
+      3836,
+      0,
+      3
+    ],
+    "pre03-fw-lessons": [
+      4,
+      0,
+      0
+    ],
+    "pre03-fw-scheduler": [
+      3,
+      0,
+      0
+    ],
+    "pre03-fw-sample": "exit 0",
+    "pre03-fw-acp": "exit 0",
+    "pre03-fw-mcp": "exit 0",
+    "pre03-fw-sqlite": "exit 0",
+    "pre03-fw-telemetry": "exit 0",
+    "pre03-fw-topology": "exit 0",
+    "pre03-fw-subagent": "exit 0",
+    "pre03-fw-web": "exit 0",
+    "pre03-fw-media": "exit 0",
+    "pre03-fw-data": "exit 0",
+    "pre03-fw-statistics": "exit 0",
+    "pre03-fw-channels": "exit 0",
+    "pre03-fw-git": "exit 0",
+    "pre03-fw-database": "exit 0",
+    "pre03-fw-rag": "exit 0",
+    "pre03-fw-chart": "exit 0",
+    "pre06-app-fmt": "exit 0",
+    "pre06-app-factory": "exit 0",
+    "pre06-app-clippy": "exit 0",
+    "pre06-app-strict": "exit 0",
+    "pre06-app-core": "exit 0",
+    "pre06-app-gui": "exit 0",
+    "pre06-app-full": [
+      2939,
+      0,
+      26
+    ],
+    "pre06-app-gui-test": [
+      224,
+      0,
+      6
+    ],
+    "pre06w-app-default-lib": [
+      2309,
+      0,
+      8
+    ],
+    "pre06-app-contracts": [
+      95,
+      0,
+      0
+    ],
+    "pre06-app-capture": "exit 0",
+    "pre06-app-docs": "exit 0",
+    "pre06-app-docs-tests": "exit 0",
+    "pre06-app-acceptance": [
+      1,
+      0,
+      0
+    ],
+    "pre06-app-binaries": "exit 0",
+    "pre06-web-format": "exit 0",
+    "pre06-web-test": "exit 0",
+    "pre06-web-build": "exit 0",
+    "pre06-site-source": "exit 0",
+    "pre06-site-verify": "exit 0",
+    "pre06-io-diagnostics": [
+      2,
+      0,
+      0
+    ],
+    "pre06-inspection": [
+      263,
+      0,
+      2
+    ],
+    "pre06-schema": "original byte comparison and four separate physical database checks",
+    "pre06-language": "10/10",
+    "panel06a-panel": "exit 0",
+    "pre06p-correct": [
+      1,
+      0,
+      0
+    ],
+    "pre06p-mixed": [
+      1,
+      0,
+      0
+    ],
+    "pre06p-longrun": [
+      1,
+      0,
+      0
+    ],
+    "pre06p-tools": [
+      1,
+      0,
+      0
+    ],
+    "pre06p-command": [
+      1,
+      0,
+      0
+    ],
+    "pre06p-scale": [
+      1,
+      0,
+      0
+    ]
+  },
+  "measures": 6,
+  "proof": [
+    {
+      "case": "channel_runtime::management::weixin_auth::a2_consumer_tests::five_thousand_native_events_survive_completed_cold_restarts_once",
+      "label": "pre06p-correct",
+      "max_rss_bytes": 113311744,
+      "log_sha256": "0df6d3bd3e2070e988f3777485b5eea000fa341f7ba74a02253509f57fe0df0c",
+      "binary_sha256": "5e5b3619e483e3bb55eec5c9e0768bc9f5038bcbbf5842dadc31ef8fbef3c90e"
+    },
+    {
+      "case": "channel_runtime::management::weixin_auth::a2_consumer_tests::real_http_backlog_keeps_5000_events_and_next_execution_alive",
+      "label": "pre06p-mixed",
+      "max_rss_bytes": 114327552,
+      "log_sha256": "66755be3c8171acdd9f30e609dce1e346d7b611f83867ff17b925e79f5c3ace2",
+      "binary_sha256": "5e5b3619e483e3bb55eec5c9e0768bc9f5038bcbbf5842dadc31ef8fbef3c90e"
+    },
+    {
+      "case": "tasks::task_runtime::business_tables::tests::long_run_single_commits_measure_writes_and_recover_earliest_facts",
+      "label": "pre06p-longrun",
+      "max_rss_bytes": 32751616,
+      "log_sha256": "e08d7af30226dc8380f9ff29e03e0f7cc641fd99ab69ecc1c4f925dad0a6a80f",
+      "binary_sha256": "5e5b3619e483e3bb55eec5c9e0768bc9f5038bcbbf5842dadc31ef8fbef3c90e"
+    },
+    {
+      "case": "concurrent_tool_sizes_and_reopened_reads",
+      "label": "pre06p-tools",
+      "max_rss_bytes": 171556864,
+      "log_sha256": "878ff954f65fc8b0485928ca7cce86409386e4086d52e034965297446276f35a",
+      "binary_sha256": "486183021986e9d45d35be6d1839d4da56ffc3ce365f0cee258c6e4719b884c6"
+    },
+    {
+      "case": "long_command_keeps_the_only_slot_until_eof",
+      "label": "pre06p-command",
+      "max_rss_bytes": 33718272,
+      "log_sha256": "da8089c99a5307abe7d79bc55053af669d7fc2842356a1fe11c87689ead4ff20",
+      "binary_sha256": "486183021986e9d45d35be6d1839d4da56ffc3ce365f0cee258c6e4719b884c6"
+    },
+    {
+      "case": "representative_business_history_matrix",
+      "label": "pre06p-scale",
+      "max_rss_bytes": 358055936,
+      "log_sha256": "e467a5ae9cba1e3198697b2930834c4649ff91b1f4b8736a402fa8683b1d5778",
+      "binary_sha256": "8588328feab188768c238c033be88efb2a33c7f626ea5fe51210feacdcc10c8e"
+    }
+  ],
+  "rust_sha256": "4ff99b0c113dad5a25e73695646c1116804300d26902c66178cf78244b472a8f",
+  "rg_sha256": "4fa136d4b5f82667c231f9bbf2e15a4536512869d6b9a0908fedf8ce88a196e2",
+  "acceptance_sha256": "c89622d70a50801c28fb72965639c2e3f9c89fc03e405ca8b8ebac2e10927eaf",
+  "scale_sha256": "edd6b242584c6736afc635e1a90d7d50e78a279f1c7c7d6b4d1771420e6bc868",
+  "capture": {
+    "root": ".echo-semantic/local/frontend-wire-0_2r7_t7",
+    "file_sha256": "88c93a822f713ec63dd615fb246c68a95f6ac1af204530b4ed78466ee71583a0",
+    "binding_sha256": "9b681a6b6753c3572e9fbadf74022340e7f65cdfbc6a76c1125b682435b7dbea"
+  },
+  "application_isolated_children": 43,
+  "gui_component_study": {
+    "kind": "jsdom/react-test-development",
+    "source_sha256": "c3c842d5883347d4f3ef663f097cb613100e6386212e11a9ff91a42a0fa996b1",
+    "protocol_sha256": "3dc8bc5c4477bd6c8979f984dbc02b2f3e9ba7c4f1d730408d1d035905774b4c",
+    "rows": [
+      {
+        "objects": 1,
+        "raw_run_sha256": "2f5f69b8e0508b9aafbe9ad50660022d194a291b843848ca0bc34436075a7bd0",
+        "samples_sha256": "098256261816eb4719e798e2f6efa74d5c16267ab488f6d9939a864ec2bc3aeb",
+        "fixture_sha256": "93aef9dc40d33e7dc57424eb919f73f7b9c453118e970fb7dd637ed08dee1963",
+        "durations": {
+          "mount": {
+            "n": 30,
+            "min_ms": 1.848042,
+            "median_ms": 2.1530620000000003,
+            "max_ms": 3.251416
+          },
+          "single-row": {
+            "n": 30,
+            "min_ms": 0.482667,
+            "median_ms": 0.563604,
+            "max_ms": 1.436666
+          },
+          "batch": {
+            "n": 30,
+            "min_ms": 0.466625,
+            "median_ms": 0.48735399999999995,
+            "max_ms": 1.382917
+          },
+          "run-state": {
+            "n": 30,
+            "min_ms": 0.196333,
+            "median_ms": 0.2293125,
+            "max_ms": 0.682709
+          }
+        }
+      },
+      {
+        "objects": 10,
+        "raw_run_sha256": "d90724f25a6e52137e8430048929c1c0aceafad2ec8d84605bee7a90cb19df1c",
+        "samples_sha256": "fb61c1b10a51dac0c16e8dc1630b611405710d82f09e0498c5775e09e1fa55bb",
+        "fixture_sha256": "b2a46ebcd249d38874c9e40b11310153074725a40b04e73008a3aafd1cdfdb17",
+        "durations": {
+          "mount": {
+            "n": 30,
+            "min_ms": 2.571167,
+            "median_ms": 2.8265625,
+            "max_ms": 5.092125
+          },
+          "single-row": {
+            "n": 30,
+            "min_ms": 0.573708,
+            "median_ms": 0.6282285000000001,
+            "max_ms": 0.792584
+          },
+          "batch": {
+            "n": 30,
+            "min_ms": 0.215292,
+            "median_ms": 0.586604,
+            "max_ms": 0.800875
+          },
+          "run-state": {
+            "n": 30,
+            "min_ms": 0.274625,
+            "median_ms": 0.5891875,
+            "max_ms": 0.81375
+          }
+        }
+      },
+      {
+        "objects": 50,
+        "raw_run_sha256": "f8c8ba9ead9dd58df37f89732d4cf6269f0f432cb6d5334d6078bc5fbbb81f4f",
+        "samples_sha256": "4060c3f595f07af4ae5103f823d0e2ce3da20c6865c2bd66f7339c1f827541f9",
+        "fixture_sha256": "d13d71e02e3ac6f294c6918d5b7d05889e4d2852fa1b17c8419251a16f4eaf13",
+        "durations": {
+          "mount": {
+            "n": 30,
+            "min_ms": 3.469208,
+            "median_ms": 4.2054165,
+            "max_ms": 5.437084
+          },
+          "single-row": {
+            "n": 30,
+            "min_ms": 1.06125,
+            "median_ms": 1.1320415,
+            "max_ms": 2.112958
+          },
+          "batch": {
+            "n": 30,
+            "min_ms": 1.102333,
+            "median_ms": 1.1385415,
+            "max_ms": 1.321417
+          },
+          "run-state": {
+            "n": 30,
+            "min_ms": 1.026792,
+            "median_ms": 1.0916875,
+            "max_ms": 2.538833
+          }
+        }
+      },
+      {
+        "objects": 100,
+        "raw_run_sha256": "455346ac9864170ca1ecfd56f95d69c83cfa8909e5aa943a4471da401b5da7d8",
+        "samples_sha256": "d8a1e1e8bf821833ab4fea7c661a6e4111896c1849bb610d93eeddb68a546be4",
+        "fixture_sha256": "d4a2a31589963093d5f4c27941d5ff7bc309ab15d8a831f256c6b09b22f6fb56",
+        "durations": {
+          "mount": {
+            "n": 30,
+            "min_ms": 5.194208,
+            "median_ms": 6.1489375,
+            "max_ms": 8.685417
+          },
+          "single-row": {
+            "n": 30,
+            "min_ms": 1.678792,
+            "median_ms": 1.7598954999999998,
+            "max_ms": 2.122042
+          },
+          "batch": {
+            "n": 30,
+            "min_ms": 1.744416,
+            "median_ms": 1.8649585,
+            "max_ms": 3.399834
+          },
+          "run-state": {
+            "n": 30,
+            "min_ms": 1.648375,
+            "median_ms": 1.7177289999999998,
+            "max_ms": 2.068459
+          }
+        }
+      }
+    ]
+  },
+  "replaced_failed_attempts": {
+    "pre06-app-default-lib": "pre06w-app-default-lib"
+  },
+  "combined_manifest_sha256": "2f044e9ad453c021f6f586045e40eec6df89f11ebed3045dc6b2b238b7a97402"
+}
